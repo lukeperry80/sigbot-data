@@ -3010,3 +3010,7 @@ ts,symbol,event,direction,module,grade,detail
 2026-11-28T16:02:00Z,*,scan,,,,v1.1 universe=191 regime=BTC_DOWN signals=8 armed=1 open=26 pending=4 equity=9366.18 closed=336
 2026-11-28T17:02:00Z,*,scan,,,,v1.1 universe=191 regime=BTC_DOWN signals=0 armed=0 open=26 pending=4 equity=9366.18 closed=336
 2026-11-28T18:02:00Z,*,scan,,,,v1.1 universe=191 regime=BTC_DOWN signals=0 armed=0 open=26 pending=4 equity=9366.18 closed=336
+2026-11-28T19:02:00Z,GRVTUSDT,stop,SHORT,SHORT_TAIL,A,stop 0.14163412 exit 0.14163412 bar 2026-11-28T18:00:00Z net -0.982R
+2026-11-28T19:02:00Z,ADAUSDT,stop,LONG,LONG_MAJ,A,stop 0.14457648 exit 0.14457648 bar 2026-11-28T18:00:00Z net -1.023R
+2026-11-28T19:02:00Z,JUPUSDT,stop,LONG,LONG_MAJ,A,stop 0.23532977 exit 0.23532977 bar 2026-11-28T18:00:00Z net -1.006R
+2026-11-28T19:02:00Z,*,scan,,,,v1.1 universe=191 regime=BTC_DOWN signals=0 armed=0 open=23 pending=4 equity=9330.64 closed=339

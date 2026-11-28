@@ -9025,3 +9025,18 @@ Risk    0.12% of equity if stopped
 Valid until <b>2026-11-29 10:00</b>
 Why     mom rank 0.08 | liq rank 134 | BTC_DOWN
 <i>No position yet — waiting for the fill.</i>
+===== 2026-11-28 19:04:02 UTC
+🛑 <b>STOPPED — GRVTUSDT SHORT</b>
+SHORT_TAIL, grade A
+Entry <code>0.1263</code>  Stop <code>0.14163412</code>  Exit <code>0.14163412</code>
+Loss  <b>-0.98R net</b> ≈ 0.12% of equity
+===== 2026-11-28 19:04:03 UTC
+🛑 <b>STOPPED — ADAUSDT LONG</b>
+LONG_MAJ, grade A
+Entry <code>0.1522</code>  Stop <code>0.14457648</code>  Exit <code>0.14457648</code>
+Loss  <b>-1.02R net</b> ≈ 0.13% of equity
+===== 2026-11-28 19:04:04 UTC
+🛑 <b>STOPPED — JUPUSDT LONG</b>
+LONG_MAJ, grade A
+Entry <code>0.251</code>  Stop <code>0.23532977</code>  Exit <code>0.23532977</code>
+Loss  <b>-1.01R net</b> ≈ 0.13% of equity
