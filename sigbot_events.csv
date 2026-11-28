@@ -3009,3 +3009,4 @@ ts,symbol,event,direction,module,grade,detail
 2026-11-28T16:02:00Z,FILUSDT,skip_cap,SHORT,SHORT_TAIL,A,
 2026-11-28T16:02:00Z,*,scan,,,,v1.1 universe=191 regime=BTC_DOWN signals=8 armed=1 open=26 pending=4 equity=9366.18 closed=336
 2026-11-28T17:02:00Z,*,scan,,,,v1.1 universe=191 regime=BTC_DOWN signals=0 armed=0 open=26 pending=4 equity=9366.18 closed=336
+2026-11-28T18:02:00Z,*,scan,,,,v1.1 universe=191 regime=BTC_DOWN signals=0 armed=0 open=26 pending=4 equity=9366.18 closed=336
