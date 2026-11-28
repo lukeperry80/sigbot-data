@@ -8966,3 +8966,30 @@ Risk    0.12% of equity if stopped
 Valid until <b>2026-11-29 02:00</b>
 Why     mom rank 0.18 | liq rank 181 | BTC_DOWN
 <i>No position yet — waiting for the fill.</i>
+===== 2026-11-28 12:04:00 UTC
+<b>🟡 SHORT SETUP  BARDUSDT</b>
+Grade <b>A</b>  (SHORT_TAIL)
+Level   <code>0.07527</code>  (needs 4h close confirm)
+Stop    <code>0.080380474</code>  (6.8% away = 1R)
+Risk    0.12% of equity if stopped
+Valid until <b>2026-11-29 06:00</b>
+Why     mom rank 0.03 | liq rank 109 | BTC_DOWN
+<i>No position yet — waiting for the fill.</i>
+===== 2026-11-28 12:04:01 UTC
+<b>🟡 SHORT SETUP  BEAMUSDT</b>
+Grade <b>A</b>  (SHORT_TAIL)
+Level   <code>0.0031058</code>  (needs 4h close confirm)
+Stop    <code>0.0033048265</code>  (6.4% away = 1R)
+Risk    0.12% of equity if stopped
+Valid until <b>2026-11-29 06:00</b>
+Why     mom rank 0.08 | liq rank 118 | BTC_DOWN
+<i>No position yet — waiting for the fill.</i>
+===== 2026-11-28 12:04:02 UTC
+<b>🟡 SHORT SETUP  BMTUSDT</b>
+Grade <b>A</b>  (SHORT_TAIL)
+Level   <code>0.017073</code>  (needs 4h close confirm)
+Stop    <code>0.01832031</code>  (7.3% away = 1R)
+Risk    0.12% of equity if stopped
+Valid until <b>2026-11-29 06:00</b>
+Why     mom rank 0.10 | liq rank 140 | BTC_DOWN
+<i>No position yet — waiting for the fill.</i>

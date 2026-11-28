@@ -2990,3 +2990,9 @@ ts,symbol,event,direction,module,grade,detail
 2026-11-28T09:02:00Z,*,scan,,,,v1.1 universe=186 regime=BTC_DOWN signals=0 armed=0 open=25 pending=2 equity=9378.13 closed=335
 2026-11-28T10:02:00Z,*,scan,,,,v1.1 universe=187 regime=BTC_DOWN signals=0 armed=0 open=25 pending=2 equity=9378.13 closed=335
 2026-11-28T11:02:00Z,*,scan,,,,v1.1 universe=187 regime=BTC_DOWN signals=0 armed=0 open=25 pending=2 equity=9378.13 closed=335
+2026-11-28T12:02:00Z,BARDUSDT,setup,SHORT,SHORT_TAIL,A,confirm level 0.07527
+2026-11-28T12:02:00Z,BEAMUSDT,setup,SHORT,SHORT_TAIL,A,confirm level 0.0031058
+2026-11-28T12:02:00Z,BMTUSDT,setup,SHORT,SHORT_TAIL,A,confirm level 0.017073
+2026-11-28T12:02:00Z,CYSUSDT,skip_cap,SHORT,SHORT_TAIL,A,
+2026-11-28T12:02:00Z,DOSUSDT,skip_cap,SHORT,SHORT_TAIL,A,
+2026-11-28T12:02:00Z,*,scan,,,,v1.1 universe=187 regime=BTC_DOWN signals=5 armed=3 open=25 pending=5 equity=9378.13 closed=335
