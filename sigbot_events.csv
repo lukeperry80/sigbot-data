@@ -3000,3 +3000,11 @@ ts,symbol,event,direction,module,grade,detail
 2026-11-28T14:02:00Z,PENGUUSDT,stop,LONG,LONG_MAJ,A,stop 0.004266107 exit 0.004266107 bar 2026-11-28T13:00:00Z net -1.016R
 2026-11-28T14:02:00Z,*,scan,,,,v1.1 universe=190 regime=BTC_DOWN signals=0 armed=0 open=24 pending=5 equity=9366.18 closed=336
 2026-11-28T15:02:00Z,*,scan,,,,v1.1 universe=190 regime=BTC_UP signals=0 armed=0 open=24 pending=5 equity=9366.18 closed=336
+2026-11-28T16:02:00Z,BEATUSDT,fill,SHORT,SHORT_TAIL,A,confirmed 0.05925
+2026-11-28T16:02:00Z,APRUSDT,fill,SHORT,SHORT_TAIL,A,confirmed 0.02793
+2026-11-28T16:02:00Z,BERAUSDT,setup,SHORT,SHORT_TAIL,A,confirm level 0.0761
+2026-11-28T16:02:00Z,HUSDT,skip_cap,SHORT,SHORT_TAIL,A,
+2026-11-28T16:02:00Z,CYSUSDT,skip_cap,SHORT,SHORT_TAIL,A,
+2026-11-28T16:02:00Z,DOSUSDT,skip_cap,SHORT,SHORT_TAIL,A,
+2026-11-28T16:02:00Z,FILUSDT,skip_cap,SHORT,SHORT_TAIL,A,
+2026-11-28T16:02:00Z,*,scan,,,,v1.1 universe=191 regime=BTC_DOWN signals=8 armed=1 open=26 pending=4 equity=9366.18 closed=336
