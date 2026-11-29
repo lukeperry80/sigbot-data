@@ -3036,3 +3036,4 @@ ts,symbol,event,direction,module,grade,detail
 2026-11-29T04:02:00Z,HUSDT,fill,SHORT,SHORT_TAIL,A,confirmed 0.00929
 2026-11-29T04:02:00Z,DOSUSDT,fill,SHORT,SHORT_TAIL,A,confirmed 0.0712
 2026-11-29T04:02:00Z,*,scan,,,,v1.1 universe=194 regime=BTC_DOWN signals=1 armed=0 open=29 pending=0 equity=9330.64 closed=339
+2026-11-29T05:02:00Z,*,scan,,,,v1.1 universe=195 regime=BTC_DOWN signals=0 armed=0 open=29 pending=0 equity=9330.64 closed=339
