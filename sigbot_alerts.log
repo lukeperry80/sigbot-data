@@ -9186,3 +9186,8 @@ Why     mom rank 0.66 | liq rank 46 | BTC_UP
 LONG_MAJ, grade A
 Entry <code>2.646</code>  Stop <code>2.3393851</code>  Exit <code>2.3393851</code>
 Loss  <b>-1.00R net</b> ≈ 0.13% of equity
+===== 2026-11-29 18:04:03 UTC
+🛑 <b>STOPPED — JCTUSDT SHORT</b>
+SHORT_TAIL, grade A
+Entry <code>0.001426</code>  Stop <code>0.0016516112</code>  Exit <code>0.0016516112</code>
+Loss  <b>-1.00R net</b> ≈ 0.13% of equity
