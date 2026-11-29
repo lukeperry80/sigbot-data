@@ -3069,3 +3069,4 @@ ts,symbol,event,direction,module,grade,detail
 2026-11-29T17:02:00Z,*,scan,,,,v1.1 universe=195 regime=BTC_UP signals=0 armed=0 open=26 pending=3 equity=9282.89 closed=343
 2026-11-29T18:02:00Z,JCTUSDT,stop,SHORT,SHORT_TAIL,A,stop 0.0016516112 exit 0.0016516112 bar 2026-11-29T17:00:00Z net -1.004R
 2026-11-29T18:02:00Z,*,scan,,,,v1.1 universe=195 regime=BTC_UP signals=0 armed=0 open=25 pending=3 equity=9270.96 closed=344
+2026-11-29T19:02:00Z,*,scan,,,,v1.1 universe=195 regime=BTC_UP signals=0 armed=0 open=25 pending=3 equity=9270.96 closed=344
