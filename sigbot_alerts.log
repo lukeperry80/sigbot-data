@@ -9094,3 +9094,12 @@ Risk    0.12% of equity if stopped
 Valid until <b>2026-11-29 14:00</b>
 Why     mom rank 0.02 | liq rank 93 | BTC_DOWN
 <i>No position yet — waiting for the fill.</i>
+===== 2026-11-29 00:04:09 UTC
+<b>🔴 SHORT FILLED  BERAUSDT</b>
+Grade <b>A</b>  (SHORT_TAIL)
+Entry   <code>0.0732</code>
+Stop    <code>0.080847253</code>  (10.4% away = 1R)
+Risk    0.12% of equity if stopped
+Qty     <code>1525.16</code>
+Exit by <b>2026-12-09 10:00</b>
+Why     mom rank 0.08 | liq rank 134 | BTC_DOWN
