@@ -3044,3 +3044,7 @@ ts,symbol,event,direction,module,grade,detail
 2026-11-29T08:02:00Z,SUSDT,skip_cap,SHORT,SHORT_TAIL,A,
 2026-11-29T08:02:00Z,VIRTUALUSDT,skip_cap,SHORT,SHORT_TAIL,A,
 2026-11-29T08:02:00Z,*,scan,,,,v1.1 universe=194 regime=BTC_DOWN signals=8 armed=1 open=29 pending=1 equity=9330.64 closed=339
+2026-11-29T09:02:00Z,XRPUSDT,stop,LONG,LONG_MAJ,A,stop 0.9228269 exit 0.9228269 bar 2026-11-29T08:00:00Z net -1.020R
+2026-11-29T09:02:00Z,DOGEUSDT,stop,LONG,LONG_MAJ,A,stop 0.055496214 exit 0.055496214 bar 2026-11-29T08:00:00Z net -1.024R
+2026-11-29T09:02:00Z,ENAUSDT,stop,LONG,LONG_MAJ,A,stop 0.097683729 exit 0.097683729 bar 2026-11-29T08:00:00Z net -1.011R
+2026-11-29T09:02:00Z,*,scan,,,,v1.1 universe=194 regime=BTC_DOWN signals=0 armed=0 open=26 pending=1 equity=9294.72 closed=342
