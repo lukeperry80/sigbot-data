@@ -3058,3 +3058,4 @@ ts,symbol,event,direction,module,grade,detail
 2026-11-29T12:02:00Z,APTUSDT,skip_module_cap,SHORT,SHORT_TAIL,A,
 2026-11-29T12:02:00Z,SAHARAUSDT,skip_module_cap,SHORT,SHORT_TAIL,A,
 2026-11-29T12:02:00Z,*,scan,,,,v1.1 universe=194 regime=BTC_DOWN signals=13 armed=1 open=26 pending=2 equity=9294.72 closed=342
+2026-11-29T13:02:00Z,*,scan,,,,v1.1 universe=194 regime=BTC_DOWN signals=0 armed=0 open=26 pending=2 equity=9294.72 closed=342
