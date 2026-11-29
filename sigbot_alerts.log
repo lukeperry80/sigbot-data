@@ -9103,3 +9103,21 @@ Risk    0.12% of equity if stopped
 Qty     <code>1525.16</code>
 Exit by <b>2026-12-09 10:00</b>
 Why     mom rank 0.08 | liq rank 134 | BTC_DOWN
+===== 2026-11-29 04:04:04 UTC
+<b>🔴 SHORT FILLED  HUSDT</b>
+Grade <b>A</b>  (SHORT_TAIL)
+Entry   <code>0.00929</code>
+Stop    <code>0.010637709</code>  (14.5% away = 1R)
+Risk    0.12% of equity if stopped
+Qty     <code>8654.17</code>
+Exit by <b>2026-12-09 14:00</b>
+Why     mom rank 0.02 | liq rank 89 | BTC_DOWN
+===== 2026-11-29 04:04:05 UTC
+<b>🔴 SHORT FILLED  DOSUSDT</b>
+Grade <b>A</b>  (SHORT_TAIL)
+Entry   <code>0.0712</code>
+Stop    <code>0.083266558</code>  (16.9% away = 1R)
+Risk    0.12% of equity if stopped
+Qty     <code>966.581</code>
+Exit by <b>2026-12-09 14:00</b>
+Why     mom rank 0.02 | liq rank 93 | BTC_DOWN
