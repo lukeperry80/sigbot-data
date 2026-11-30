@@ -3116,3 +3116,9 @@ ts,symbol,event,direction,module,grade,detail
 2026-11-30T12:02:00Z,USELESSUSDT,setup,LONG,LONG_MAJ,A,limit level 0.07897
 2026-11-30T12:02:00Z,*,scan,,,,v1.1 universe=201 regime=BTC_UP signals=3 armed=3 open=25 pending=3 equity=9285.18 closed=350
 2026-11-30T13:02:00Z,*,scan,,,,v1.1 universe=203 regime=BTC_UP signals=0 armed=0 open=25 pending=3 equity=9285.18 closed=350
+2026-11-30T14:02:00Z,ICNTUSDT,fill,LONG,LONG_MAJ,A,entry 0.3487 level 0.3487 bar 2026-11-30T13:00:00Z
+2026-11-30T14:02:00Z,EULUSDT,fill,LONG,LONG_MAJ,A,entry 1.2257 level 1.2257 bar 2026-11-30T13:00:00Z
+2026-11-30T14:02:00Z,USELESSUSDT,fill,LONG,LONG_MAJ,A,entry 0.07897 level 0.07897 bar 2026-11-30T13:00:00Z
+2026-11-30T14:02:00Z,PAXGUSDT,stop,LONG,LONG_MAJ,A,stop 3622.1013 exit 3622.1013 bar 2026-11-30T13:00:00Z net -1.081R
+2026-11-30T14:02:00Z,XAUTUSDT,stop,LONG,LONG_MAJ,C,stop 3625.9296 exit 3625.9296 bar 2026-11-30T13:00:00Z net -1.065R
+2026-11-30T14:02:00Z,*,scan,,,,v1.1 universe=204 regime=BTC_DOWN signals=0 armed=0 open=26 pending=0 equity=9268.91 closed=352
