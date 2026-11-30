@@ -3127,3 +3127,5 @@ ts,symbol,event,direction,module,grade,detail
 2026-11-30T16:02:00Z,VVVUSDT,stop,LONG,LONG_MAJ,C,stop 24.314275 exit 24.314275 bar 2026-11-30T15:00:00Z net -1.014R
 2026-11-30T16:02:00Z,PYTHUSDT,setup,SHORT,SHORT_TAIL,A,confirm level 0.04423
 2026-11-30T16:02:00Z,*,scan,,,,v1.1 universe=199 regime=BTC_DOWN signals=2 armed=1 open=24 pending=1 equity=9257.22 closed=354
+2026-11-30T17:02:00Z,ICNTUSDT,stop,LONG,LONG_MAJ,A,stop 0.30043901 exit 0.30043901 bar 2026-11-30T16:00:00Z net -1.006R
+2026-11-30T17:02:00Z,*,scan,,,,v1.1 universe=200 regime=BTC_DOWN signals=0 armed=0 open=23 pending=1 equity=9245.54 closed=355
