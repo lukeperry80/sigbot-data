@@ -3131,3 +3131,6 @@ ts,symbol,event,direction,module,grade,detail
 2026-11-30T17:02:00Z,*,scan,,,,v1.1 universe=200 regime=BTC_DOWN signals=0 armed=0 open=23 pending=1 equity=9245.54 closed=355
 2026-11-30T18:02:00Z,*,scan,,,,v1.1 universe=200 regime=BTC_DOWN signals=0 armed=0 open=23 pending=1 equity=9245.54 closed=355
 2026-11-30T19:02:00Z,*,scan,,,,v1.1 universe=200 regime=BTC_DOWN signals=0 armed=0 open=23 pending=1 equity=9245.54 closed=355
+2026-11-30T20:02:00Z,UAIUSDT,exit_due,SHORT,SHORT_TAIL,A,+0.494R gross +0.522R net
+2026-11-30T20:02:00Z,ACTUSDT,setup,SHORT,SHORT_TAIL,A,confirm level 0.006832
+2026-11-30T20:02:00Z,*,scan,,,,v1.1 universe=200 regime=BTC_DOWN signals=2 armed=1 open=22 pending=2 equity=9251.85 closed=356
