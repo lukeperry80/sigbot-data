@@ -9405,3 +9405,8 @@ Loss  <b>-1.08R net</b> ≈ 0.14% of equity
 LONG_MAJ, grade C
 Entry <code>3674.99</code>  Stop <code>3625.9296</code>  Exit <code>3625.9296</code>
 Loss  <b>-1.07R net</b> ≈ 0.04% of equity
+===== 2026-11-30 15:04:05 UTC
+🛑 <b>STOPPED — BEAMUSDT SHORT</b>
+SHORT_TAIL, grade A
+Entry <code>0.003081</code>  Stop <code>0.0032319398</code>  Exit <code>0.0032319398</code>
+Loss  <b>-0.69R net</b> ≈ 0.09% of equity

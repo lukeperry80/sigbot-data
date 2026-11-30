@@ -3122,3 +3122,5 @@ ts,symbol,event,direction,module,grade,detail
 2026-11-30T14:02:00Z,PAXGUSDT,stop,LONG,LONG_MAJ,A,stop 3622.1013 exit 3622.1013 bar 2026-11-30T13:00:00Z net -1.081R
 2026-11-30T14:02:00Z,XAUTUSDT,stop,LONG,LONG_MAJ,C,stop 3625.9296 exit 3625.9296 bar 2026-11-30T13:00:00Z net -1.065R
 2026-11-30T14:02:00Z,*,scan,,,,v1.1 universe=204 regime=BTC_DOWN signals=0 armed=0 open=26 pending=0 equity=9268.91 closed=352
+2026-11-30T15:02:01Z,BEAMUSDT,stop,SHORT,SHORT_TAIL,A,stop 0.0032319398 exit 0.0032319398 bar 2026-11-30T14:00:00Z net -0.693R
+2026-11-30T15:02:01Z,*,scan,,,,v1.1 universe=199 regime=BTC_DOWN signals=0 armed=0 open=25 pending=0 equity=9260.83 closed=353
