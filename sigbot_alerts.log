@@ -9229,3 +9229,21 @@ Risk    0.04% of equity if stopped
 Valid until <b>2026-11-30 22:02</b>
 Why     mom rank 0.58 | liq rank 22 | BTC_UP
 <i>No position yet — waiting for the fill.</i>
+===== 2026-11-30 02:04:02 UTC
+<b>🟢 LONG FILLED  PAXGUSDT</b>
+Grade <b>A</b>  (LONG_MAJ)
+Entry   <code>3671.24</code>
+Stop    <code>3622.1013</code>  (1.3% away = 1R)
+Risk    0.12% of equity if stopped
+Qty     <code>0.236277</code>
+Exit by <b>2026-12-05 11:00</b>
+Why     mom rank 0.57 | liq rank 75 | BTC_UP
+===== 2026-11-30 02:04:04 UTC
+<b>🟢 LONG FILLED  XAUTUSDT</b>
+Grade <b>C</b>  (LONG_MAJ)
+Entry   <code>3674.99</code>
+Stop    <code>3625.9296</code>  (1.3% away = 1R)
+Risk    0.04% of equity if stopped
+Qty     <code>0.0709962</code>
+Exit by <b>2026-12-05 11:00</b>
+Why     mom rank 0.58 | liq rank 22 | BTC_UP
