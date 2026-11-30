@@ -3098,3 +3098,4 @@ ts,symbol,event,direction,module,grade,detail
 2026-11-30T06:02:00Z,ZECUSDT,fill,LONG,LONG_MAJ,A,entry 765.94 level 765.94 bar 2026-11-30T05:00:00Z
 2026-11-30T06:02:00Z,HYPEUSDT,fill,LONG,LONG_MAJ,A,entry 66.774 level 66.774 bar 2026-11-30T05:00:00Z
 2026-11-30T06:02:00Z,*,scan,,,,v1.1 universe=199 regime=BTC_UP signals=0 armed=0 open=26 pending=1 equity=9293.06 closed=347
+2026-11-30T07:02:00Z,*,scan,,,,v1.1 universe=198 regime=BTC_UP signals=0 armed=0 open=26 pending=1 equity=9293.06 closed=347
