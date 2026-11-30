@@ -3078,3 +3078,7 @@ ts,symbol,event,direction,module,grade,detail
 2026-11-29T22:02:00Z,*,scan,,,,v1.1 universe=197 regime=BTC_UP signals=0 armed=0 open=25 pending=3 equity=9270.96 closed=344
 2026-11-29T23:02:01Z,LINKUSDT,stop,LONG,LONG_MAJ,C,stop 8.9779348 exit 8.9779348 bar 2026-11-29T22:00:00Z net -1.018R
 2026-11-29T23:02:01Z,*,scan,,,,v1.1 universe=197 regime=BTC_DOWN signals=0 armed=0 open=24 pending=3 equity=9267.37 closed=345
+2026-11-30T00:02:00Z,BATUSDT,exit_due,SHORT,SHORT_TAIL,A,+1.738R gross +1.728R net
+2026-11-30T00:02:00Z,PAXGUSDT,setup,LONG,LONG_MAJ,A,limit level 3671.24
+2026-11-30T00:02:00Z,XAUTUSDT,setup,LONG,LONG_MAJ,C,limit level 3674.99
+2026-11-30T00:02:00Z,*,scan,,,,v1.1 universe=197 regime=BTC_UP signals=5 armed=2 open=23 pending=5 equity=9288.28 closed=346
