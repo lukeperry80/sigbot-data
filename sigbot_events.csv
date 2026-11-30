@@ -3109,3 +3109,9 @@ ts,symbol,event,direction,module,grade,detail
 2026-11-30T10:02:00Z,*,scan,,,,v1.1 universe=201 regime=BTC_UP signals=0 armed=0 open=26 pending=1 equity=9281.24 closed=348
 2026-11-30T11:02:00Z,PIEVERSEUSDT,stop,LONG,LONG_MAJ,A,stop 3.7339053 exit 3.7339053 bar 2026-11-30T10:00:00Z net -1.006R
 2026-11-30T11:02:00Z,*,scan,,,,v1.1 universe=201 regime=BTC_UP signals=0 armed=0 open=25 pending=1 equity=9269.57 closed=349
+2026-11-30T12:02:00Z,MNTUSDT,fill,LONG,LONG_MAJ,C,entry 0.3974 level 0.3974 bar 2026-11-30T11:00:00Z
+2026-11-30T12:02:00Z,EIGENUSDT,exit_due,SHORT,SHORT_TAIL,A,+1.292R gross +1.293R net
+2026-11-30T12:02:00Z,ICNTUSDT,setup,LONG,LONG_MAJ,A,limit level 0.3487
+2026-11-30T12:02:00Z,EULUSDT,setup,LONG,LONG_MAJ,A,limit level 1.2257
+2026-11-30T12:02:00Z,USELESSUSDT,setup,LONG,LONG_MAJ,A,limit level 0.07897
+2026-11-30T12:02:00Z,*,scan,,,,v1.1 universe=201 regime=BTC_UP signals=3 armed=3 open=25 pending=3 equity=9285.18 closed=350
