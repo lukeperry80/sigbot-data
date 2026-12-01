@@ -9674,3 +9674,12 @@ Risk    0.12% of equity if stopped
 Valid until <b>2026-12-02 10:02</b>
 Why     mom rank 0.45 | liq rank 1 | BTC_UP
 <i>No position yet — waiting for the fill.</i>
+===== 2026-12-01 13:03:29 UTC
+<b>🟢 LONG FILLED  BERAUSDT</b>
+Grade <b>A</b>  (LONG_MAJ)
+Entry   <code>0.0823</code>
+Stop    <code>0.075730938</code>  (8.0% away = 1R)
+Risk    0.12% of equity if stopped
+Qty     <code>1757.19</code>
+Exit by <b>2026-12-06 22:00</b>
+Why     mom rank 0.51 | liq rank 95 | BTC_UP
