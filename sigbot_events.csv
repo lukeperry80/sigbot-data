@@ -3215,3 +3215,4 @@ ts,symbol,event,direction,module,grade,detail
 2026-12-01T20:02:00Z,ARBUSDT,skip_cap,LONG,LONG_MAJ,C,
 2026-12-01T20:02:00Z,*,scan,,,,v1.1 universe=202 regime=BTC_UP signals=1 armed=0 open=29 pending=1 equity=9234.45 closed=362
 2026-12-01T21:02:00Z,*,scan,,,,v1.1 universe=202 regime=BTC_UP signals=0 armed=0 open=29 pending=1 equity=9234.45 closed=362
+2026-12-01T22:02:00Z,*,scan,,,,v1.1 universe=202 regime=BTC_UP signals=0 armed=0 open=29 pending=1 equity=9234.45 closed=362
