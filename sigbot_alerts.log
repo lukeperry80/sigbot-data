@@ -9665,3 +9665,12 @@ Why     mom rank 1.00 | liq rank 25 | BTC_UP
 LONG_MAJ, grade C
 Entry <code>2.1374</code>  Stop <code>1.7975343</code>  Exit <code>1.7467</code>
 Loss  <b>-1.15R net</b> ≈ 0.04% of equity
+===== 2026-12-01 12:03:30 UTC
+<b>🟡 LONG SETUP  BTCUSDT</b>
+Grade <b>A</b>  (LONG_MAJ)
+Limit   <code>60978.3</code>  (post-only retest)
+Stop    <code>58806.859</code>  (3.6% away = 1R)
+Risk    0.12% of equity if stopped
+Valid until <b>2026-12-02 10:02</b>
+Why     mom rank 0.45 | liq rank 1 | BTC_UP
+<i>No position yet — waiting for the fill.</i>

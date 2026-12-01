@@ -3191,3 +3191,9 @@ ts,symbol,event,direction,module,grade,detail
 2026-12-01T10:02:00Z,BTWUSDT,stop,LONG,LONG_MAJ,C,stop 1.7975343 exit 1.7467 bar 2026-12-01T09:00:00Z net -1.155R
 2026-12-01T10:02:00Z,*,scan,,,,v1.1 universe=202 regime=BTC_UP signals=0 armed=0 open=25 pending=4 equity=9234.45 closed=362
 2026-12-01T11:02:00Z,*,scan,,,,v1.1 universe=202 regime=BTC_UP signals=0 armed=0 open=25 pending=4 equity=9234.45 closed=362
+2026-12-01T12:02:00Z,BTCUSDT,setup,LONG,LONG_MAJ,A,limit level 60978.3
+2026-12-01T12:02:00Z,SKYUSDT,skip_cap,LONG,LONG_MAJ,A,
+2026-12-01T12:02:00Z,GRAMUSDT,skip_cap,LONG,LONG_MAJ,A,
+2026-12-01T12:02:00Z,JCTUSDT,skip_cap,LONG,LONG_MAJ,A,
+2026-12-01T12:02:00Z,AEROUSDT,skip_cap,LONG,LONG_MAJ,A,
+2026-12-01T12:02:00Z,*,scan,,,,v1.1 universe=202 regime=BTC_UP signals=7 armed=1 open=25 pending=5 equity=9234.45 closed=362
