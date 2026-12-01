@@ -3142,3 +3142,5 @@ ts,symbol,event,direction,module,grade,detail
 2026-12-01T00:02:00Z,*,scan,,,,v1.1 universe=202 regime=BTC_DOWN signals=1 armed=1 open=23 pending=1 equity=9251.85 closed=356
 2026-12-01T01:02:00Z,EULUSDT,stop,LONG,LONG_MAJ,A,stop 1.043166 exit 1.043166 bar 2026-12-01T00:00:00Z net +0.325R
 2026-12-01T01:02:00Z,*,scan,,,,v1.1 universe=202 regime=BTC_DOWN signals=0 armed=0 open=22 pending=1 equity=9255.62 closed=357
+2026-12-01T02:02:00Z,RIVERUSDT,stop,SHORT,XREV_SHORT,C,stop 0.88221 exit 0.88221 bar 2026-12-01T01:00:00Z net -0.730R
+2026-12-01T02:02:00Z,*,scan,,,,v1.1 universe=201 regime=BTC_DOWN signals=0 armed=0 open=21 pending=1 equity=9253.09 closed=358

@@ -9458,3 +9458,8 @@ Why     6h ret +23.1% | liq rank 94 | BTC_DOWN
 LONG_MAJ, grade A
 Entry <code>1.2257</code>  Stop <code>1.043166</code>  Exit <code>1.043166</code>
 Loss  <b>+0.32R net</b> ≈ 0.04% of equity
+===== 2026-12-01 02:03:29 UTC
+🛑 <b>STOPPED — RIVERUSDT SHORT</b>
+XREV_SHORT, grade C
+Entry <code>0.8234</code>  Stop <code>0.88221</code>  Exit <code>0.88221</code>
+Loss  <b>-0.73R net</b> ≈ 0.03% of equity
