@@ -9633,3 +9633,12 @@ Risk    0.04% of equity if stopped
 Valid until <b>2026-12-02 06:02</b>
 Why     mom rank 1.00 | liq rank 25 | BTC_UP
 <i>No position yet — waiting for the fill.</i>
+===== 2026-12-01 09:03:30 UTC
+<b>🟢 LONG FILLED  1000PEPEUSDT</b>
+Grade <b>A</b>  (LONG_MAJ)
+Entry   <code>0.003627</code>
+Stop    <code>0.0033837527</code>  (6.7% away = 1R)
+Risk    0.12% of equity if stopped
+Qty     <code>47474.6</code>
+Exit by <b>2026-12-06 18:00</b>
+Why     mom rank 0.55 | liq rank 11 | BTC_UP
