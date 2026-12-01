@@ -3181,3 +3181,6 @@ ts,symbol,event,direction,module,grade,detail
 2026-12-01T06:02:00Z,*,scan,,,,v1.1 universe=200 regime=BTC_UP signals=0 armed=0 open=22 pending=6 equity=9238.45 closed=361
 2026-12-01T07:02:00Z,ETHUSDT,fill,LONG,LONG_MAJ,A,entry 1690.68 level 1690.68 bar 2026-12-01T06:00:00Z
 2026-12-01T07:02:00Z,*,scan,,,,v1.1 universe=202 regime=BTC_UP signals=0 armed=0 open=23 pending=5 equity=9238.45 closed=361
+2026-12-01T08:02:00Z,BERAUSDT,setup,LONG,LONG_MAJ,A,limit level 0.0823
+2026-12-01T08:02:00Z,BTWUSDT,setup,LONG,LONG_MAJ,C,limit level 2.1374
+2026-12-01T08:02:00Z,*,scan,,,,v1.1 universe=203 regime=BTC_UP signals=2 armed=2 open=23 pending=7 equity=9238.45 closed=361
