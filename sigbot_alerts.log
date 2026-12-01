@@ -9570,3 +9570,39 @@ Close this position now.
 SHORT_TAIL, grade A
 Entry <code>0.0732</code>  Stop <code>0.08027088</code>  Exit <code>0.08027088</code>
 Loss  <b>-0.94R net</b> ≈ 0.12% of equity
+===== 2026-12-01 06:03:29 UTC
+<b>🟢 LONG FILLED  XRPUSDT</b>
+Grade <b>A</b>  (LONG_MAJ)
+Entry   <code>0.9552</code>
+Stop    <code>0.91915414</code>  (3.8% away = 1R)
+Risk    0.12% of equity if stopped
+Qty     <code>320.371</code>
+Exit by <b>2026-12-06 15:00</b>
+Why     mom rank 0.60 | liq rank 5 | BTC_UP
+===== 2026-12-01 06:03:30 UTC
+<b>🟢 LONG FILLED  DOGEUSDT</b>
+Grade <b>A</b>  (LONG_MAJ)
+Entry   <code>0.05971</code>
+Stop    <code>0.057094405</code>  (4.4% away = 1R)
+Risk    0.12% of equity if stopped
+Qty     <code>4415.08</code>
+Exit by <b>2026-12-06 15:00</b>
+Why     mom rank 0.69 | liq rank 10 | BTC_UP
+===== 2026-12-01 06:03:31 UTC
+<b>🟢 LONG FILLED  SUIUSDT</b>
+Grade <b>A</b>  (LONG_MAJ)
+Entry   <code>0.6773</code>
+Stop    <code>0.64567727</code>  (4.7% away = 1R)
+Risk    0.12% of equity if stopped
+Qty     <code>365.182</code>
+Exit by <b>2026-12-06 15:00</b>
+Why     mom rank 0.40 | liq rank 17 | BTC_UP
+===== 2026-12-01 06:03:32 UTC
+<b>🟢 LONG FILLED  DOTUSDT</b>
+Grade <b>A</b>  (LONG_MAJ)
+Entry   <code>0.6708</code>
+Stop    <code>0.63855987</code>  (4.8% away = 1R)
+Risk    0.12% of equity if stopped
+Qty     <code>358.189</code>
+Exit by <b>2026-12-06 15:00</b>
+Why     mom rank 0.32 | liq rank 66 | BTC_UP

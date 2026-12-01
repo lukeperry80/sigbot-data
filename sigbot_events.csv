@@ -3174,3 +3174,8 @@ ts,symbol,event,direction,module,grade,detail
 2026-12-01T05:02:00Z,LTCUSDT,exit_due,LONG,LONG_MAJ,C,+0.121R gross +0.084R net
 2026-12-01T05:02:00Z,BERAUSDT,stop,SHORT,SHORT_TAIL,A,stop 0.08027088 exit 0.08027088 bar 2026-12-01T04:00:00Z net -0.944R
 2026-12-01T05:02:00Z,*,scan,,,,v1.1 universe=201 regime=BTC_UP signals=0 armed=0 open=18 pending=10 equity=9238.45 closed=361
+2026-12-01T06:02:00Z,XRPUSDT,fill,LONG,LONG_MAJ,A,entry 0.9552 level 0.9552 bar 2026-12-01T05:00:00Z
+2026-12-01T06:02:00Z,DOGEUSDT,fill,LONG,LONG_MAJ,A,entry 0.05971 level 0.05971 bar 2026-12-01T05:00:00Z
+2026-12-01T06:02:00Z,SUIUSDT,fill,LONG,LONG_MAJ,A,entry 0.6773 level 0.6773 bar 2026-12-01T05:00:00Z
+2026-12-01T06:02:00Z,DOTUSDT,fill,LONG,LONG_MAJ,A,entry 0.6708 level 0.6708 bar 2026-12-01T05:00:00Z
+2026-12-01T06:02:00Z,*,scan,,,,v1.1 universe=200 regime=BTC_UP signals=0 armed=0 open=22 pending=6 equity=9238.45 closed=361
