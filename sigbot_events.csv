@@ -3137,3 +3137,6 @@ ts,symbol,event,direction,module,grade,detail
 2026-11-30T21:02:00Z,*,scan,,,,v1.1 universe=200 regime=BTC_DOWN signals=0 armed=0 open=22 pending=2 equity=9251.85 closed=356
 2026-11-30T22:02:00Z,*,scan,,,,v1.1 universe=201 regime=BTC_DOWN signals=0 armed=0 open=22 pending=2 equity=9251.85 closed=356
 2026-11-30T23:02:01Z,*,scan,,,,v1.1 universe=201 regime=BTC_DOWN signals=0 armed=0 open=22 pending=2 equity=9251.85 closed=356
+2026-12-01T00:02:00Z,PYTHUSDT,confirm_failed,SHORT,SHORT_TAIL,A,close 0.04659 >= level 0.04423
+2026-12-01T00:02:00Z,RIVERUSDT,open,SHORT,XREV_SHORT,C,entry 0.8234
+2026-12-01T00:02:00Z,*,scan,,,,v1.1 universe=202 regime=BTC_DOWN signals=1 armed=1 open=23 pending=1 equity=9251.85 closed=356
