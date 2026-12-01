@@ -3171,3 +3171,6 @@ ts,symbol,event,direction,module,grade,detail
 2026-12-01T04:02:00Z,AVAXUSDT,skip_cap,LONG,LONG_MAJ,C,
 2026-12-01T04:02:00Z,ARBUSDT,skip_cap,LONG,LONG_MAJ,C,
 2026-12-01T04:02:00Z,*,scan,,,,v1.1 universe=200 regime=BTC_UP signals=25 armed=10 open=20 pending=10 equity=9249.16 closed=359
+2026-12-01T05:02:00Z,LTCUSDT,exit_due,LONG,LONG_MAJ,C,+0.121R gross +0.084R net
+2026-12-01T05:02:00Z,BERAUSDT,stop,SHORT,SHORT_TAIL,A,stop 0.08027088 exit 0.08027088 bar 2026-12-01T04:00:00Z net -0.944R
+2026-12-01T05:02:00Z,*,scan,,,,v1.1 universe=201 regime=BTC_UP signals=0 armed=0 open=18 pending=10 equity=9238.45 closed=361

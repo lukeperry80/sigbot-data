@@ -9559,3 +9559,14 @@ Risk    0.12% of equity if stopped
 Valid until <b>2026-12-02 02:02</b>
 Why     mom rank 0.32 | liq rank 66 | BTC_UP
 <i>No position yet — waiting for the fill.</i>
+===== 2026-12-01 05:03:29 UTC
+⏰ <b>EXIT NOW — LTCUSDT LONG</b>
+LONG_MAJ, grade C  |  stop was <code>41.504908</code>
+Entry <code>43.65</code>  Mark <code>43.91</code>
+Result <b>+0.12R gross / +0.08R net</b>
+Close this position now.
+===== 2026-12-01 05:03:30 UTC
+🛑 <b>STOPPED — BERAUSDT SHORT</b>
+SHORT_TAIL, grade A
+Entry <code>0.0732</code>  Stop <code>0.08027088</code>  Exit <code>0.08027088</code>
+Loss  <b>-0.94R net</b> ≈ 0.12% of equity
