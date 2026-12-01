@@ -3203,3 +3203,8 @@ ts,symbol,event,direction,module,grade,detail
 2026-12-01T14:02:00Z,*,scan,,,,v1.1 universe=201 regime=BTC_UP signals=0 armed=0 open=27 pending=3 equity=9234.45 closed=362
 2026-12-01T15:02:00Z,SOLUSDT,fill,LONG,LONG_MAJ,A,entry 72.88 level 72.88 bar 2026-12-01T14:00:00Z
 2026-12-01T15:02:00Z,*,scan,,,,v1.1 universe=200 regime=BTC_UP signals=0 armed=0 open=28 pending=2 equity=9234.45 closed=362
+2026-12-01T16:02:00Z,NEARUSDT,expired,LONG,LONG_MAJ,A,level 3.143
+2026-12-01T16:02:00Z,ENAUSDT,expired,LONG,LONG_MAJ,A,level 0.10499
+2026-12-01T16:02:00Z,TRUMPUSDT,setup,LONG,LONG_MAJ,A,limit level 0.868
+2026-12-01T16:02:00Z,XPLUSDT,setup,LONG,LONG_MAJ,A,limit level 0.04702
+2026-12-01T16:02:00Z,*,scan,,,,v1.1 universe=199 regime=BTC_UP signals=2 armed=2 open=28 pending=2 equity=9234.45 closed=362
