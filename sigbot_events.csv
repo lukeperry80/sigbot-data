@@ -3254,3 +3254,4 @@ ts,symbol,event,direction,module,grade,detail
 2026-12-02T16:02:00Z,*,scan,,,,v1.1 universe=196 regime=BTC_DOWN signals=2 armed=1 open=23 pending=5 equity=9242.95 closed=370
 2026-12-02T17:02:00Z,PONSUSDT,exit_due,LONG,LONG_MAJ,A,+1.789R gross +1.773R net
 2026-12-02T17:02:00Z,*,scan,,,,v1.1 universe=194 regime=BTC_DOWN signals=0 armed=0 open=22 pending=5 equity=9263.80 closed=371
+2026-12-02T18:02:00Z,*,scan,,,,v1.1 universe=193 regime=BTC_DOWN signals=0 armed=0 open=22 pending=5 equity=9263.80 closed=371
