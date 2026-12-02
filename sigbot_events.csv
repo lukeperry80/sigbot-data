@@ -3267,3 +3267,4 @@ ts,symbol,event,direction,module,grade,detail
 2026-12-02T21:02:00Z,*,scan,,,,v1.1 universe=195 regime=BTC_DOWN signals=0 armed=0 open=23 pending=3 equity=9252.14 closed=372
 2026-12-02T22:02:00Z,1000PEPEUSDT,stop,LONG,LONG_MAJ,A,stop 0.0033837527 exit 0.0033837527 bar 2026-12-02T21:00:00Z net -1.007R
 2026-12-02T22:02:00Z,*,scan,,,,v1.1 universe=195 regime=BTC_DOWN signals=0 armed=0 open=22 pending=3 equity=9240.51 closed=373
+2026-12-02T23:02:01Z,*,scan,,,,v1.1 universe=194 regime=BTC_DOWN signals=0 armed=0 open=22 pending=3 equity=9240.51 closed=373
