@@ -9737,3 +9737,9 @@ Risk    0.12% of equity if stopped
 Qty     <code>5271.28</code>
 Exit by <b>2026-12-07 08:00</b>
 Why     mom rank 0.76 | liq rank 71 | BTC_UP
+===== 2026-12-02 05:03:31 UTC
+⏰ <b>EXIT NOW — ORCAUSDT LONG</b>
+LONG_MAJ, grade A  |  stop was <code>1.1566649</code>
+Entry <code>1.225</code>  Mark <code>1.257</code>
+Result <b>+0.47R gross / +0.45R net</b>
+Close this position now.
