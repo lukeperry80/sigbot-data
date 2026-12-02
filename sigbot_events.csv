@@ -3232,3 +3232,5 @@ ts,symbol,event,direction,module,grade,detail
 2026-12-02T07:02:00Z,*,scan,,,,v1.1 universe=199 regime=BTC_DOWN signals=0 armed=0 open=28 pending=0 equity=9227.76 closed=364
 2026-12-02T08:02:00Z,THEUSDT,setup,SHORT,SHORT_TAIL,A,confirm level 0.02556
 2026-12-02T08:02:00Z,*,scan,,,,v1.1 universe=199 regime=BTC_DOWN signals=1 armed=1 open=28 pending=1 equity=9227.76 closed=364
+2026-12-02T09:02:00Z,BCHUSDT,exit_due,LONG,LONG_MAJ,C,+0.229R gross +0.216R net
+2026-12-02T09:02:00Z,*,scan,,,,v1.1 universe=198 regime=BTC_DOWN signals=0 armed=0 open=27 pending=1 equity=9228.53 closed=365

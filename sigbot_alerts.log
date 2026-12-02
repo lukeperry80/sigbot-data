@@ -9757,3 +9757,9 @@ Risk    0.12% of equity if stopped
 Valid until <b>2026-12-03 02:00</b>
 Why     mom rank 0.16 | liq rank 82 | BTC_DOWN
 <i>No position yet — waiting for the fill.</i>
+===== 2026-12-02 09:03:28 UTC
+⏰ <b>EXIT NOW — BCHUSDT LONG</b>
+LONG_MAJ, grade C  |  stop was <code>201.15068</code>
+Entry <code>211.39</code>  Mark <code>213.73</code>
+Result <b>+0.23R gross / +0.22R net</b>
+Close this position now.
