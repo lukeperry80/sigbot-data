@@ -9809,3 +9809,14 @@ Risk    0.12% of equity if stopped
 Valid until <b>2026-12-03 06:00</b>
 Why     mom rank 0.07 | liq rank 95 | BTC_DOWN
 <i>No position yet — waiting for the fill.</i>
+===== 2026-12-02 15:03:27 UTC
+⏰ <b>EXIT NOW — CASHCATUSDT LONG</b>
+LONG_MAJ, grade A  |  stop was <code>0.039653409</code>
+Entry <code>0.04422</code>  Mark <code>0.05574</code>
+Result <b>+2.52R gross / +2.55R net</b>
+Close this position now.
+===== 2026-12-02 15:03:29 UTC
+🛑 <b>STOPPED — HUSDT SHORT</b>
+SHORT_TAIL, grade A
+Entry <code>0.00929</code>  Stop <code>0.0081715639</code>  Exit <code>0.0081715639</code>
+Loss  <b>+0.83R net</b> ≈ 0.10% of equity

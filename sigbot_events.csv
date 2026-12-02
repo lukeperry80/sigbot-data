@@ -3245,3 +3245,6 @@ ts,symbol,event,direction,module,grade,detail
 2026-12-02T12:02:00Z,*,scan,,,,v1.1 universe=200 regime=BTC_DOWN signals=5 armed=4 open=25 pending=5 equity=9206.93 closed=367
 2026-12-02T13:02:00Z,*,scan,,,,v1.1 universe=199 regime=BTC_DOWN signals=0 armed=0 open=25 pending=5 equity=9206.93 closed=367
 2026-12-02T14:02:00Z,*,scan,,,,v1.1 universe=198 regime=BTC_DOWN signals=0 armed=0 open=25 pending=5 equity=9206.93 closed=367
+2026-12-02T15:02:00Z,CASHCATUSDT,exit_due,LONG,LONG_MAJ,A,+2.523R gross +2.549R net
+2026-12-02T15:02:00Z,HUSDT,stop,SHORT,SHORT_TAIL,A,stop 0.0081715639 exit 0.0081715639 bar 2026-12-02T14:00:00Z net +0.826R
+2026-12-02T15:02:00Z,*,scan,,,,v1.1 universe=197 regime=BTC_DOWN signals=0 armed=0 open=23 pending=5 equity=9246.55 closed=369
