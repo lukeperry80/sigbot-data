@@ -3238,3 +3238,8 @@ ts,symbol,event,direction,module,grade,detail
 2026-12-02T11:02:00Z,RIVERUSDT,stop,LONG,LONG_MAJ,A,stop 0.6811745 exit 0.6811745 bar 2026-12-02T10:00:00Z net -1.004R
 2026-12-02T11:02:00Z,BERAUSDT,stop,LONG,LONG_MAJ,A,stop 0.075730938 exit 0.075730938 bar 2026-12-02T10:00:00Z net -0.866R
 2026-12-02T11:02:00Z,*,scan,,,,v1.1 universe=199 regime=BTC_DOWN signals=0 armed=0 open=25 pending=1 equity=9206.93 closed=367
+2026-12-02T12:02:00Z,BANKUSDT,setup,SHORT,SHORT_TAIL,A,confirm level 0.01402
+2026-12-02T12:02:00Z,STRKUSDT,setup,SHORT,SHORT_TAIL,A,confirm level 0.02672
+2026-12-02T12:02:00Z,CFGUSDT,setup,SHORT,SHORT_TAIL,A,confirm level 0.05066
+2026-12-02T12:02:00Z,ROBOUSDT,setup,SHORT,SHORT_TAIL,A,confirm level 0.002907
+2026-12-02T12:02:00Z,*,scan,,,,v1.1 universe=200 regime=BTC_DOWN signals=5 armed=4 open=25 pending=5 equity=9206.93 closed=367
