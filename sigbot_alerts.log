@@ -9743,3 +9743,8 @@ LONG_MAJ, grade A  |  stop was <code>1.1566649</code>
 Entry <code>1.225</code>  Mark <code>1.257</code>
 Result <b>+0.47R gross / +0.45R net</b>
 Close this position now.
+===== 2026-12-02 06:03:29 UTC
+🛑 <b>STOPPED — BARDUSDT SHORT</b>
+SHORT_TAIL, grade A
+Entry <code>0.07233</code>  Stop <code>0.080380474</code>  Exit <code>0.080380474</code>
+Loss  <b>-1.03R net</b> ≈ 0.13% of equity

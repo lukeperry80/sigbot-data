@@ -3227,3 +3227,5 @@ ts,symbol,event,direction,module,grade,detail
 2026-12-02T04:02:00Z,*,scan,,,,v1.1 universe=200 regime=BTC_DOWN signals=1 armed=0 open=30 pending=0 equity=9234.45 closed=362
 2026-12-02T05:02:00Z,ORCAUSDT,exit_due,LONG,LONG_MAJ,A,+0.468R gross +0.451R net
 2026-12-02T05:02:00Z,*,scan,,,,v1.1 universe=199 regime=BTC_DOWN signals=0 armed=0 open=29 pending=0 equity=9239.76 closed=363
+2026-12-02T06:02:00Z,BARDUSDT,stop,SHORT,SHORT_TAIL,A,stop 0.080380474 exit 0.080380474 bar 2026-12-02T05:00:00Z net -1.029R
+2026-12-02T06:02:00Z,*,scan,,,,v1.1 universe=198 regime=BTC_DOWN signals=0 armed=0 open=28 pending=0 equity=9227.76 closed=364
