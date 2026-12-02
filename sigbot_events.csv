@@ -3248,3 +3248,7 @@ ts,symbol,event,direction,module,grade,detail
 2026-12-02T15:02:00Z,CASHCATUSDT,exit_due,LONG,LONG_MAJ,A,+2.523R gross +2.549R net
 2026-12-02T15:02:00Z,HUSDT,stop,SHORT,SHORT_TAIL,A,stop 0.0081715639 exit 0.0081715639 bar 2026-12-02T14:00:00Z net +0.826R
 2026-12-02T15:02:00Z,*,scan,,,,v1.1 universe=197 regime=BTC_DOWN signals=0 armed=0 open=23 pending=5 equity=9246.55 closed=369
+2026-12-02T16:02:00Z,THEUSDT,fill,SHORT,SHORT_TAIL,A,confirmed 0.02525
+2026-12-02T16:02:00Z,MNTUSDT,stop,LONG,LONG_MAJ,C,stop 0.37997948 exit 0.37997948 bar 2026-12-02T15:00:00Z net -1.033R
+2026-12-02T16:02:00Z,ACTUSDT,setup,SHORT,SHORT_TAIL,A,confirm level 0.006663
+2026-12-02T16:02:00Z,*,scan,,,,v1.1 universe=196 regime=BTC_DOWN signals=2 armed=1 open=23 pending=5 equity=9242.95 closed=370
