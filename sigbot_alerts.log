@@ -9849,3 +9849,39 @@ LONG_MAJ, grade A  |  stop was <code>0.086131872</code>
 Entry <code>0.0977</code>  Mark <code>0.1184</code>
 Result <b>+1.79R gross / +1.77R net</b>
 Close this position now.
+===== 2026-12-02 20:03:31 UTC
+<b>🔴 SHORT FILLED  STRKUSDT</b>
+Grade <b>A</b>  (SHORT_TAIL)
+Entry   <code>0.02573</code>
+Stop    <code>0.028534392</code>  (10.9% away = 1R)
+Risk    0.12% of equity if stopped
+Qty     <code>4129.15</code>
+Exit by <b>2026-12-13 06:00</b>
+Why     mom rank 0.16 | liq rank 66 | BTC_DOWN
+===== 2026-12-02 20:03:32 UTC
+<b>🔴 SHORT FILLED  CFGUSDT</b>
+Grade <b>A</b>  (SHORT_TAIL)
+Entry   <code>0.05024</code>
+Stop    <code>0.056161428</code>  (11.8% away = 1R)
+Risk    0.12% of equity if stopped
+Qty     <code>1955.57</code>
+Exit by <b>2026-12-13 06:00</b>
+Why     mom rank 0.06 | liq rank 74 | BTC_DOWN
+===== 2026-12-02 20:03:33 UTC
+<b>🟡 SHORT SETUP  APEUSDT</b>
+Grade <b>A</b>  (SHORT_TAIL)
+Level   <code>0.06643</code>  (needs 4h close confirm)
+Stop    <code>0.071759288</code>  (8.0% away = 1R)
+Risk    0.12% of equity if stopped
+Valid until <b>2026-12-03 14:00</b>
+Why     mom rank 0.05 | liq rank 115 | BTC_DOWN
+<i>No position yet — waiting for the fill.</i>
+===== 2026-12-02 20:03:34 UTC
+<b>🟡 SHORT SETUP  PIPPINUSDT</b>
+Grade <b>A</b>  (SHORT_TAIL)
+Level   <code>0.01378</code>  (needs 4h close confirm)
+Stop    <code>0.01486147</code>  (7.8% away = 1R)
+Risk    0.12% of equity if stopped
+Valid until <b>2026-12-03 14:00</b>
+Why     mom rank 0.07 | liq rank 142 | BTC_DOWN
+<i>No position yet — waiting for the fill.</i>
