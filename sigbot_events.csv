@@ -3230,3 +3230,5 @@ ts,symbol,event,direction,module,grade,detail
 2026-12-02T06:02:00Z,BARDUSDT,stop,SHORT,SHORT_TAIL,A,stop 0.080380474 exit 0.080380474 bar 2026-12-02T05:00:00Z net -1.029R
 2026-12-02T06:02:00Z,*,scan,,,,v1.1 universe=198 regime=BTC_DOWN signals=0 armed=0 open=28 pending=0 equity=9227.76 closed=364
 2026-12-02T07:02:00Z,*,scan,,,,v1.1 universe=199 regime=BTC_DOWN signals=0 armed=0 open=28 pending=0 equity=9227.76 closed=364
+2026-12-02T08:02:00Z,THEUSDT,setup,SHORT,SHORT_TAIL,A,confirm level 0.02556
+2026-12-02T08:02:00Z,*,scan,,,,v1.1 universe=199 regime=BTC_DOWN signals=1 armed=1 open=28 pending=1 equity=9227.76 closed=364
