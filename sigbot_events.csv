@@ -3244,3 +3244,4 @@ ts,symbol,event,direction,module,grade,detail
 2026-12-02T12:02:00Z,ROBOUSDT,setup,SHORT,SHORT_TAIL,A,confirm level 0.002907
 2026-12-02T12:02:00Z,*,scan,,,,v1.1 universe=200 regime=BTC_DOWN signals=5 armed=4 open=25 pending=5 equity=9206.93 closed=367
 2026-12-02T13:02:00Z,*,scan,,,,v1.1 universe=199 regime=BTC_DOWN signals=0 armed=0 open=25 pending=5 equity=9206.93 closed=367
+2026-12-02T14:02:00Z,*,scan,,,,v1.1 universe=198 regime=BTC_DOWN signals=0 armed=0 open=25 pending=5 equity=9206.93 closed=367
