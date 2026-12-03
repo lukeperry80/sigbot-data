@@ -3281,3 +3281,5 @@ ts,symbol,event,direction,module,grade,detail
 2026-12-03T04:02:00Z,FFUSDT,setup,SHORT,SHORT_TAIL,A,confirm level 0.08137
 2026-12-03T04:02:00Z,ZROUSDT,setup,SHORT,SHORT_TAIL,A,confirm level 1.044
 2026-12-03T04:02:00Z,*,scan,,,,v1.1 universe=194 regime=BTC_DOWN signals=3 armed=2 open=21 pending=3 equity=9216.49 closed=375
+2026-12-03T05:02:00Z,BILLUSDT,stop,SHORT,XREV_SHORT,C,stop 0.00613695 exit 0.00613695 bar 2026-12-03T04:00:00Z net -0.721R
+2026-12-03T05:02:00Z,*,scan,,,,v1.1 universe=194 regime=BTC_DOWN signals=0 armed=0 open=20 pending=3 equity=9213.99 closed=376
