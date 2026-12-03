@@ -3355,3 +3355,4 @@ ts,symbol,event,direction,module,grade,detail
 2026-12-03T20:02:00Z,HAEDALUSDT,setup,SHORT,SHORT_TAIL,A,confirm level 0.01572
 2026-12-03T20:02:00Z,HUSDT,setup,SHORT,SHORT_TAIL,A,confirm level 0.00615
 2026-12-03T20:02:00Z,*,scan,,,,v1.1 universe=210 regime=BTC_DOWN signals=4 armed=4 open=14 pending=4 equity=9077.27 closed=388
+2026-12-03T21:02:00Z,*,scan,,,,v1.1 universe=213 regime=BTC_DOWN signals=0 armed=0 open=14 pending=4 equity=9077.27 closed=388
