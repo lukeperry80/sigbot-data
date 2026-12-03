@@ -18,7 +18,7 @@
    "qty": 787.7553708256124,
    "exit_alerted": false,
    "entry_fee_rate": 0.00075,
-   "last_bar_ts": 1796320800000
+   "last_bar_ts": 1796324400000
   },
   "METUSDT": {
    "symbol": "METUSDT",
@@ -36,7 +36,7 @@
    "qty": 549.319063802053,
    "exit_alerted": false,
    "entry_fee_rate": 0.00075,
-   "last_bar_ts": 1796320800000
+   "last_bar_ts": 1796324400000
   },
   "BEATUSDT": {
    "symbol": "BEATUSDT",
@@ -54,7 +54,7 @@
    "qty": 1801.9909614717894,
    "exit_alerted": false,
    "entry_fee_rate": 0.00075,
-   "last_bar_ts": 1796320800000
+   "last_bar_ts": 1796324400000
   },
   "BMTUSDT": {
    "symbol": "BMTUSDT",
@@ -72,7 +72,7 @@
    "qty": 7948.768593159085,
    "exit_alerted": false,
    "entry_fee_rate": 0.00075,
-   "last_bar_ts": 1796320800000
+   "last_bar_ts": 1796324400000
   },
   "DOSUSDT": {
    "symbol": "DOSUSDT",
@@ -90,7 +90,7 @@
    "qty": 966.5809943549194,
    "exit_alerted": false,
    "entry_fee_rate": 0.00075,
-   "last_bar_ts": 1796320800000
+   "last_bar_ts": 1796324400000
   },
   "USELESSUSDT": {
    "symbol": "USELESSUSDT",
@@ -108,7 +108,7 @@
    "qty": 1755.9308794289666,
    "exit_alerted": false,
    "entry_fee_rate": 0.0002,
-   "last_bar_ts": 1796320800000
+   "last_bar_ts": 1796324400000
   },
   "THEUSDT": {
    "symbol": "THEUSDT",
@@ -126,7 +126,7 @@
    "qty": 2868.9797743810745,
    "exit_alerted": false,
    "entry_fee_rate": 0.00075,
-   "last_bar_ts": 1796320800000
+   "last_bar_ts": 1796324400000
   },
   "CFGUSDT": {
    "symbol": "CFGUSDT",
@@ -144,7 +144,7 @@
    "qty": 1955.5669176878316,
    "exit_alerted": false,
    "entry_fee_rate": 0.00075,
-   "last_bar_ts": 1796320800000
+   "last_bar_ts": 1796324400000
   },
   "ZROUSDT": {
    "symbol": "ZROUSDT",
@@ -162,7 +162,7 @@
    "qty": 57.26241177911564,
    "exit_alerted": false,
    "entry_fee_rate": 0.00075,
-   "last_bar_ts": 1796320800000
+   "last_bar_ts": 1796324400000
   },
   "ERAUSDT": {
    "symbol": "ERAUSDT",
@@ -175,12 +175,12 @@
    "stop": 0.06203105893183158,
    "R": 0.0065310589318315765,
    "exit_due_ts": 1797177600000,
-   "best": 0.05373,
+   "best": 0.05339,
    "risk_amt": 11.346588777409172,
    "qty": 1737.3275751819199,
    "exit_alerted": false,
    "entry_fee_rate": 0.00075,
-   "last_bar_ts": 1796320800000
+   "last_bar_ts": 1796324400000
   },
   "PIPPINUSDT": {
    "symbol": "PIPPINUSDT",
@@ -198,7 +198,7 @@
    "qty": 5612.536095704677,
    "exit_alerted": false,
    "entry_fee_rate": 0.00075,
-   "last_bar_ts": 1796320800000
+   "last_bar_ts": 1796324400000
   },
   "IRYSUSDT": {
    "symbol": "IRYSUSDT",
@@ -216,7 +216,7 @@
    "qty": 9377.028712970456,
    "exit_alerted": false,
    "entry_fee_rate": 0.00075,
-   "last_bar_ts": 1796320800000
+   "last_bar_ts": 1796324400000
   },
   "DATAUSDT": {
    "symbol": "DATAUSDT",
@@ -234,7 +234,7 @@
    "qty": 1302.429060574845,
    "exit_alerted": false,
    "entry_fee_rate": 0.00075,
-   "last_bar_ts": 1796320800000
+   "last_bar_ts": 1796324400000
   },
   "BREVUSDT": {
    "symbol": "BREVUSDT",
@@ -252,7 +252,7 @@
    "qty": 2011.366229026697,
    "exit_alerted": false,
    "entry_fee_rate": 0.00075,
-   "last_bar_ts": 1796320800000
+   "last_bar_ts": 1796324400000
   }
  },
  "pending": {
@@ -263,33 +263,63 @@
    "grade": "A",
    "size_mult": 1.0,
    "kind": "confirm",
-   "level": 0.002834,
-   "atr": 0.0002121738048334507,
-   "created_ts": 1796299320938,
-   "expires_ts": 1796328000000,
+   "level": 0.002623,
+   "atr": 0.0002143590467417572,
+   "created_ts": 1796328120930,
+   "expires_ts": 1796356800000,
    "liq_rank": 102,
    "regime": "BTC_DOWN",
-   "note": "mom rank 0.10"
+   "note": "mom rank 0.09"
   },
-  "REUSDT": {
-   "symbol": "REUSDT",
+  "UAIUSDT": {
+   "symbol": "UAIUSDT",
    "direction": "SHORT",
    "module": "SHORT_TAIL",
    "grade": "A",
    "size_mult": 1.0,
    "kind": "confirm",
-   "level": 0.1903,
-   "atr": 0.010920592367825263,
-   "created_ts": 1796299320938,
-   "expires_ts": 1796328000000,
-   "liq_rank": 128,
+   "level": 0.02446,
+   "atr": 0.001372089252781023,
+   "created_ts": 1796328120930,
+   "expires_ts": 1796356800000,
+   "liq_rank": 206,
    "regime": "BTC_DOWN",
-   "note": "mom rank 0.19"
+   "note": "mom rank 0.10"
+  },
+  "HAEDALUSDT": {
+   "symbol": "HAEDALUSDT",
+   "direction": "SHORT",
+   "module": "SHORT_TAIL",
+   "grade": "A",
+   "size_mult": 1.0,
+   "kind": "confirm",
+   "level": 0.01572,
+   "atr": 0.0009382575477671198,
+   "created_ts": 1796328120930,
+   "expires_ts": 1796356800000,
+   "liq_rank": 71,
+   "regime": "BTC_DOWN",
+   "note": "mom rank 0.15"
+  },
+  "HUSDT": {
+   "symbol": "HUSDT",
+   "direction": "SHORT",
+   "module": "SHORT_TAIL",
+   "grade": "A",
+   "size_mult": 1.0,
+   "kind": "confirm",
+   "level": 0.00615,
+   "atr": 0.000689408620211576,
+   "created_ts": 1796328120930,
+   "expires_ts": 1796356800000,
+   "liq_rank": 86,
+   "regime": "BTC_DOWN",
+   "note": "mom rank 0.01"
   }
  },
- "last_4h": 1796313600000,
+ "last_4h": 1796328000000,
  "last_day": 1796256000000,
- "last_run_ms": 1796324520917,
+ "last_run_ms": 1796328120930,
  "closed": [
   {
    "symbol": "MAGICUSDT",
