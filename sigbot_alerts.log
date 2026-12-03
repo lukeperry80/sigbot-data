@@ -10077,3 +10077,35 @@ Why     mom rank 0.07 | liq rank 165 | BTC_DOWN
 SHORT_TAIL, grade A
 Entry <code>0.02573</code>  Stop <code>0.028534392</code>  Exit <code>0.028534392</code>
 Loss  <b>-1.01R net</b> ≈ 0.13% of equity
+===== 2026-12-03 12:03:32 UTC
+<b>🔴 SHORT FILLED  ZROUSDT</b>
+Grade <b>A</b>  (SHORT_TAIL)
+Entry   <code>0.9242</code>
+Stop    <code>1.1227644</code>  (21.5% away = 1R)
+Risk    0.12% of equity if stopped
+Qty     <code>57.2624</code>
+Exit by <b>2026-12-13 22:00</b>
+Why     mom rank 0.08 | liq rank 52 | BTC_DOWN
+===== 2026-12-03 12:03:33 UTC
+🛑 <b>STOPPED — ZECUSDT LONG</b>
+LONG_MAJ, grade A
+Entry <code>765.94</code>  Stop <code>703.20032</code>  Exit <code>703.20032</code>
+Loss  <b>-1.02R net</b> ≈ 0.13% of equity
+===== 2026-12-03 12:03:34 UTC
+<b>🟡 SHORT SETUP  ROBOUSDT</b>
+Grade <b>A</b>  (SHORT_TAIL)
+Level   <code>0.002834</code>  (needs 4h close confirm)
+Stop    <code>0.0032583476</code>  (15.0% away = 1R)
+Risk    0.12% of equity if stopped
+Valid until <b>2026-12-04 06:00</b>
+Why     mom rank 0.10 | liq rank 102 | BTC_DOWN
+<i>No position yet — waiting for the fill.</i>
+===== 2026-12-03 12:03:35 UTC
+<b>🟡 SHORT SETUP  REUSDT</b>
+Grade <b>A</b>  (SHORT_TAIL)
+Level   <code>0.1903</code>  (needs 4h close confirm)
+Stop    <code>0.21214118</code>  (11.5% away = 1R)
+Risk    0.12% of equity if stopped
+Valid until <b>2026-12-04 06:00</b>
+Why     mom rank 0.19 | liq rank 128 | BTC_DOWN
+<i>No position yet — waiting for the fill.</i>

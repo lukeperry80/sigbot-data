@@ -3315,3 +3315,20 @@ ts,symbol,event,direction,module,grade,detail
 2026-12-03T09:02:00Z,*,scan,,,,v1.1 universe=199 regime=BTC_DOWN signals=0 armed=0 open=10 pending=11 equity=9096.22 closed=386
 2026-12-03T10:02:00Z,*,scan,,,,v1.1 universe=203 regime=BTC_DOWN signals=0 armed=0 open=10 pending=11 equity=9096.22 closed=386
 2026-12-03T11:02:00Z,*,scan,,,,v1.1 universe=204 regime=BTC_DOWN signals=0 armed=0 open=10 pending=11 equity=9096.22 closed=386
+2026-12-03T12:02:00Z,FFUSDT,confirm_failed,SHORT,SHORT_TAIL,A,close 0.08654 >= level 0.08137
+2026-12-03T12:02:00Z,ZROUSDT,fill,SHORT,SHORT_TAIL,A,confirmed 0.9242
+2026-12-03T12:02:00Z,ZECUSDT,stop,LONG,LONG_MAJ,A,stop 703.20032 exit 703.20032 bar 2026-12-03T11:00:00Z net -1.020R
+2026-12-03T12:02:00Z,ROBOUSDT,setup,SHORT,SHORT_TAIL,A,confirm level 0.002834
+2026-12-03T12:02:00Z,REUSDT,setup,SHORT,SHORT_TAIL,A,confirm level 0.1903
+2026-12-03T12:02:00Z,EIGENUSDT,skip_module_cap,SHORT,SHORT_TAIL,A,
+2026-12-03T12:02:00Z,HMSTRUSDT,skip_module_cap,SHORT,SHORT_TAIL,A,
+2026-12-03T12:02:00Z,PUFFERUSDT,skip_module_cap,SHORT,SHORT_TAIL,A,
+2026-12-03T12:02:00Z,ZAMAUSDT,skip_module_cap,SHORT,SHORT_TAIL,A,
+2026-12-03T12:02:00Z,UAIUSDT,skip_module_cap,SHORT,SHORT_TAIL,A,
+2026-12-03T12:02:00Z,ARIAUSDT,skip_module_cap,SHORT,SHORT_TAIL,A,
+2026-12-03T12:02:00Z,ICNTUSDT,skip_module_cap,SHORT,SHORT_TAIL,A,
+2026-12-03T12:02:00Z,MONUSDT,skip_module_cap,SHORT,SHORT_TAIL,A,
+2026-12-03T12:02:00Z,VIRTUALUSDT,skip_module_cap,SHORT,SHORT_TAIL,A,
+2026-12-03T12:02:00Z,ASTERUSDT,skip_module_cap,SHORT,SHORT_TAIL,A,
+2026-12-03T12:02:00Z,APEUSDT,skip_module_cap,SHORT,SHORT_TAIL,A,
+2026-12-03T12:02:00Z,*,scan,,,,v1.1 universe=204 regime=BTC_DOWN signals=21 armed=2 open=10 pending=11 equity=9084.38 closed=387
