@@ -3333,3 +3333,5 @@ ts,symbol,event,direction,module,grade,detail
 2026-12-03T12:02:00Z,APEUSDT,skip_module_cap,SHORT,SHORT_TAIL,A,
 2026-12-03T12:02:00Z,*,scan,,,,v1.1 universe=204 regime=BTC_DOWN signals=21 armed=2 open=10 pending=11 equity=9084.38 closed=387
 2026-12-03T13:02:00Z,*,scan,,,,v1.1 universe=207 regime=BTC_DOWN signals=0 armed=0 open=10 pending=11 equity=9084.38 closed=387
+2026-12-03T14:02:00Z,ZKUSDT,stop,SHORT,SHORT_TAIL,A,stop 0.0064795665 exit 0.0064795665 bar 2026-12-03T13:00:00Z net -0.598R
+2026-12-03T14:02:00Z,*,scan,,,,v1.1 universe=209 regime=BTC_DOWN signals=0 armed=0 open=9 pending=11 equity=9077.27 closed=388
