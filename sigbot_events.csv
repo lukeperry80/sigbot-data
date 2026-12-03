@@ -3346,3 +3346,4 @@ ts,symbol,event,direction,module,grade,detail
 2026-12-03T16:02:00Z,BREVUSDT,fill,SHORT,SHORT_TAIL,A,confirmed 0.05209
 2026-12-03T16:02:00Z,BANKUSDT,confirm_failed,SHORT,SHORT_TAIL,A,close 0.01397 >= level 0.01366
 2026-12-03T16:02:00Z,*,scan,,,,v1.1 universe=211 regime=BTC_DOWN signals=0 armed=0 open=14 pending=2 equity=9077.27 closed=388
+2026-12-03T17:02:00Z,*,scan,,,,v1.1 universe=212 regime=BTC_DOWN signals=0 armed=0 open=14 pending=2 equity=9077.27 closed=388
