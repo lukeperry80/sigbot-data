@@ -3268,3 +3268,8 @@ ts,symbol,event,direction,module,grade,detail
 2026-12-02T22:02:00Z,1000PEPEUSDT,stop,LONG,LONG_MAJ,A,stop 0.0033837527 exit 0.0033837527 bar 2026-12-02T21:00:00Z net -1.007R
 2026-12-02T22:02:00Z,*,scan,,,,v1.1 universe=195 regime=BTC_DOWN signals=0 armed=0 open=22 pending=3 equity=9240.51 closed=373
 2026-12-02T23:02:01Z,*,scan,,,,v1.1 universe=194 regime=BTC_DOWN signals=0 armed=0 open=22 pending=3 equity=9240.51 closed=373
+2026-12-03T00:02:00Z,ACTUSDT,confirm_failed,SHORT,SHORT_TAIL,A,close 0.007055 >= level 0.006663
+2026-12-03T00:02:00Z,BTCUSDT,stop,LONG,LONG_MAJ,A,stop 58806.859 exit 58806.859 bar 2026-12-02T23:00:00Z net -1.032R
+2026-12-03T00:02:00Z,ICNTUSDT,setup,SHORT,SHORT_TAIL,A,confirm level 0.2723
+2026-12-03T00:02:00Z,BILLUSDT,open,SHORT,XREV_SHORT,C,entry 0.005733
+2026-12-03T00:02:00Z,*,scan,,,,v1.1 universe=194 regime=BTC_DOWN signals=4 armed=2 open=22 pending=3 equity=9228.60 closed=374

@@ -9895,3 +9895,26 @@ Loss  <b>-1.00R net</b> ≈ 0.12% of equity
 LONG_MAJ, grade A
 Entry <code>0.003627</code>  Stop <code>0.0033837527</code>  Exit <code>0.0033837527</code>
 Loss  <b>-1.01R net</b> ≈ 0.13% of equity
+===== 2026-12-03 00:03:42 UTC
+🛑 <b>STOPPED — BTCUSDT LONG</b>
+LONG_MAJ, grade A
+Entry <code>60978.3</code>  Stop <code>58806.859</code>  Exit <code>58806.859</code>
+Loss  <b>-1.03R net</b> ≈ 0.13% of equity
+===== 2026-12-03 00:03:44 UTC
+<b>🟡 SHORT SETUP  ICNTUSDT</b>
+Grade <b>A</b>  (SHORT_TAIL)
+Level   <code>0.2723</code>  (needs 4h close confirm)
+Stop    <code>0.31767625</code>  (16.7% away = 1R)
+Risk    0.12% of equity if stopped
+Valid until <b>2026-12-03 18:00</b>
+Why     mom rank 0.13 | liq rank 63 | BTC_DOWN
+<i>No position yet — waiting for the fill.</i>
+===== 2026-12-03 00:03:45 UTC
+<b>🔴 SHORT FILLED  BILLUSDT</b>
+Grade <b>C</b>  (XREV_SHORT)
+Entry   <code>0.005733</code>
+Stop    <code>0.0063063</code>  (10.0% away = 1R)
+Risk    0.04% of equity if stopped
+Qty     <code>6036.5</code>
+Exit by <b>2026-12-04 10:00</b>
+Why     6h ret +20.5% | liq rank 179 | BTC_DOWN
