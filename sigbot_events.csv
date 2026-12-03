@@ -3275,3 +3275,4 @@ ts,symbol,event,direction,module,grade,detail
 2026-12-03T00:02:00Z,*,scan,,,,v1.1 universe=194 regime=BTC_DOWN signals=4 armed=2 open=22 pending=3 equity=9228.60 closed=374
 2026-12-03T01:02:00Z,AXISUSDT,stop,SHORT,SHORT_TAIL,A,stop 0.074287425 exit 0.074287425 bar 2026-12-03T00:00:00Z net -1.042R
 2026-12-03T01:02:00Z,*,scan,,,,v1.1 universe=195 regime=BTC_DOWN signals=0 armed=0 open=21 pending=3 equity=9216.49 closed=375
+2026-12-03T02:02:00Z,*,scan,,,,v1.1 universe=196 regime=BTC_DOWN signals=0 armed=0 open=21 pending=3 equity=9216.49 closed=375
