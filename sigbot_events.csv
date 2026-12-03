@@ -3336,3 +3336,13 @@ ts,symbol,event,direction,module,grade,detail
 2026-12-03T14:02:00Z,ZKUSDT,stop,SHORT,SHORT_TAIL,A,stop 0.0064795665 exit 0.0064795665 bar 2026-12-03T13:00:00Z net -0.598R
 2026-12-03T14:02:00Z,*,scan,,,,v1.1 universe=209 regime=BTC_DOWN signals=0 armed=0 open=9 pending=11 equity=9077.27 closed=388
 2026-12-03T15:02:00Z,*,scan,,,,v1.1 universe=210 regime=BTC_DOWN signals=0 armed=0 open=9 pending=11 equity=9077.27 closed=388
+2026-12-03T16:02:00Z,GRASSUSDT,confirm_failed,SHORT,SHORT_TAIL,A,close 0.3431 >= level 0.3362
+2026-12-03T16:02:00Z,BARDUSDT,confirm_failed,SHORT,SHORT_TAIL,A,close 0.06978 >= level 0.0682
+2026-12-03T16:02:00Z,ERAUSDT,fill,SHORT,SHORT_TAIL,A,confirmed 0.0555
+2026-12-03T16:02:00Z,PIPPINUSDT,fill,SHORT,SHORT_TAIL,A,confirmed 0.01251
+2026-12-03T16:02:00Z,IRYSUSDT,fill,SHORT,SHORT_TAIL,A,confirmed 0.013375
+2026-12-03T16:02:00Z,PENDLEUSDT,confirm_failed,SHORT,SHORT_TAIL,A,close 1.178 >= level 1.1378
+2026-12-03T16:02:00Z,DATAUSDT,fill,SHORT,SHORT_TAIL,A,confirmed 0.06878
+2026-12-03T16:02:00Z,BREVUSDT,fill,SHORT,SHORT_TAIL,A,confirmed 0.05209
+2026-12-03T16:02:00Z,BANKUSDT,confirm_failed,SHORT,SHORT_TAIL,A,close 0.01397 >= level 0.01366
+2026-12-03T16:02:00Z,*,scan,,,,v1.1 universe=211 regime=BTC_DOWN signals=0 armed=0 open=14 pending=2 equity=9077.27 closed=388

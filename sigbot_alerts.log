@@ -10114,3 +10114,48 @@ Why     mom rank 0.19 | liq rank 128 | BTC_DOWN
 SHORT_TAIL, grade A
 Entry <code>0.006144</code>  Stop <code>0.0064795665</code>  Exit <code>0.0064795665</code>
 Loss  <b>-0.60R net</b> ≈ 0.07% of equity
+===== 2026-12-03 16:03:36 UTC
+<b>🔴 SHORT FILLED  ERAUSDT</b>
+Grade <b>A</b>  (SHORT_TAIL)
+Entry   <code>0.0555</code>
+Stop    <code>0.062031059</code>  (11.8% away = 1R)
+Risk    0.12% of equity if stopped
+Qty     <code>1737.33</code>
+Exit by <b>2026-12-14 02:00</b>
+Why     mom rank 0.16 | liq rank 136 | BTC_DOWN
+===== 2026-12-03 16:03:38 UTC
+<b>🔴 SHORT FILLED  PIPPINUSDT</b>
+Grade <b>A</b>  (SHORT_TAIL)
+Entry   <code>0.01251</code>
+Stop    <code>0.014531651</code>  (16.2% away = 1R)
+Risk    0.12% of equity if stopped
+Qty     <code>5612.54</code>
+Exit by <b>2026-12-14 02:00</b>
+Why     mom rank 0.18 | liq rank 143 | BTC_DOWN
+===== 2026-12-03 16:03:39 UTC
+<b>🔴 SHORT FILLED  IRYSUSDT</b>
+Grade <b>A</b>  (SHORT_TAIL)
+Entry   <code>0.013375</code>
+Stop    <code>0.014585041</code>  (9.0% away = 1R)
+Risk    0.12% of equity if stopped
+Qty     <code>9377.03</code>
+Exit by <b>2026-12-14 02:00</b>
+Why     mom rank 0.02 | liq rank 144 | BTC_DOWN
+===== 2026-12-03 16:03:40 UTC
+<b>🔴 SHORT FILLED  DATAUSDT</b>
+Grade <b>A</b>  (SHORT_TAIL)
+Entry   <code>0.06878</code>
+Stop    <code>0.077491867</code>  (12.7% away = 1R)
+Risk    0.12% of equity if stopped
+Qty     <code>1302.43</code>
+Exit by <b>2026-12-14 02:00</b>
+Why     mom rank 0.13 | liq rank 162 | BTC_DOWN
+===== 2026-12-03 16:03:41 UTC
+<b>🔴 SHORT FILLED  BREVUSDT</b>
+Grade <b>A</b>  (SHORT_TAIL)
+Entry   <code>0.05209</code>
+Stop    <code>0.057731235</code>  (10.8% away = 1R)
+Risk    0.12% of equity if stopped
+Qty     <code>2011.37</code>
+Exit by <b>2026-12-14 02:00</b>
+Why     mom rank 0.06 | liq rank 164 | BTC_DOWN
