@@ -3277,3 +3277,7 @@ ts,symbol,event,direction,module,grade,detail
 2026-12-03T01:02:00Z,*,scan,,,,v1.1 universe=195 regime=BTC_DOWN signals=0 armed=0 open=21 pending=3 equity=9216.49 closed=375
 2026-12-03T02:02:00Z,*,scan,,,,v1.1 universe=196 regime=BTC_DOWN signals=0 armed=0 open=21 pending=3 equity=9216.49 closed=375
 2026-12-03T03:02:00Z,*,scan,,,,v1.1 universe=194 regime=BTC_DOWN signals=0 armed=0 open=21 pending=3 equity=9216.49 closed=375
+2026-12-03T04:02:00Z,PIPPINUSDT,confirm_failed,SHORT,SHORT_TAIL,A,close 0.01379 >= level 0.01378
+2026-12-03T04:02:00Z,FFUSDT,setup,SHORT,SHORT_TAIL,A,confirm level 0.08137
+2026-12-03T04:02:00Z,ZROUSDT,setup,SHORT,SHORT_TAIL,A,confirm level 1.044
+2026-12-03T04:02:00Z,*,scan,,,,v1.1 universe=194 regime=BTC_DOWN signals=3 armed=2 open=21 pending=3 equity=9216.49 closed=375

@@ -9923,3 +9923,21 @@ Why     6h ret +20.5% | liq rank 179 | BTC_DOWN
 SHORT_TAIL, grade A
 Entry <code>0.06597</code>  Stop <code>0.074287425</code>  Exit <code>0.074287425</code>
 Loss  <b>-1.04R net</b> ≈ 0.13% of equity
+===== 2026-12-03 04:03:32 UTC
+<b>🟡 SHORT SETUP  FFUSDT</b>
+Grade <b>A</b>  (SHORT_TAIL)
+Level   <code>0.08137</code>  (needs 4h close confirm)
+Stop    <code>0.088351896</code>  (8.6% away = 1R)
+Risk    0.12% of equity if stopped
+Valid until <b>2026-12-03 22:00</b>
+Why     mom rank 0.18 | liq rank 184 | BTC_DOWN
+<i>No position yet — waiting for the fill.</i>
+===== 2026-12-03 04:03:33 UTC
+<b>🟡 SHORT SETUP  ZROUSDT</b>
+Grade <b>A</b>  (SHORT_TAIL)
+Level   <code>1.044</code>  (needs 4h close confirm)
+Stop    <code>1.1227644</code>  (7.5% away = 1R)
+Risk    0.12% of equity if stopped
+Valid until <b>2026-12-03 22:00</b>
+Why     mom rank 0.08 | liq rank 52 | BTC_DOWN
+<i>No position yet — waiting for the fill.</i>
