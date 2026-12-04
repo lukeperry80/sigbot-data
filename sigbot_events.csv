@@ -3367,3 +3367,10 @@ ts,symbol,event,direction,module,grade,detail
 2026-12-04T01:02:00Z,*,scan,,,,v1.1 universe=213 regime=BTC_DOWN signals=0 armed=0 open=18 pending=5 equity=9077.27 closed=388
 2026-12-04T02:02:00Z,*,scan,,,,v1.1 universe=214 regime=BTC_DOWN signals=0 armed=0 open=18 pending=5 equity=9077.27 closed=388
 2026-12-04T03:02:00Z,*,scan,,,,v1.1 universe=214 regime=BTC_DOWN signals=0 armed=0 open=18 pending=5 equity=9077.27 closed=388
+2026-12-04T04:02:00Z,ROBOUSDT,confirm_failed,SHORT,SHORT_TAIL,A,close 0.002692 >= level 0.002623
+2026-12-04T04:02:00Z,UAIUSDT,confirm_failed,SHORT,SHORT_TAIL,A,close 0.02545 >= level 0.02446
+2026-12-04T04:02:00Z,HAEDALUSDT,fill,SHORT,SHORT_TAIL,A,confirmed 0.01564
+2026-12-04T04:02:00Z,EIGENUSDT,setup,SHORT,SHORT_TAIL,A,confirm level 0.0888
+2026-12-04T04:02:00Z,PUFFERUSDT,setup,SHORT,SHORT_TAIL,A,confirm level 0.01677
+2026-12-04T04:02:00Z,GRAMUSDT,setup,SHORT,SHORT_TAIL,A,confirm level 0.849
+2026-12-04T04:02:00Z,*,scan,,,,v1.1 universe=214 regime=BTC_DOWN signals=5 armed=3 open=19 pending=4 equity=9077.27 closed=388
