@@ -3394,3 +3394,13 @@ ts,symbol,event,direction,module,grade,detail
 2026-12-04T13:02:00Z,*,scan,,,,v1.1 universe=214 regime=BTC_UP signals=0 armed=0 open=23 pending=2 equity=9077.27 closed=388
 2026-12-04T14:02:00Z,*,scan,,,,v1.1 universe=215 regime=BTC_DOWN signals=0 armed=0 open=23 pending=2 equity=9077.27 closed=388
 2026-12-04T15:02:00Z,*,scan,,,,v1.1 universe=215 regime=BTC_DOWN signals=0 armed=0 open=23 pending=2 equity=9077.27 closed=388
+2026-12-04T16:02:00Z,ZKUSDT,fill,SHORT,SHORT_TAIL,A,confirmed 0.0054
+2026-12-04T16:02:00Z,GRASSUSDT,skip_module_cap,SHORT,SHORT_TAIL,A,
+2026-12-04T16:02:00Z,BANKUSDT,skip_module_cap,SHORT,SHORT_TAIL,A,
+2026-12-04T16:02:00Z,ESPORTSUSDT,skip_module_cap,SHORT,SHORT_TAIL,A,
+2026-12-04T16:02:00Z,SLXUSDT,skip_module_cap,SHORT,SHORT_TAIL,A,
+2026-12-04T16:02:00Z,VIRTUALUSDT,skip_module_cap,SHORT,SHORT_TAIL,A,
+2026-12-04T16:02:00Z,BLURUSDT,skip_module_cap,SHORT,SHORT_TAIL,A,
+2026-12-04T16:02:00Z,HUSDT,skip_module_cap,SHORT,SHORT_TAIL,A,
+2026-12-04T16:02:00Z,CRVUSDT,skip_module_cap,SHORT,SHORT_TAIL,A,
+2026-12-04T16:02:00Z,*,scan,,,,v1.1 universe=215 regime=BTC_DOWN signals=15 armed=0 open=24 pending=1 equity=9077.27 closed=388
