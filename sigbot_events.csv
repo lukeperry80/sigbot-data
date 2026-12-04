@@ -3430,3 +3430,5 @@ ts,symbol,event,direction,module,grade,detail
 2026-12-04T20:02:00Z,*,scan,,,,v1.1 universe=213 regime=BTC_DOWN signals=30 armed=1 open=24 pending=1 equity=9083.73 closed=389
 2026-12-04T21:02:00Z,*,scan,,,,v1.1 universe=213 regime=BTC_DOWN signals=0 armed=0 open=24 pending=1 equity=9083.73 closed=389
 2026-12-04T22:02:00Z,*,scan,,,,v1.1 universe=213 regime=BTC_DOWN signals=0 armed=0 open=24 pending=1 equity=9083.73 closed=389
+2026-12-04T23:02:01Z,USELESSUSDT,stop,LONG,LONG_MAJ,A,stop 0.07236013 exit 0.07236013 bar 2026-12-04T22:00:00Z net -1.026R
+2026-12-04T23:02:01Z,*,scan,,,,v1.1 universe=221 regime=BTC_DOWN signals=0 armed=0 open=23 pending=1 equity=9071.82 closed=390
