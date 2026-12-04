@@ -10294,3 +10294,39 @@ Risk    0.12% of equity if stopped
 Valid until <b>2026-12-05 02:00</b>
 Why     mom rank 0.13 | liq rank 141 | BTC_DOWN
 <i>No position yet — waiting for the fill.</i>
+===== 2026-12-04 12:03:33 UTC
+<b>🔴 SHORT FILLED  EIGENUSDT</b>
+Grade <b>A</b>  (SHORT_TAIL)
+Entry   <code>0.085</code>
+Stop    <code>0.099339715</code>  (16.9% away = 1R)
+Risk    0.12% of equity if stopped
+Qty     <code>791.27</code>
+Exit by <b>2026-12-14 22:00</b>
+Why     mom rank 0.09 | liq rank 163 | BTC_DOWN
+===== 2026-12-04 12:03:34 UTC
+<b>🔴 SHORT FILLED  PUFFERUSDT</b>
+Grade <b>A</b>  (SHORT_TAIL)
+Entry   <code>0.01563</code>
+Stop    <code>0.018240368</code>  (16.7% away = 1R)
+Risk    0.12% of equity if stopped
+Qty     <code>4346.74</code>
+Exit by <b>2026-12-14 22:00</b>
+Why     mom rank 0.08 | liq rank 202 | BTC_DOWN
+===== 2026-12-04 12:03:35 UTC
+<b>🔴 SHORT FILLED  GRAMUSDT</b>
+Grade <b>A</b>  (SHORT_TAIL)
+Entry   <code>0.84</code>
+Stop    <code>0.91015729</code>  (8.4% away = 1R)
+Risk    0.12% of equity if stopped
+Qty     <code>161.731</code>
+Exit by <b>2026-12-14 22:00</b>
+Why     mom rank 0.18 | liq rank 70 | BTC_DOWN
+===== 2026-12-04 12:03:36 UTC
+<b>🟡 SHORT SETUP  JTOUSDT</b>
+Grade <b>A</b>  (SHORT_TAIL)
+Level   <code>0.1965</code>  (needs 4h close confirm)
+Stop    <code>0.2172085</code>  (10.5% away = 1R)
+Risk    0.12% of equity if stopped
+Valid until <b>2026-12-05 06:00</b>
+Why     mom rank 0.18 | liq rank 132 | BTC_DOWN
+<i>No position yet — waiting for the fill.</i>
