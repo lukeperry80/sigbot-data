@@ -3428,3 +3428,4 @@ ts,symbol,event,direction,module,grade,detail
 2026-12-04T20:02:00Z,HUSDT,skip_module_cap,SHORT,SHORT_TAIL,A,
 2026-12-04T20:02:00Z,LABUSDT,skip_module_cap,SHORT,SHORT_TAIL,A,
 2026-12-04T20:02:00Z,*,scan,,,,v1.1 universe=213 regime=BTC_DOWN signals=30 armed=1 open=24 pending=1 equity=9083.73 closed=389
+2026-12-04T21:02:00Z,*,scan,,,,v1.1 universe=213 regime=BTC_DOWN signals=0 armed=0 open=24 pending=1 equity=9083.73 closed=389
