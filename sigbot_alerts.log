@@ -10471,3 +10471,12 @@ Risk    0.12% of equity if stopped
 Valid until <b>2026-12-06 02:00</b>
 Why     mom rank 0.02 | liq rank 82 | BTC_DOWN
 <i>No position yet — waiting for the fill.</i>
+===== 2026-12-05 12:04:05 UTC
+<b>🔴 SHORT FILLED  AXISUSDT</b>
+Grade <b>A</b>  (SHORT_TAIL)
+Entry   <code>0.05152</code>
+Stop    <code>0.063107954</code>  (22.5% away = 1R)
+Risk    0.12% of equity if stopped
+Qty     <code>987.312</code>
+Exit by <b>2026-12-15 22:00</b>
+Why     mom rank 0.11 | liq rank 182 | BTC_DOWN
