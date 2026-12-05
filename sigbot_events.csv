@@ -3495,3 +3495,5 @@ ts,symbol,event,direction,module,grade,detail
 2026-12-05T16:02:00Z,FLOCKUSDT,skip_module_cap,SHORT,SHORT_TAIL,A,
 2026-12-05T16:02:00Z,RAVEUSDT,skip_module_cap,SHORT,SHORT_TAIL,A,
 2026-12-05T16:02:00Z,*,scan,,,,v1.1 universe=237 regime=BTC_DOWN signals=7 armed=1 open=21 pending=1 equity=9152.74 closed=397
+2026-12-05T17:02:00Z,ZKUSDT,stop,SHORT,SHORT_TAIL,A,stop 0.005533853 exit 0.005533853 bar 2026-12-05T16:00:00Z net -0.175R
+2026-12-05T17:02:00Z,*,scan,,,,v1.1 universe=237 regime=BTC_DOWN signals=0 armed=0 open=20 pending=1 equity=9150.75 closed=398

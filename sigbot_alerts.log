@@ -10489,3 +10489,8 @@ Risk    0.12% of equity if stopped
 Valid until <b>2026-12-06 10:00</b>
 Why     mom rank 0.20 | liq rank 138 | BTC_DOWN
 <i>No position yet — waiting for the fill.</i>
+===== 2026-12-05 17:04:05 UTC
+🛑 <b>STOPPED — ZKUSDT SHORT</b>
+SHORT_TAIL, grade A
+Entry <code>0.0054</code>  Stop <code>0.005533853</code>  Exit <code>0.005533853</code>
+Loss  <b>-0.18R net</b> ≈ 0.02% of equity
