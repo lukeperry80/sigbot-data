@@ -10443,3 +10443,13 @@ Risk    0.12% of equity if stopped
 Valid until <b>2026-12-05 22:00</b>
 Why     mom rank 0.11 | liq rank 182 | BTC_DOWN
 <i>No position yet — waiting for the fill.</i>
+===== 2026-12-05 06:04:01 UTC
+🛑 <b>STOPPED — GRAMUSDT SHORT</b>
+SHORT_TAIL, grade A
+Entry <code>0.84</code>  Stop <code>0.71823594</code>  Exit <code>0.71823594</code>
+Loss  <b>+1.72R net</b> ≈ 0.21% of equity
+===== 2026-12-05 06:04:03 UTC
+🛑 <b>STOPPED — CKBUSDT SHORT</b>
+XREV_SHORT, grade C
+Entry <code>0.0009422</code>  Stop <code>0.00101673</code>  Exit <code>0.00101673</code>
+Loss  <b>-0.81R net</b> ≈ 0.03% of equity

@@ -3473,3 +3473,6 @@ ts,symbol,event,direction,module,grade,detail
 2026-12-05T04:02:00Z,AXISUSDT,setup,SHORT,SHORT_TAIL,A,confirm level 0.05395
 2026-12-05T04:02:00Z,*,scan,,,,v1.1 universe=229 regime=BTC_DOWN signals=1 armed=1 open=21 pending=2 equity=9136.01 closed=395
 2026-12-05T05:02:00Z,*,scan,,,,v1.1 universe=229 regime=BTC_DOWN signals=0 armed=0 open=21 pending=2 equity=9136.01 closed=395
+2026-12-05T06:02:00Z,GRAMUSDT,stop,SHORT,SHORT_TAIL,A,stop 0.71823594 exit 0.71823594 bar 2026-12-05T05:00:00Z net +1.718R
+2026-12-05T06:02:00Z,CKBUSDT,stop,SHORT,XREV_SHORT,C,stop 0.00101673 exit 0.00101673 bar 2026-12-05T05:00:00Z net -0.807R
+2026-12-05T06:02:00Z,*,scan,,,,v1.1 universe=228 regime=BTC_DOWN signals=0 armed=0 open=19 pending=2 equity=9152.74 closed=397
