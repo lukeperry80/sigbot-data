@@ -3490,3 +3490,8 @@ ts,symbol,event,direction,module,grade,detail
 2026-12-05T13:02:00Z,*,scan,,,,v1.1 universe=234 regime=BTC_DOWN signals=0 armed=0 open=21 pending=1 equity=9152.74 closed=397
 2026-12-05T14:02:00Z,*,scan,,,,v1.1 universe=234 regime=BTC_DOWN signals=0 armed=0 open=21 pending=1 equity=9152.74 closed=397
 2026-12-05T15:02:00Z,*,scan,,,,v1.1 universe=236 regime=BTC_DOWN signals=0 armed=0 open=21 pending=1 equity=9152.74 closed=397
+2026-12-05T16:02:00Z,CHIPUSDT,setup,SHORT,SHORT_TAIL,A,confirm level 0.01769
+2026-12-05T16:02:00Z,NILUSDT,skip_module_cap,SHORT,SHORT_TAIL,A,
+2026-12-05T16:02:00Z,FLOCKUSDT,skip_module_cap,SHORT,SHORT_TAIL,A,
+2026-12-05T16:02:00Z,RAVEUSDT,skip_module_cap,SHORT,SHORT_TAIL,A,
+2026-12-05T16:02:00Z,*,scan,,,,v1.1 universe=237 regime=BTC_DOWN signals=7 armed=1 open=21 pending=1 equity=9152.74 closed=397

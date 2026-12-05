@@ -10480,3 +10480,12 @@ Risk    0.12% of equity if stopped
 Qty     <code>987.312</code>
 Exit by <b>2026-12-15 22:00</b>
 Why     mom rank 0.11 | liq rank 182 | BTC_DOWN
+===== 2026-12-05 16:04:09 UTC
+<b>🟡 SHORT SETUP  CHIPUSDT</b>
+Grade <b>A</b>  (SHORT_TAIL)
+Level   <code>0.01769</code>  (needs 4h close confirm)
+Stop    <code>0.020860151</code>  (17.9% away = 1R)
+Risk    0.12% of equity if stopped
+Valid until <b>2026-12-06 10:00</b>
+Why     mom rank 0.20 | liq rank 138 | BTC_DOWN
+<i>No position yet — waiting for the fill.</i>
