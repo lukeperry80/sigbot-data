@@ -10494,3 +10494,12 @@ Why     mom rank 0.20 | liq rank 138 | BTC_DOWN
 SHORT_TAIL, grade A
 Entry <code>0.0054</code>  Stop <code>0.005533853</code>  Exit <code>0.005533853</code>
 Loss  <b>-0.18R net</b> ≈ 0.02% of equity
+===== 2026-12-05 20:03:32 UTC
+<b>🟡 SHORT SETUP  RAVEUSDT</b>
+Grade <b>A</b>  (SHORT_TAIL)
+Level   <code>0.0627</code>  (needs 4h close confirm)
+Stop    <code>0.075847596</code>  (21.0% away = 1R)
+Risk    0.12% of equity if stopped
+Valid until <b>2026-12-06 14:00</b>
+Why     mom rank 0.06 | liq rank 220 | BTC_DOWN
+<i>No position yet — waiting for the fill.</i>
