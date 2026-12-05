@@ -10434,3 +10434,12 @@ Risk    0.04% of equity if stopped
 Qty     <code>0.00913126</code>
 Exit by <b>2026-12-06 10:00</b>
 Why     6h ret +0.2% | liq rank 87 | BTC_DOWN
+===== 2026-12-05 04:03:30 UTC
+<b>🟡 SHORT SETUP  AXISUSDT</b>
+Grade <b>A</b>  (SHORT_TAIL)
+Level   <code>0.05395</code>  (needs 4h close confirm)
+Stop    <code>0.063107954</code>  (17.0% away = 1R)
+Risk    0.12% of equity if stopped
+Valid until <b>2026-12-05 22:00</b>
+Why     mom rank 0.11 | liq rank 182 | BTC_DOWN
+<i>No position yet — waiting for the fill.</i>
