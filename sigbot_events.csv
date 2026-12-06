@@ -3531,3 +3531,6 @@ ts,symbol,event,direction,module,grade,detail
 2026-12-06T13:02:00Z,*,scan,,,,v1.1 universe=238 regime=BTC_UP signals=0 armed=0 open=19 pending=0 equity=9163.13 closed=403
 2026-12-06T14:02:00Z,*,scan,,,,v1.1 universe=235 regime=BTC_UP signals=0 armed=0 open=19 pending=0 equity=9163.13 closed=403
 2026-12-06T15:02:00Z,*,scan,,,,v1.1 universe=235 regime=BTC_UP signals=0 armed=0 open=19 pending=0 equity=9163.13 closed=403
+2026-12-06T16:02:00Z,1000PEPEUSDT,setup,LONG,LONG_MAJ,A,limit level 0.003435
+2026-12-06T16:02:00Z,PIEVERSEUSDT,setup,LONG,LONG_MAJ,C,limit level 3.1842
+2026-12-06T16:02:00Z,*,scan,,,,v1.1 universe=235 regime=BTC_UP signals=2 armed=2 open=19 pending=2 equity=9163.13 closed=403
