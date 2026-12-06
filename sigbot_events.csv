@@ -3518,3 +3518,4 @@ ts,symbol,event,direction,module,grade,detail
 2026-12-06T04:02:00Z,RAVEUSDT,confirm_failed,SHORT,SHORT_TAIL,A,close 0.0637 >= level 0.0627
 2026-12-06T04:02:00Z,*,scan,,,,v1.1 universe=235 regime=BTC_UP signals=0 armed=0 open=22 pending=0 equity=9150.59 closed=400
 2026-12-06T05:02:00Z,*,scan,,,,v1.1 universe=236 regime=BTC_DOWN signals=0 armed=0 open=22 pending=0 equity=9150.59 closed=400
+2026-12-06T06:02:00Z,*,scan,,,,v1.1 universe=236 regime=BTC_DOWN signals=0 armed=0 open=22 pending=0 equity=9150.59 closed=400
