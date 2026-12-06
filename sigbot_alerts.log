@@ -10561,3 +10561,8 @@ Loss  <b>-1.04R net</b> ≈ 0.04% of equity
 SHORT_TAIL, grade A
 Entry <code>0.013375</code>  Stop <code>0.011239061</code>  Exit <code>0.011239061</code>
 Loss  <b>+1.73R net</b> ≈ 0.22% of equity
+===== 2026-12-06 13:03:30 UTC
+🛑 <b>STOPPED — ARXUSDT SHORT</b>
+XREV_SHORT, grade C
+Entry <code>0.1747</code>  Stop <code>0.19217</code>  Exit <code>0.19217</code>
+Loss  <b>-1.01R net</b> ≈ 0.04% of equity

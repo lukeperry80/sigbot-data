@@ -3527,3 +3527,5 @@ ts,symbol,event,direction,module,grade,detail
 2026-12-06T10:02:00Z,*,scan,,,,v1.1 universe=237 regime=BTC_UP signals=0 armed=0 open=20 pending=0 equity=9166.61 closed=402
 2026-12-06T11:02:00Z,*,scan,,,,v1.1 universe=237 regime=BTC_UP signals=0 armed=0 open=20 pending=0 equity=9166.61 closed=402
 2026-12-06T12:02:00Z,*,scan,,,,v1.1 universe=235 regime=BTC_UP signals=0 armed=0 open=20 pending=0 equity=9166.61 closed=402
+2026-12-06T13:02:00Z,ARXUSDT,stop,SHORT,XREV_SHORT,C,stop 0.19217 exit 0.19217 bar 2026-12-06T12:00:00Z net -1.014R
+2026-12-06T13:02:00Z,*,scan,,,,v1.1 universe=238 regime=BTC_UP signals=0 armed=0 open=19 pending=0 equity=9163.13 closed=403
