@@ -3542,3 +3542,4 @@ ts,symbol,event,direction,module,grade,detail
 2026-12-06T20:02:00Z,POWERUSDT,setup,LONG,LONG_MAJ,A,limit level 0.14015
 2026-12-06T20:02:00Z,ICNTUSDT,setup,LONG,LONG_MAJ,A,limit level 0.2435
 2026-12-06T20:02:00Z,*,scan,,,,v1.1 universe=234 regime=BTC_UP signals=3 armed=2 open=17 pending=4 equity=9190.78 closed=405
+2026-12-06T21:02:00Z,*,scan,,,,v1.1 universe=234 regime=BTC_UP signals=0 armed=0 open=17 pending=4 equity=9190.78 closed=405
