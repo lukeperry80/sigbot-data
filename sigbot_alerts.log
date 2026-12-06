@@ -10503,3 +10503,51 @@ Risk    0.12% of equity if stopped
 Valid until <b>2026-12-06 14:00</b>
 Why     mom rank 0.06 | liq rank 220 | BTC_DOWN
 <i>No position yet — waiting for the fill.</i>
+===== 2026-12-06 00:04:18 UTC
+⏰ <b>EXIT NOW — ETHBTCUSDT SHORT</b>
+XREV_SHORT, grade C  |  stop was <code>0.033946</code>
+Entry <code>0.03086</code>  Mark <code>0.03089</code>
+Result <b>-0.01R gross / -0.03R net</b>
+Close this position now.
+===== 2026-12-06 00:04:19 UTC
+⏰ <b>EXIT NOW — PAXGUSDT SHORT</b>
+XREV_SHORT, grade C  |  stop was <code>4127.145</code>
+Entry <code>3751.95</code>  Mark <code>3753.25</code>
+Result <b>-0.00R gross / -0.02R net</b>
+Close this position now.
+===== 2026-12-06 00:04:21 UTC
+<b>🔴 SHORT FILLED  SUSDT</b>
+Grade <b>C</b>  (XREV_SHORT)
+Entry   <code>0.02507</code>
+Stop    <code>0.027577</code>  (10.0% away = 1R)
+Risk    0.04% of equity if stopped
+Qty     <code>1368.76</code>
+Exit by <b>2026-12-07 10:00</b>
+Why     6h ret +8.3% | liq rank 140 | BTC_DOWN
+===== 2026-12-06 00:04:22 UTC
+<b>🔴 SHORT FILLED  MEGAUSDT</b>
+Grade <b>C</b>  (XREV_SHORT)
+Entry   <code>0.03919</code>
+Stop    <code>0.043109</code>  (10.0% away = 1R)
+Risk    0.04% of equity if stopped
+Qty     <code>875.598</code>
+Exit by <b>2026-12-07 10:00</b>
+Why     6h ret +8.4% | liq rank 148 | BTC_DOWN
+===== 2026-12-06 00:04:23 UTC
+<b>🔴 SHORT FILLED  XVGUSDT</b>
+Grade <b>C</b>  (XREV_SHORT)
+Entry   <code>0.001361</code>
+Stop    <code>0.0014971</code>  (10.0% away = 1R)
+Risk    0.04% of equity if stopped
+Qty     <code>25212.9</code>
+Exit by <b>2026-12-07 10:00</b>
+Why     6h ret +11.4% | liq rank 187 | BTC_DOWN
+===== 2026-12-06 00:04:24 UTC
+<b>🔴 SHORT FILLED  ARXUSDT</b>
+Grade <b>C</b>  (XREV_SHORT)
+Entry   <code>0.1747</code>
+Stop    <code>0.19217</code>  (10.0% away = 1R)
+Risk    0.04% of equity if stopped
+Qty     <code>196.421</code>
+Exit by <b>2026-12-07 10:00</b>
+Why     6h ret +22.9% | liq rank 210 | BTC_DOWN

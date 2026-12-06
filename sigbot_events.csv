@@ -3504,3 +3504,11 @@ ts,symbol,event,direction,module,grade,detail
 2026-12-05T21:02:00Z,*,scan,,,,v1.1 universe=238 regime=BTC_DOWN signals=0 armed=0 open=20 pending=2 equity=9150.75 closed=398
 2026-12-05T22:02:00Z,*,scan,,,,v1.1 universe=237 regime=BTC_DOWN signals=0 armed=0 open=20 pending=2 equity=9150.75 closed=398
 2026-12-05T23:02:01Z,*,scan,,,,v1.1 universe=235 regime=BTC_DOWN signals=0 armed=0 open=20 pending=2 equity=9150.75 closed=398
+2026-12-06T00:02:00Z,CHIPUSDT,confirm_failed,SHORT,SHORT_TAIL,A,close 0.01832 >= level 0.01769
+2026-12-06T00:02:00Z,ETHBTCUSDT,exit_due,SHORT,XREV_SHORT,C,-0.010R gross -0.033R net
+2026-12-06T00:02:00Z,PAXGUSDT,exit_due,SHORT,XREV_SHORT,C,-0.003R gross -0.015R net
+2026-12-06T00:02:00Z,SUSDT,open,SHORT,XREV_SHORT,C,entry 0.02507
+2026-12-06T00:02:00Z,MEGAUSDT,open,SHORT,XREV_SHORT,C,entry 0.03919
+2026-12-06T00:02:00Z,XVGUSDT,open,SHORT,XREV_SHORT,C,entry 0.001361
+2026-12-06T00:02:00Z,ARXUSDT,open,SHORT,XREV_SHORT,C,entry 0.1747
+2026-12-06T00:02:00Z,*,scan,,,,v1.1 universe=236 regime=BTC_DOWN signals=4 armed=4 open=22 pending=1 equity=9150.59 closed=400
