@@ -3523,3 +3523,5 @@ ts,symbol,event,direction,module,grade,detail
 2026-12-06T08:02:00Z,XVGUSDT,stop,SHORT,XREV_SHORT,C,stop 0.0014971 exit 0.0014971 bar 2026-12-06T07:00:00Z net -1.040R
 2026-12-06T08:02:00Z,*,scan,,,,v1.1 universe=238 regime=BTC_DOWN signals=0 armed=0 open=21 pending=0 equity=9147.02 closed=401
 2026-12-06T09:02:00Z,*,scan,,,,v1.1 universe=238 regime=BTC_DOWN signals=0 armed=0 open=21 pending=0 equity=9147.02 closed=401
+2026-12-06T10:02:00Z,IRYSUSDT,stop,SHORT,SHORT_TAIL,A,stop 0.011239061 exit 0.011239061 bar 2026-12-06T09:00:00Z net +1.727R
+2026-12-06T10:02:00Z,*,scan,,,,v1.1 universe=237 regime=BTC_UP signals=0 armed=0 open=20 pending=0 equity=9166.61 closed=402
