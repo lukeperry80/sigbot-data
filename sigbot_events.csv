@@ -3537,3 +3537,5 @@ ts,symbol,event,direction,module,grade,detail
 2026-12-06T17:02:00Z,CFGUSDT,stop,SHORT,SHORT_TAIL,A,stop 0.042412142 exit 0.042412142 bar 2026-12-06T16:00:00Z net +1.247R
 2026-12-06T17:02:00Z,*,scan,,,,v1.1 universe=234 regime=BTC_UP signals=0 armed=0 open=18 pending=2 equity=9177.58 closed=404
 2026-12-06T18:02:00Z,*,scan,,,,v1.1 universe=234 regime=BTC_UP signals=0 armed=0 open=18 pending=2 equity=9177.58 closed=404
+2026-12-06T19:02:01Z,ERAUSDT,stop,SHORT,SHORT_TAIL,A,stop 0.047476588 exit 0.047476588 bar 2026-12-06T18:00:00Z net +1.163R
+2026-12-06T19:02:01Z,*,scan,,,,v1.1 universe=234 regime=BTC_UP signals=0 armed=0 open=17 pending=2 equity=9190.78 closed=405
