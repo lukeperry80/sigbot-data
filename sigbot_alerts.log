@@ -10551,3 +10551,8 @@ Risk    0.04% of equity if stopped
 Qty     <code>196.421</code>
 Exit by <b>2026-12-07 10:00</b>
 Why     6h ret +22.9% | liq rank 210 | BTC_DOWN
+===== 2026-12-06 08:04:10 UTC
+🛑 <b>STOPPED — XVGUSDT SHORT</b>
+XREV_SHORT, grade C
+Entry <code>0.001361</code>  Stop <code>0.0014971</code>  Exit <code>0.0014971</code>
+Loss  <b>-1.04R net</b> ≈ 0.04% of equity
