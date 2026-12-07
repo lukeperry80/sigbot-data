@@ -3564,3 +3564,5 @@ ts,symbol,event,direction,module,grade,detail
 2026-12-07T08:02:00Z,1000PEPEUSDT,setup,LONG,LONG_MAJ,A,limit level 0.003642
 2026-12-07T08:02:00Z,VVVUSDT,setup,LONG,LONG_MAJ,C,limit level 24.584
 2026-12-07T08:02:00Z,*,scan,,,,v1.1 universe=234 regime=BTC_UP signals=2 armed=2 open=15 pending=2 equity=9195.41 closed=408
+2026-12-07T09:02:00Z,BREVUSDT,stop,SHORT,SHORT_TAIL,A,stop 0.047671852 exit 0.047671852 bar 2026-12-07T08:00:00Z net +0.737R
+2026-12-07T09:02:00Z,*,scan,,,,v1.1 universe=235 regime=BTC_UP signals=0 armed=0 open=14 pending=2 equity=9203.77 closed=409
