@@ -10670,3 +10670,12 @@ Risk    0.04% of equity if stopped
 Qty     <code>1.33538</code>
 Exit by <b>2026-12-12 19:00</b>
 Why     mom rank 0.79 | liq rank 43 | BTC_UP
+===== 2026-12-07 11:04:15 UTC
+<b>🟢 LONG FILLED  1000PEPEUSDT</b>
+Grade <b>A</b>  (LONG_MAJ)
+Entry   <code>0.003642</code>
+Stop    <code>0.0032953696</code>  (9.5% away = 1R)
+Risk    0.12% of equity if stopped
+Qty     <code>33190.1</code>
+Exit by <b>2026-12-12 20:00</b>
+Why     mom rank 0.88 | liq rank 12 | BTC_UP
