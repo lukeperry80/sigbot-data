@@ -3556,3 +3556,4 @@ ts,symbol,event,direction,module,grade,detail
 2026-12-07T05:02:00Z,1000PEPEUSDT,expired,LONG,LONG_MAJ,A,level 0.003435
 2026-12-07T05:02:00Z,PIEVERSEUSDT,expired,LONG,LONG_MAJ,C,level 3.1842
 2026-12-07T05:02:00Z,*,scan,,,,v1.1 universe=232 regime=BTC_UP signals=0 armed=0 open=16 pending=2 equity=9189.77 closed=407
+2026-12-07T06:02:00Z,*,scan,,,,v1.1 universe=231 regime=BTC_UP signals=0 armed=0 open=16 pending=2 equity=9189.77 closed=407
