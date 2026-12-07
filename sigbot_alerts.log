@@ -10679,3 +10679,21 @@ Risk    0.12% of equity if stopped
 Qty     <code>33190.1</code>
 Exit by <b>2026-12-12 20:00</b>
 Why     mom rank 0.88 | liq rank 12 | BTC_UP
+===== 2026-12-07 12:04:17 UTC
+<b>🟡 LONG SETUP  XLMUSDT</b>
+Grade <b>C</b>  (LONG_MAJ)
+Limit   <code>0.1218</code>  (post-only retest)
+Stop    <code>0.11263447</code>  (7.5% away = 1R)
+Risk    0.04% of equity if stopped
+Valid until <b>2026-12-08 10:02</b>
+Why     mom rank 0.77 | liq rank 38 | BTC_UP
+<i>No position yet — waiting for the fill.</i>
+===== 2026-12-07 12:04:18 UTC
+<b>🟡 LONG SETUP  PIEVERSEUSDT</b>
+Grade <b>C</b>  (LONG_MAJ)
+Limit   <code>3.7751</code>  (post-only retest)
+Stop    <code>3.1830206</code>  (15.7% away = 1R)
+Risk    0.04% of equity if stopped
+Valid until <b>2026-12-08 10:02</b>
+Why     mom rank 0.96 | liq rank 43 | BTC_UP
+<i>No position yet — waiting for the fill.</i>
