@@ -3557,3 +3557,5 @@ ts,symbol,event,direction,module,grade,detail
 2026-12-07T05:02:00Z,PIEVERSEUSDT,expired,LONG,LONG_MAJ,C,level 3.1842
 2026-12-07T05:02:00Z,*,scan,,,,v1.1 universe=232 regime=BTC_UP signals=0 armed=0 open=16 pending=2 equity=9189.77 closed=407
 2026-12-07T06:02:00Z,*,scan,,,,v1.1 universe=231 regime=BTC_UP signals=0 armed=0 open=16 pending=2 equity=9189.77 closed=407
+2026-12-07T07:02:00Z,THEUSDT,stop,SHORT,SHORT_TAIL,A,stop 0.02288301 exit 0.02288301 bar 2026-12-07T06:00:00Z net +0.488R
+2026-12-07T07:02:00Z,*,scan,,,,v1.1 universe=233 regime=BTC_UP signals=0 armed=0 open=15 pending=2 equity=9195.41 closed=408
