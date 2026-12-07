@@ -10733,3 +10733,12 @@ Risk    0.12% of equity if stopped
 Valid until <b>2026-12-08 14:02</b>
 Why     mom rank 0.83 | liq rank 100 | BTC_UP
 <i>No position yet — waiting for the fill.</i>
+===== 2026-12-07 18:04:11 UTC
+<b>🟢 LONG FILLED  KASUSDT</b>
+Grade <b>A</b>  (LONG_MAJ)
+Entry   <code>0.02737</code>
+Stop    <code>0.024971381</code>  (8.8% away = 1R)
+Risk    0.12% of equity if stopped
+Qty     <code>4796.39</code>
+Exit by <b>2026-12-13 03:00</b>
+Why     mom rank 0.83 | liq rank 100 | BTC_UP
