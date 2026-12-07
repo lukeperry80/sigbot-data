@@ -10706,3 +10706,30 @@ Risk    0.04% of equity if stopped
 Qty     <code>376.564</code>
 Exit by <b>2026-12-12 23:00</b>
 Why     mom rank 0.77 | liq rank 38 | BTC_UP
+===== 2026-12-07 16:04:15 UTC
+<b>🟢 LONG FILLED  PIEVERSEUSDT</b>
+Grade <b>C</b>  (LONG_MAJ)
+Entry   <code>3.7751</code>
+Stop    <code>3.1830206</code>  (15.7% away = 1R)
+Risk    0.04% of equity if stopped
+Qty     <code>5.82931</code>
+Exit by <b>2026-12-13 01:00</b>
+Why     mom rank 0.96 | liq rank 43 | BTC_UP
+===== 2026-12-07 16:04:17 UTC
+<b>🟡 LONG SETUP  BLESSUSDT</b>
+Grade <b>A</b>  (LONG_MAJ)
+Limit   <code>0.016796</code>  (post-only retest)
+Stop    <code>0.013765085</code>  (18.0% away = 1R)
+Risk    0.12% of equity if stopped
+Valid until <b>2026-12-08 14:02</b>
+Why     mom rank 0.82 | liq rank 61 | BTC_UP
+<i>No position yet — waiting for the fill.</i>
+===== 2026-12-07 16:04:21 UTC
+<b>🟡 LONG SETUP  KASUSDT</b>
+Grade <b>A</b>  (LONG_MAJ)
+Limit   <code>0.02737</code>  (post-only retest)
+Stop    <code>0.024971381</code>  (8.8% away = 1R)
+Risk    0.12% of equity if stopped
+Valid until <b>2026-12-08 14:02</b>
+Why     mom rank 0.83 | liq rank 100 | BTC_UP
+<i>No position yet — waiting for the fill.</i>
