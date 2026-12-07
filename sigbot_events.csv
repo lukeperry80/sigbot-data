@@ -3581,3 +3581,4 @@ ts,symbol,event,direction,module,grade,detail
 2026-12-07T16:02:00Z,BLESSUSDT,setup,LONG,LONG_MAJ,A,limit level 0.016796
 2026-12-07T16:02:00Z,KASUSDT,setup,LONG,LONG_MAJ,A,limit level 0.02737
 2026-12-07T16:02:00Z,*,scan,,,,v1.1 universe=234 regime=BTC_UP signals=2 armed=2 open=18 pending=2 equity=9203.77 closed=409
+2026-12-07T17:02:00Z,*,scan,,,,v1.1 universe=234 regime=BTC_UP signals=0 armed=0 open=18 pending=2 equity=9203.77 closed=409
