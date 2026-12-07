@@ -3545,3 +3545,7 @@ ts,symbol,event,direction,module,grade,detail
 2026-12-06T21:02:00Z,*,scan,,,,v1.1 universe=234 regime=BTC_UP signals=0 armed=0 open=17 pending=4 equity=9190.78 closed=405
 2026-12-06T22:02:00Z,*,scan,,,,v1.1 universe=234 regime=BTC_UP signals=0 armed=0 open=17 pending=4 equity=9190.78 closed=405
 2026-12-06T23:02:01Z,*,scan,,,,v1.1 universe=234 regime=BTC_UP signals=0 armed=0 open=17 pending=4 equity=9190.78 closed=405
+2026-12-07T00:02:00Z,SUSDT,exit_due,SHORT,XREV_SHORT,C,-0.387R gross -0.400R net
+2026-12-07T00:02:00Z,MEGAUSDT,exit_due,SHORT,XREV_SHORT,C,+0.117R gross +0.105R net
+2026-12-07T00:02:00Z,ERAUSDT,open,SHORT,XREV_SHORT,C,entry 0.0519
+2026-12-07T00:02:00Z,*,scan,,,,v1.1 universe=234 regime=BTC_UP signals=3 armed=1 open=16 pending=4 equity=9189.77 closed=407

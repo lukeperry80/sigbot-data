@@ -10612,3 +10612,24 @@ Risk    0.12% of equity if stopped
 Valid until <b>2026-12-07 18:02</b>
 Why     mom rank 0.19 | liq rank 94 | BTC_UP
 <i>No position yet — waiting for the fill.</i>
+===== 2026-12-07 00:03:39 UTC
+⏰ <b>EXIT NOW — SUSDT SHORT</b>
+XREV_SHORT, grade C  |  stop was <code>0.027577</code>
+Entry <code>0.02507</code>  Mark <code>0.02604</code>
+Result <b>-0.39R gross / -0.40R net</b>
+Close this position now.
+===== 2026-12-07 00:03:40 UTC
+⏰ <b>EXIT NOW — MEGAUSDT SHORT</b>
+XREV_SHORT, grade C  |  stop was <code>0.043109</code>
+Entry <code>0.03919</code>  Mark <code>0.03873</code>
+Result <b>+0.12R gross / +0.11R net</b>
+Close this position now.
+===== 2026-12-07 00:03:41 UTC
+<b>🔴 SHORT FILLED  ERAUSDT</b>
+Grade <b>C</b>  (XREV_SHORT)
+Entry   <code>0.0519</code>
+Stop    <code>0.05709</code>  (10.0% away = 1R)
+Risk    0.04% of equity if stopped
+Qty     <code>664.001</code>
+Exit by <b>2026-12-08 10:00</b>
+Why     6h ret +16.9% | liq rank 127 | BTC_UP
