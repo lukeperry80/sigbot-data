@@ -3629,3 +3629,5 @@ ts,symbol,event,direction,module,grade,detail
 2026-12-08T14:02:00Z,STONKUSDT,fill,LONG,LONG_MAJ,A,entry 0.05551 level 0.05551 bar 2026-12-08T13:00:00Z
 2026-12-08T14:02:00Z,MARSCOINUSDT,fill,LONG,LONG_MAJ,A,entry 0.03736 level 0.03736 bar 2026-12-08T13:00:00Z
 2026-12-08T14:02:00Z,*,scan,,,,v1.1 universe=236 regime=BTC_UP signals=0 armed=0 open=21 pending=4 equity=9237.37 closed=413
+2026-12-08T15:02:00Z,BERAUSDT,fill,LONG,LONG_MAJ,A,entry 0.0656 level 0.0656 bar 2026-12-08T14:00:00Z
+2026-12-08T15:02:00Z,*,scan,,,,v1.1 universe=236 regime=BTC_UP signals=0 armed=0 open=22 pending=3 equity=9237.37 closed=413
