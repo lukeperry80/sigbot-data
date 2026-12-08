@@ -3600,3 +3600,5 @@ ts,symbol,event,direction,module,grade,detail
 2026-12-08T04:02:00Z,BEATUSDT,stop,SHORT,SHORT_TAIL,A,stop 0.043035657 exit 0.043035657 bar 2026-12-08T03:00:00Z net +2.528R
 2026-12-08T04:02:00Z,PORTALUSDT,stop,SHORT,XREV_SHORT,C,stop 0.012628 exit 0.012628 bar 2026-12-08T03:00:00Z net -1.016R
 2026-12-08T04:02:00Z,*,scan,,,,v1.1 universe=231 regime=BTC_DOWN signals=0 armed=0 open=18 pending=2 equity=9229.07 closed=412
+2026-12-08T05:02:00Z,BLESSUSDT,expired,LONG,LONG_MAJ,A,level 0.016796
+2026-12-08T05:02:00Z,*,scan,,,,v1.1 universe=230 regime=BTC_DOWN signals=0 armed=0 open=18 pending=1 equity=9229.07 closed=412
