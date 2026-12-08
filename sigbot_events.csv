@@ -3603,3 +3603,5 @@ ts,symbol,event,direction,module,grade,detail
 2026-12-08T05:02:00Z,BLESSUSDT,expired,LONG,LONG_MAJ,A,level 0.016796
 2026-12-08T05:02:00Z,*,scan,,,,v1.1 universe=230 regime=BTC_DOWN signals=0 armed=0 open=18 pending=1 equity=9229.07 closed=412
 2026-12-08T06:02:00Z,*,scan,,,,v1.1 universe=230 regime=BTC_DOWN signals=0 armed=0 open=18 pending=1 equity=9229.07 closed=412
+2026-12-08T07:02:00Z,HAEDALUSDT,stop,SHORT,SHORT_TAIL,A,stop 0.014204773 exit 0.014204773 bar 2026-12-08T06:00:00Z net +0.731R
+2026-12-08T07:02:00Z,*,scan,,,,v1.1 universe=232 regime=BTC_DOWN signals=0 armed=0 open=17 pending=1 equity=9237.37 closed=413
