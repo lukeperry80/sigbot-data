@@ -10775,3 +10775,13 @@ Risk    0.04% of equity if stopped
 Qty     <code>3006.2</code>
 Exit by <b>2026-12-09 10:00</b>
 Why     6h ret +21.1% | liq rank 104 | BTC_UP
+===== 2026-12-08 04:04:09 UTC
+🛑 <b>STOPPED — BEATUSDT SHORT</b>
+SHORT_TAIL, grade A
+Entry <code>0.05925</code>  Stop <code>0.043035657</code>  Exit <code>0.043035657</code>
+Loss  <b>+2.53R net</b> ≈ 0.32% of equity
+===== 2026-12-08 04:04:11 UTC
+🛑 <b>STOPPED — PORTALUSDT SHORT</b>
+XREV_SHORT, grade C
+Entry <code>0.01148</code>  Stop <code>0.012628</code>  Exit <code>0.012628</code>
+Loss  <b>-1.02R net</b> ≈ 0.04% of equity
