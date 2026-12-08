@@ -3623,3 +3623,4 @@ ts,symbol,event,direction,module,grade,detail
 2026-12-08T12:02:00Z,DOTUSDT,skip_c_cap,LONG,LONG_MAJ,C,5 C-grade already open
 2026-12-08T12:02:00Z,AKEUSDT,skip_c_cap,LONG,LONG_MAJ,C,5 C-grade already open
 2026-12-08T12:02:00Z,*,scan,,,,v1.1 universe=233 regime=BTC_UP signals=12 armed=7 open=17 pending=8 equity=9237.37 closed=413
+2026-12-08T13:02:00Z,*,scan,,,,v1.1 universe=234 regime=BTC_UP signals=0 armed=0 open=17 pending=8 equity=9237.37 closed=413
