@@ -3644,3 +3644,5 @@ ts,symbol,event,direction,module,grade,detail
 2026-12-08T20:02:00Z,PORTALUSDT,setup,LONG,LONG_MAJ,A,limit level 0.013423
 2026-12-08T20:02:00Z,*,scan,,,,v1.1 universe=236 regime=BTC_UP signals=3 armed=3 open=20 pending=6 equity=9265.02 closed=415
 2026-12-08T21:02:00Z,*,scan,,,,v1.1 universe=236 regime=BTC_DOWN signals=0 armed=0 open=20 pending=6 equity=9265.02 closed=415
+2026-12-08T22:02:00Z,EDENUSDT,fill,LONG,LONG_MAJ,A,entry 0.08283 level 0.08283 bar 2026-12-08T21:00:00Z
+2026-12-08T22:02:00Z,*,scan,,,,v1.1 universe=237 regime=BTC_DOWN signals=0 armed=0 open=21 pending=5 equity=9265.02 closed=415
