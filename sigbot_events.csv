@@ -3609,3 +3609,4 @@ ts,symbol,event,direction,module,grade,detail
 2026-12-08T08:02:00Z,DGAIUSDT,setup,SHORT,SHORT_TAIL,A,confirm level 0.7169
 2026-12-08T08:02:00Z,*,scan,,,,v1.1 universe=233 regime=BTC_DOWN signals=1 armed=1 open=17 pending=1 equity=9237.37 closed=413
 2026-12-08T09:02:00Z,*,scan,,,,v1.1 universe=234 regime=BTC_DOWN signals=0 armed=0 open=17 pending=1 equity=9237.37 closed=413
+2026-12-08T10:02:00Z,*,scan,,,,v1.1 universe=234 regime=BTC_DOWN signals=0 armed=0 open=17 pending=1 equity=9237.37 closed=413
