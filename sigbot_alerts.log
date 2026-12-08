@@ -10921,3 +10921,36 @@ Risk    0.12% of equity if stopped
 Valid until <b>2026-12-09 10:00</b>
 Why     mom rank 0.04 | liq rank 137 | BTC_DOWN
 <i>No position yet — waiting for the fill.</i>
+===== 2026-12-08 20:04:04 UTC
+⏰ <b>EXIT NOW — BMTUSDT SHORT</b>
+SHORT_TAIL, grade A  |  stop was <code>0.013637965</code>
+Entry <code>0.016853</code>  Mark <code>0.012773</code>
+Result <b>+2.78R gross / +2.67R net</b>
+Close this position now.
+===== 2026-12-08 20:04:06 UTC
+<b>🟡 LONG SETUP  ENAUSDT</b>
+Grade <b>A</b>  (LONG_MAJ)
+Limit   <code>0.09757</code>  (post-only retest)
+Stop    <code>0.086822774</code>  (11.0% away = 1R)
+Risk    0.12% of equity if stopped
+Valid until <b>2026-12-09 18:02</b>
+Why     mom rank 0.85 | liq rank 11 | BTC_UP
+<i>No position yet — waiting for the fill.</i>
+===== 2026-12-08 20:04:07 UTC
+<b>🟡 LONG SETUP  EDENUSDT</b>
+Grade <b>A</b>  (LONG_MAJ)
+Limit   <code>0.08283</code>  (post-only retest)
+Stop    <code>0.070736143</code>  (14.6% away = 1R)
+Risk    0.12% of equity if stopped
+Valid until <b>2026-12-09 18:02</b>
+Why     mom rank 0.98 | liq rank 62 | BTC_UP
+<i>No position yet — waiting for the fill.</i>
+===== 2026-12-08 20:04:08 UTC
+<b>🟡 LONG SETUP  PORTALUSDT</b>
+Grade <b>A</b>  (LONG_MAJ)
+Limit   <code>0.013423</code>  (post-only retest)
+Stop    <code>0.010647428</code>  (20.7% away = 1R)
+Risk    0.12% of equity if stopped
+Valid until <b>2026-12-09 18:02</b>
+Why     mom rank 0.94 | liq rank 94 | BTC_UP
+<i>No position yet — waiting for the fill.</i>
