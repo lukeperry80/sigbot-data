@@ -10751,3 +10751,27 @@ Risk    0.12% of equity if stopped
 Valid until <b>2026-12-08 18:02</b>
 Why     mom rank 0.92 | liq rank 71 | BTC_UP
 <i>No position yet — waiting for the fill.</i>
+===== 2026-12-08 00:04:17 UTC
+⏰ <b>EXIT NOW — ERAUSDT SHORT</b>
+XREV_SHORT, grade C  |  stop was <code>0.056125</code>
+Entry <code>0.0519</code>  Mark <code>0.05152</code>
+Result <b>+0.07R gross / -0.23R net</b>
+Close this position now.
+===== 2026-12-08 00:04:18 UTC
+<b>🔴 SHORT FILLED  KAITOUSDT</b>
+Grade <b>C</b>  (XREV_SHORT)
+Entry   <code>0.1291</code>
+Stop    <code>0.14201</code>  (10.0% away = 1R)
+Risk    0.04% of equity if stopped
+Qty     <code>267.321</code>
+Exit by <b>2026-12-09 10:00</b>
+Why     6h ret +14.8% | liq rank 201 | BTC_UP
+===== 2026-12-08 00:04:19 UTC
+<b>🔴 SHORT FILLED  PORTALUSDT</b>
+Grade <b>C</b>  (XREV_SHORT)
+Entry   <code>0.01148</code>
+Stop    <code>0.012628</code>  (10.0% away = 1R)
+Risk    0.04% of equity if stopped
+Qty     <code>3006.2</code>
+Exit by <b>2026-12-09 10:00</b>
+Why     6h ret +21.1% | liq rank 104 | BTC_UP

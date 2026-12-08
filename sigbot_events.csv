@@ -3590,3 +3590,7 @@ ts,symbol,event,direction,module,grade,detail
 2026-12-07T21:02:00Z,*,scan,,,,v1.1 universe=231 regime=BTC_UP signals=0 armed=0 open=19 pending=2 equity=9203.77 closed=409
 2026-12-07T22:02:00Z,*,scan,,,,v1.1 universe=229 regime=BTC_UP signals=0 armed=0 open=19 pending=2 equity=9203.77 closed=409
 2026-12-07T23:02:01Z,*,scan,,,,v1.1 universe=229 regime=BTC_UP signals=0 armed=0 open=19 pending=2 equity=9203.77 closed=409
+2026-12-08T00:02:00Z,ERAUSDT,exit_due,SHORT,XREV_SHORT,C,+0.073R gross -0.229R net
+2026-12-08T00:02:00Z,KAITOUSDT,open,SHORT,XREV_SHORT,C,entry 0.1291
+2026-12-08T00:02:00Z,PORTALUSDT,open,SHORT,XREV_SHORT,C,entry 0.01148
+2026-12-08T00:02:00Z,*,scan,,,,v1.1 universe=229 regime=BTC_UP signals=2 armed=2 open=20 pending=2 equity=9202.98 closed=410
