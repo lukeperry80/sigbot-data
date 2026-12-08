@@ -10790,3 +10790,12 @@ Loss  <b>-1.02R net</b> ≈ 0.04% of equity
 SHORT_TAIL, grade A
 Entry <code>0.01564</code>  Stop <code>0.014204773</code>  Exit <code>0.014204773</code>
 Loss  <b>+0.73R net</b> ≈ 0.09% of equity
+===== 2026-12-08 08:04:06 UTC
+<b>🟡 SHORT SETUP  DGAIUSDT</b>
+Grade <b>A</b>  (SHORT_TAIL)
+Level   <code>0.7169</code>  (needs 4h close confirm)
+Stop    <code>0.76286441</code>  (6.4% away = 1R)
+Risk    0.12% of equity if stopped
+Valid until <b>2026-12-09 02:00</b>
+Why     mom rank 0.09 | liq rank 119 | BTC_DOWN
+<i>No position yet — waiting for the fill.</i>
