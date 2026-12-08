@@ -3631,3 +3631,7 @@ ts,symbol,event,direction,module,grade,detail
 2026-12-08T14:02:00Z,*,scan,,,,v1.1 universe=236 regime=BTC_UP signals=0 armed=0 open=21 pending=4 equity=9237.37 closed=413
 2026-12-08T15:02:00Z,BERAUSDT,fill,LONG,LONG_MAJ,A,entry 0.0656 level 0.0656 bar 2026-12-08T14:00:00Z
 2026-12-08T15:02:00Z,*,scan,,,,v1.1 universe=236 regime=BTC_UP signals=0 armed=0 open=22 pending=3 equity=9237.37 closed=413
+2026-12-08T16:02:00Z,DGAIUSDT,confirm_failed,SHORT,SHORT_TAIL,A,close 0.7348 >= level 0.7169
+2026-12-08T16:02:00Z,VVVUSDT,stop,LONG,LONG_MAJ,C,stop 21.999411 exit 21.999411 bar 2026-12-08T15:00:00Z net -1.012R
+2026-12-08T16:02:00Z,MOVRUSDT,setup,SHORT,SHORT_TAIL,A,confirm level 0.4779
+2026-12-08T16:02:00Z,*,scan,,,,v1.1 universe=236 regime=BTC_DOWN signals=2 armed=1 open=21 pending=3 equity=9233.87 closed=414
