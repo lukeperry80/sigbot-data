@@ -10994,3 +10994,26 @@ SHORT_TAIL, grade A  |  stop was <code>0.059999837</code>
 Entry <code>0.0712</code>  Mark <code>0.0552</code>
 Result <b>+1.33R gross / +1.34R net</b>
 Close this position now.
+===== 2026-12-09 08:04:12 UTC
+🛑 <b>STOPPED — ICNTUSDT SHORT</b>
+XREV_SHORT, grade C
+Entry <code>0.2782</code>  Stop <code>0.29823</code>  Exit <code>0.29823</code>
+Loss  <b>-0.74R net</b> ≈ 0.03% of equity
+===== 2026-12-09 08:04:13 UTC
+<b>🟡 LONG SETUP  FIGHTUSDT</b>
+Grade <b>A</b>  (LONG_MAJ)
+Limit   <code>0.028173</code>  (post-only retest)
+Stop    <code>0.0224812</code>  (20.2% away = 1R)
+Risk    0.12% of equity if stopped
+Valid until <b>2026-12-10 06:02</b>
+Why     mom rank 1.00 | liq rank 17 | BTC_UP
+<i>No position yet — waiting for the fill.</i>
+===== 2026-12-09 08:04:14 UTC
+<b>🟡 LONG SETUP  PONSUSDT</b>
+Grade <b>A</b>  (LONG_MAJ)
+Limit   <code>0.1152</code>  (post-only retest)
+Stop    <code>0.10184914</code>  (11.6% away = 1R)
+Risk    0.12% of equity if stopped
+Valid until <b>2026-12-10 06:02</b>
+Why     mom rank 0.92 | liq rank 71 | BTC_UP
+<i>No position yet — waiting for the fill.</i>
