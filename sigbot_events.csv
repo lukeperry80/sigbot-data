@@ -3676,3 +3676,15 @@ ts,symbol,event,direction,module,grade,detail
 2026-12-09T13:02:00Z,*,scan,,,,v1.1 universe=232 regime=BTC_UP signals=0 armed=0 open=18 pending=1 equity=9268.12 closed=420
 2026-12-09T14:02:00Z,*,scan,,,,v1.1 universe=233 regime=BTC_UP signals=0 armed=0 open=18 pending=1 equity=9268.12 closed=420
 2026-12-09T15:02:00Z,*,scan,,,,v1.1 universe=233 regime=BTC_UP signals=0 armed=0 open=18 pending=1 equity=9268.12 closed=420
+2026-12-09T16:02:00Z,BTCUSDT,setup,LONG,LONG_MAJ,A,limit level 49244
+2026-12-09T16:02:00Z,ETHUSDT,setup,LONG,LONG_MAJ,A,limit level 1518.6
+2026-12-09T16:02:00Z,XRPUSDT,setup,LONG,LONG_MAJ,A,limit level 0.8158
+2026-12-09T16:02:00Z,HYPEUSDT,setup,LONG,LONG_MAJ,A,limit level 63.37
+2026-12-09T16:02:00Z,SUIUSDT,setup,LONG,LONG_MAJ,A,limit level 0.6044
+2026-12-09T16:02:00Z,AEROUSDT,setup,LONG,LONG_MAJ,A,limit level 0.3374
+2026-12-09T16:02:00Z,SHIB1000USDT,setup,LONG,LONG_MAJ,A,limit level 0.003356
+2026-12-09T16:02:00Z,IOTXUSDT,setup,LONG,LONG_MAJ,A,limit level 0.004291
+2026-12-09T16:02:00Z,LTCUSDT,skip_module_cap,LONG,LONG_MAJ,C,
+2026-12-09T16:02:00Z,AVAXUSDT,skip_module_cap,LONG,LONG_MAJ,C,
+2026-12-09T16:02:00Z,HYPERUSDT,skip_module_cap,LONG,LONG_MAJ,C,
+2026-12-09T16:02:00Z,*,scan,,,,v1.1 universe=233 regime=BTC_UP signals=13 armed=8 open=18 pending=9 equity=9268.12 closed=420

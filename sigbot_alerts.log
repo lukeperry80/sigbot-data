@@ -11026,3 +11026,75 @@ Risk    0.12% of equity if stopped
 Qty     <code>2035.41</code>
 Exit by <b>2026-12-14 19:00</b>
 Why     mom rank 1.00 | liq rank 17 | BTC_UP
+===== 2026-12-09 16:04:13 UTC
+<b>🟡 LONG SETUP  BTCUSDT</b>
+Grade <b>A</b>  (LONG_MAJ)
+Limit   <code>49244</code>  (post-only retest)
+Stop    <code>46062.334</code>  (6.5% away = 1R)
+Risk    0.12% of equity if stopped
+Valid until <b>2026-12-10 14:02</b>
+Why     mom rank 0.34 | liq rank 1 | BTC_UP
+<i>No position yet — waiting for the fill.</i>
+===== 2026-12-09 16:04:14 UTC
+<b>🟡 LONG SETUP  ETHUSDT</b>
+Grade <b>A</b>  (LONG_MAJ)
+Limit   <code>1518.6</code>  (post-only retest)
+Stop    <code>1424.3458</code>  (6.2% away = 1R)
+Risk    0.12% of equity if stopped
+Valid until <b>2026-12-10 14:02</b>
+Why     mom rank 0.50 | liq rank 2 | BTC_UP
+<i>No position yet — waiting for the fill.</i>
+===== 2026-12-09 16:04:20 UTC
+<b>🟡 LONG SETUP  XRPUSDT</b>
+Grade <b>A</b>  (LONG_MAJ)
+Limit   <code>0.8158</code>  (post-only retest)
+Stop    <code>0.76964389</code>  (5.7% away = 1R)
+Risk    0.12% of equity if stopped
+Valid until <b>2026-12-10 14:02</b>
+Why     mom rank 0.47 | liq rank 5 | BTC_UP
+<i>No position yet — waiting for the fill.</i>
+===== 2026-12-09 16:04:21 UTC
+<b>🟡 LONG SETUP  HYPEUSDT</b>
+Grade <b>A</b>  (LONG_MAJ)
+Limit   <code>63.37</code>  (post-only retest)
+Stop    <code>58.682662</code>  (7.4% away = 1R)
+Risk    0.12% of equity if stopped
+Valid until <b>2026-12-10 14:02</b>
+Why     mom rank 0.81 | liq rank 6 | BTC_UP
+<i>No position yet — waiting for the fill.</i>
+===== 2026-12-09 16:04:22 UTC
+<b>🟡 LONG SETUP  SUIUSDT</b>
+Grade <b>A</b>  (LONG_MAJ)
+Limit   <code>0.6044</code>  (post-only retest)
+Stop    <code>0.56710408</code>  (6.2% away = 1R)
+Risk    0.12% of equity if stopped
+Valid until <b>2026-12-10 14:02</b>
+Why     mom rank 0.62 | liq rank 16 | BTC_UP
+<i>No position yet — waiting for the fill.</i>
+===== 2026-12-09 16:04:23 UTC
+<b>🟡 LONG SETUP  AEROUSDT</b>
+Grade <b>A</b>  (LONG_MAJ)
+Limit   <code>0.3374</code>  (post-only retest)
+Stop    <code>0.3087755</code>  (8.5% away = 1R)
+Risk    0.12% of equity if stopped
+Valid until <b>2026-12-10 14:02</b>
+Why     mom rank 0.41 | liq rank 76 | BTC_UP
+<i>No position yet — waiting for the fill.</i>
+===== 2026-12-09 16:04:24 UTC
+<b>🟡 LONG SETUP  SHIB1000USDT</b>
+Grade <b>A</b>  (LONG_MAJ)
+Limit   <code>0.003356</code>  (post-only retest)
+Stop    <code>0.0031907207</code>  (4.9% away = 1R)
+Risk    0.12% of equity if stopped
+Valid until <b>2026-12-10 14:02</b>
+Why     mom rank 0.66 | liq rank 79 | BTC_UP
+<i>No position yet — waiting for the fill.</i>
+===== 2026-12-09 16:04:25 UTC
+<b>🟡 LONG SETUP  IOTXUSDT</b>
+Grade <b>A</b>  (LONG_MAJ)
+Limit   <code>0.004291</code>  (post-only retest)
+Stop    <code>0.0036962034</code>  (13.9% away = 1R)
+Risk    0.12% of equity if stopped
+Valid until <b>2026-12-10 14:02</b>
+Why     mom rank 0.98 | liq rank 92 | BTC_UP
+<i>No position yet — waiting for the fill.</i>
