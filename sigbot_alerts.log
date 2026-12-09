@@ -11017,3 +11017,12 @@ Risk    0.12% of equity if stopped
 Valid until <b>2026-12-10 06:02</b>
 Why     mom rank 0.92 | liq rank 71 | BTC_UP
 <i>No position yet — waiting for the fill.</i>
+===== 2026-12-09 10:04:12 UTC
+<b>🟢 LONG FILLED  FIGHTUSDT</b>
+Grade <b>A</b>  (LONG_MAJ)
+Entry   <code>0.028173</code>
+Stop    <code>0.0224812</code>  (20.2% away = 1R)
+Risk    0.12% of equity if stopped
+Qty     <code>2035.41</code>
+Exit by <b>2026-12-14 19:00</b>
+Why     mom rank 1.00 | liq rank 17 | BTC_UP
