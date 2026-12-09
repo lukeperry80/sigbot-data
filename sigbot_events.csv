@@ -3688,3 +3688,4 @@ ts,symbol,event,direction,module,grade,detail
 2026-12-09T16:02:00Z,AVAXUSDT,skip_module_cap,LONG,LONG_MAJ,C,
 2026-12-09T16:02:00Z,HYPERUSDT,skip_module_cap,LONG,LONG_MAJ,C,
 2026-12-09T16:02:00Z,*,scan,,,,v1.1 universe=233 regime=BTC_UP signals=13 armed=8 open=18 pending=9 equity=9268.12 closed=420
+2026-12-09T17:02:00Z,*,scan,,,,v1.1 universe=232 regime=BTC_UP signals=0 armed=0 open=18 pending=9 equity=9268.12 closed=420
