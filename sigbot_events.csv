@@ -3647,3 +3647,8 @@ ts,symbol,event,direction,module,grade,detail
 2026-12-08T22:02:00Z,EDENUSDT,fill,LONG,LONG_MAJ,A,entry 0.08283 level 0.08283 bar 2026-12-08T21:00:00Z
 2026-12-08T22:02:00Z,*,scan,,,,v1.1 universe=237 regime=BTC_DOWN signals=0 armed=0 open=21 pending=5 equity=9265.02 closed=415
 2026-12-08T23:02:01Z,*,scan,,,,v1.1 universe=235 regime=BTC_DOWN signals=0 armed=0 open=21 pending=5 equity=9265.02 closed=415
+2026-12-09T00:02:00Z,INITUSDT,expired,LONG,LONG_MAJ,A,level 0.13011
+2026-12-09T00:02:00Z,AAVEUSDT,expired,LONG,LONG_MAJ,C,level 87.98
+2026-12-09T00:02:00Z,KAITOUSDT,exit_due,SHORT,XREV_SHORT,C,+0.852R gross +0.840R net
+2026-12-09T00:02:00Z,ICNTUSDT,open,SHORT,XREV_SHORT,C,entry 0.2782
+2026-12-09T00:02:00Z,*,scan,,,,v1.1 universe=235 regime=BTC_DOWN signals=1 armed=1 open=21 pending=2 equity=9267.92 closed=416

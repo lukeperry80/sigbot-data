@@ -10963,3 +10963,18 @@ Risk    0.12% of equity if stopped
 Qty     <code>957.616</code>
 Exit by <b>2026-12-14 07:00</b>
 Why     mom rank 0.98 | liq rank 62 | BTC_UP
+===== 2026-12-09 00:04:15 UTC
+⏰ <b>EXIT NOW — KAITOUSDT SHORT</b>
+XREV_SHORT, grade C  |  stop was <code>0.136765</code>
+Entry <code>0.1291</code>  Mark <code>0.1181</code>
+Result <b>+0.85R gross / +0.84R net</b>
+Close this position now.
+===== 2026-12-09 00:04:17 UTC
+<b>🔴 SHORT FILLED  ICNTUSDT</b>
+Grade <b>C</b>  (XREV_SHORT)
+Entry   <code>0.2782</code>
+Stop    <code>0.30602</code>  (10.0% away = 1R)
+Risk    0.04% of equity if stopped
+Qty     <code>124.927</code>
+Exit by <b>2026-12-10 10:00</b>
+Why     6h ret +17.8% | liq rank 98 | BTC_DOWN
