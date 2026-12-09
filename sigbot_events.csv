@@ -3700,3 +3700,5 @@ ts,symbol,event,direction,module,grade,detail
 2026-12-09T19:02:00Z,*,scan,,,,v1.1 universe=231 regime=BTC_UP signals=0 armed=0 open=25 pending=2 equity=9268.12 closed=420
 2026-12-09T20:02:00Z,BTCUSDT,fill,LONG,LONG_MAJ,A,entry 49244 level 49244 bar 2026-12-09T19:00:00Z
 2026-12-09T20:02:00Z,*,scan,,,,v1.1 universe=231 regime=BTC_UP signals=0 armed=0 open=26 pending=1 equity=9268.12 closed=420
+2026-12-09T21:02:00Z,PONSUSDT,expired,LONG,LONG_MAJ,A,level 0.1152
+2026-12-09T21:02:00Z,*,scan,,,,v1.1 universe=231 regime=BTC_UP signals=0 armed=0 open=26 pending=0 equity=9268.12 closed=420
