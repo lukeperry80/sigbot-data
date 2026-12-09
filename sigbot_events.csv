@@ -3652,3 +3652,6 @@ ts,symbol,event,direction,module,grade,detail
 2026-12-09T00:02:00Z,KAITOUSDT,exit_due,SHORT,XREV_SHORT,C,+0.852R gross +0.840R net
 2026-12-09T00:02:00Z,ICNTUSDT,open,SHORT,XREV_SHORT,C,entry 0.2782
 2026-12-09T00:02:00Z,*,scan,,,,v1.1 universe=235 regime=BTC_DOWN signals=1 armed=1 open=21 pending=2 equity=9267.92 closed=416
+2026-12-09T01:02:00Z,PUFFERUSDT,stop,SHORT,SHORT_TAIL,A,stop 0.015675552 exit 0.015675552 bar 2026-12-09T00:00:00Z net -0.098R
+2026-12-09T01:02:00Z,AXISUSDT,stop,SHORT,SHORT_TAIL,A,stop 0.063107954 exit 0.063107954 bar 2026-12-09T00:00:00Z net -1.023R
+2026-12-09T01:02:00Z,*,scan,,,,v1.1 universe=235 regime=BTC_UP signals=0 armed=0 open=19 pending=2 equity=9255.10 closed=418

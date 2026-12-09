@@ -10978,3 +10978,13 @@ Risk    0.04% of equity if stopped
 Qty     <code>124.927</code>
 Exit by <b>2026-12-10 10:00</b>
 Why     6h ret +17.8% | liq rank 98 | BTC_DOWN
+===== 2026-12-09 01:04:09 UTC
+🛑 <b>STOPPED — PUFFERUSDT SHORT</b>
+SHORT_TAIL, grade A
+Entry <code>0.01563</code>  Stop <code>0.015675552</code>  Exit <code>0.015675552</code>
+Loss  <b>-0.10R net</b> ≈ 0.01% of equity
+===== 2026-12-09 01:04:10 UTC
+🛑 <b>STOPPED — AXISUSDT SHORT</b>
+SHORT_TAIL, grade A
+Entry <code>0.05152</code>  Stop <code>0.063107954</code>  Exit <code>0.063107954</code>
+Loss  <b>-1.02R net</b> ≈ 0.13% of equity
