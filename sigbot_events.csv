@@ -3729,3 +3729,7 @@ ts,symbol,event,direction,module,grade,detail
 2026-12-10T10:02:00Z,*,scan,,,,v1.1 universe=223 regime=BTC_DOWN signals=0 armed=0 open=28 pending=0 equity=9261.70 closed=421
 2026-12-10T11:02:00Z,KASUSDT,stop,LONG,LONG_MAJ,A,stop 0.024971381 exit 0.024971381 bar 2026-12-10T10:00:00Z net -1.019R
 2026-12-10T11:02:00Z,*,scan,,,,v1.1 universe=223 regime=BTC_DOWN signals=0 armed=0 open=27 pending=0 equity=9249.98 closed=422
+2026-12-10T12:02:00Z,MOVEUSDT,setup,SHORT,SHORT_TAIL,A,confirm level 0.003562
+2026-12-10T12:02:00Z,ATHUSDT,setup,SHORT,SHORT_TAIL,A,confirm level 0.002746
+2026-12-10T12:02:00Z,HUSDT,setup,SHORT,SHORT_TAIL,A,confirm level 0.00406
+2026-12-10T12:02:00Z,*,scan,,,,v1.1 universe=221 regime=BTC_DOWN signals=5 armed=3 open=27 pending=3 equity=9249.98 closed=422
