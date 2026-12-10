@@ -3755,3 +3755,4 @@ ts,symbol,event,direction,module,grade,detail
 2026-12-10T20:02:00Z,FFUSDT,skip_cap,SHORT,SHORT_TAIL,A,
 2026-12-10T20:02:00Z,MONUSDT,skip_cap,SHORT,SHORT_TAIL,A,
 2026-12-10T20:02:00Z,*,scan,,,,v1.1 universe=217 regime=BTC_DOWN signals=6 armed=2 open=27 pending=3 equity=9238.30 closed=423
+2026-12-10T21:02:00Z,*,scan,,,,v1.1 universe=214 regime=BTC_DOWN signals=0 armed=0 open=27 pending=3 equity=9238.30 closed=423
