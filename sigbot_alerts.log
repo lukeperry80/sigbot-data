@@ -11193,3 +11193,12 @@ Why     6h ret +9.3% | liq rank 96 | BTC_UP
 LONG_MAJ, grade A
 Entry <code>0.004291</code>  Stop <code>0.0036962034</code>  Exit <code>0.0036962034</code>
 Loss  <b>-0.55R net</b> ≈ 0.07% of equity
+===== 2026-12-10 02:03:29 UTC
+<b>🟢 LONG FILLED  PONSUSDT</b>
+Grade <b>A</b>  (LONG_MAJ)
+Entry   <code>0.1395</code>
+Stop    <code>0.12261264</code>  (12.1% away = 1R)
+Risk    0.12% of equity if stopped
+Qty     <code>685.55</code>
+Exit by <b>2026-12-15 11:00</b>
+Why     mom rank 0.97 | liq rank 66 | BTC_UP

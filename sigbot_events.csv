@@ -3713,3 +3713,5 @@ ts,symbol,event,direction,module,grade,detail
 2026-12-10T00:02:00Z,*,scan,,,,v1.1 universe=231 regime=BTC_UP signals=7 armed=2 open=27 pending=1 equity=9268.12 closed=420
 2026-12-10T01:02:00Z,IOTXUSDT,stop,LONG,LONG_MAJ,A,stop 0.0036962034 exit 0.0036962034 bar 2026-12-10T00:00:00Z net -0.554R
 2026-12-10T01:02:00Z,*,scan,,,,v1.1 universe=231 regime=BTC_UP signals=0 armed=0 open=26 pending=1 equity=9261.70 closed=421
+2026-12-10T02:02:00Z,PONSUSDT,fill,LONG,LONG_MAJ,A,entry 0.1395 level 0.1395 bar 2026-12-10T01:00:00Z
+2026-12-10T02:02:00Z,*,scan,,,,v1.1 universe=231 regime=BTC_UP signals=0 armed=0 open=27 pending=0 equity=9261.70 closed=421
