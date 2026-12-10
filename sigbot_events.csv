@@ -3736,3 +3736,10 @@ ts,symbol,event,direction,module,grade,detail
 2026-12-10T13:02:00Z,*,scan,,,,v1.1 universe=221 regime=BTC_DOWN signals=0 armed=0 open=27 pending=3 equity=9249.98 closed=422
 2026-12-10T14:02:00Z,*,scan,,,,v1.1 universe=221 regime=BTC_DOWN signals=0 armed=0 open=27 pending=3 equity=9249.98 closed=422
 2026-12-10T15:02:00Z,*,scan,,,,v1.1 universe=220 regime=BTC_DOWN signals=0 armed=0 open=27 pending=3 equity=9249.98 closed=422
+2026-12-10T16:02:00Z,PONSUSDT,stop,LONG,LONG_MAJ,A,stop 0.12261264 exit 0.12261264 bar 2026-12-10T15:00:00Z net -1.009R
+2026-12-10T16:02:00Z,MOVRUSDT,setup,SHORT,SHORT_TAIL,A,confirm level 0.3962
+2026-12-10T16:02:00Z,ERAUSDT,skip_cap,SHORT,SHORT_TAIL,A,
+2026-12-10T16:02:00Z,TAIKOUSDT,skip_cap,SHORT,SHORT_TAIL,A,
+2026-12-10T16:02:00Z,RAVEUSDT,skip_cap,SHORT,SHORT_TAIL,A,
+2026-12-10T16:02:00Z,HEIUSDT,skip_cap,SHORT,SHORT_TAIL,A,
+2026-12-10T16:02:00Z,*,scan,,,,v1.1 universe=219 regime=BTC_DOWN signals=5 armed=1 open=26 pending=4 equity=9238.30 closed=423
