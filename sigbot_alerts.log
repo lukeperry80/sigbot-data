@@ -11170,3 +11170,21 @@ Risk    0.12% of equity if stopped
 Qty     <code>0.00364122</code>
 Exit by <b>2026-12-15 05:00</b>
 Why     mom rank 0.34 | liq rank 1 | BTC_UP
+===== 2026-12-10 00:03:47 UTC
+<b>🟡 LONG SETUP  PONSUSDT</b>
+Grade <b>A</b>  (LONG_MAJ)
+Limit   <code>0.1395</code>  (post-only retest)
+Stop    <code>0.12261264</code>  (12.1% away = 1R)
+Risk    0.12% of equity if stopped
+Valid until <b>2026-12-10 22:02</b>
+Why     mom rank 0.97 | liq rank 66 | BTC_UP
+<i>No position yet — waiting for the fill.</i>
+===== 2026-12-10 00:03:48 UTC
+<b>🔴 SHORT FILLED  XVGUSDT</b>
+Grade <b>C</b>  (XREV_SHORT)
+Entry   <code>0.001716</code>
+Stop    <code>0.0018876</code>  (10.0% away = 1R)
+Risk    0.04% of equity if stopped
+Qty     <code>20253.8</code>
+Exit by <b>2026-12-11 10:00</b>
+Why     6h ret +9.3% | liq rank 96 | BTC_UP

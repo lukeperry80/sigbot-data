@@ -3704,3 +3704,10 @@ ts,symbol,event,direction,module,grade,detail
 2026-12-09T21:02:00Z,*,scan,,,,v1.1 universe=231 regime=BTC_UP signals=0 armed=0 open=26 pending=0 equity=9268.12 closed=420
 2026-12-09T22:02:00Z,*,scan,,,,v1.1 universe=231 regime=BTC_UP signals=0 armed=0 open=26 pending=0 equity=9268.12 closed=420
 2026-12-09T23:02:00Z,*,scan,,,,v1.1 universe=231 regime=BTC_UP signals=0 armed=0 open=26 pending=0 equity=9268.12 closed=420
+2026-12-10T00:02:00Z,PONSUSDT,setup,LONG,LONG_MAJ,A,limit level 0.1395
+2026-12-10T00:02:00Z,PAXGUSDT,skip_module_cap,LONG,LONG_MAJ,A,
+2026-12-10T00:02:00Z,RENDERUSDT,skip_module_cap,LONG,LONG_MAJ,A,
+2026-12-10T00:02:00Z,XVGUSDT,skip_module_cap,LONG,LONG_MAJ,A,
+2026-12-10T00:02:00Z,XAUTUSDT,skip_module_cap,LONG,LONG_MAJ,C,
+2026-12-10T00:02:00Z,XVGUSDT,open,SHORT,XREV_SHORT,C,entry 0.001716
+2026-12-10T00:02:00Z,*,scan,,,,v1.1 universe=231 regime=BTC_UP signals=7 armed=2 open=27 pending=1 equity=9268.12 closed=420
