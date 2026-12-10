@@ -11266,3 +11266,30 @@ Risk    0.12% of equity if stopped
 Valid until <b>2026-12-11 10:00</b>
 Why     mom rank 0.02 | liq rank 108 | BTC_DOWN
 <i>No position yet — waiting for the fill.</i>
+===== 2026-12-10 20:04:17 UTC
+<b>🔴 SHORT FILLED  ATHUSDT</b>
+Grade <b>A</b>  (SHORT_TAIL)
+Entry   <code>0.002733</code>
+Stop    <code>0.0029762297</code>  (8.9% away = 1R)
+Risk    0.12% of equity if stopped
+Qty     <code>47477.2</code>
+Exit by <b>2026-12-21 06:00</b>
+Why     mom rank 0.15 | liq rank 208 | BTC_DOWN
+===== 2026-12-10 20:04:18 UTC
+<b>🟡 SHORT SETUP  ERAUSDT</b>
+Grade <b>A</b>  (SHORT_TAIL)
+Level   <code>0.0453</code>  (needs 4h close confirm)
+Stop    <code>0.049158546</code>  (8.5% away = 1R)
+Risk    0.12% of equity if stopped
+Valid until <b>2026-12-11 14:00</b>
+Why     mom rank 0.06 | liq rank 111 | BTC_DOWN
+<i>No position yet — waiting for the fill.</i>
+===== 2026-12-10 20:04:21 UTC
+<b>🟡 SHORT SETUP  TAIKOUSDT</b>
+Grade <b>A</b>  (SHORT_TAIL)
+Level   <code>0.04081</code>  (needs 4h close confirm)
+Stop    <code>0.043821256</code>  (7.4% away = 1R)
+Risk    0.12% of equity if stopped
+Valid until <b>2026-12-11 14:00</b>
+Why     mom rank 0.10 | liq rank 172 | BTC_DOWN
+<i>No position yet — waiting for the fill.</i>
