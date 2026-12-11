@@ -3766,3 +3766,4 @@ ts,symbol,event,direction,module,grade,detail
 2026-12-11T00:02:00Z,COMPUSDT,skip_cap,SHORT,SHORT_TAIL,A,
 2026-12-11T00:02:00Z,MONUSDT,skip_cap,SHORT,SHORT_TAIL,A,
 2026-12-11T00:02:00Z,*,scan,,,,v1.1 universe=211 regime=BTC_DOWN signals=7 armed=3 open=25 pending=5 equity=9230.58 closed=425
+2026-12-11T01:02:00Z,*,scan,,,,v1.1 universe=211 regime=BTC_DOWN signals=0 armed=0 open=25 pending=5 equity=9230.58 closed=425
