@@ -3821,3 +3821,4 @@ ts,symbol,event,direction,module,grade,detail
 2026-12-11T20:02:00Z,ZAMAUSDT,fill,SHORT,SHORT_TAIL,A,confirmed 0.03787
 2026-12-11T20:02:00Z,FFUSDT,confirm_failed,SHORT,SHORT_TAIL,A,close 0.04597 >= level 0.04312
 2026-12-11T20:02:00Z,*,scan,,,,v1.1 universe=216 regime=BTC_DOWN signals=0 armed=0 open=23 pending=0 equity=9136.59 closed=433
+2026-12-11T21:02:00Z,*,scan,,,,v1.1 universe=216 regime=BTC_DOWN signals=0 armed=0 open=23 pending=0 equity=9136.59 closed=433
