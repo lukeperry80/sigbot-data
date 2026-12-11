@@ -3759,3 +3759,10 @@ ts,symbol,event,direction,module,grade,detail
 2026-12-10T22:02:00Z,*,scan,,,,v1.1 universe=212 regime=BTC_DOWN signals=0 armed=0 open=27 pending=3 equity=9238.30 closed=423
 2026-12-10T23:02:00Z,RENDERUSDT,stop,LONG,LONG_MAJ,A,stop 1.0627276 exit 1.0627276 bar 2026-12-10T22:00:00Z net -1.018R
 2026-12-10T23:02:00Z,*,scan,,,,v1.1 universe=212 regime=BTC_DOWN signals=0 armed=0 open=26 pending=3 equity=9226.52 closed=424
+2026-12-11T00:02:00Z,XVGUSDT,exit_due,SHORT,XREV_SHORT,C,+1.171R gross +1.169R net
+2026-12-11T00:02:00Z,CHIPUSDT,setup,SHORT,SHORT_TAIL,A,confirm level 0.01924
+2026-12-11T00:02:00Z,RAVEUSDT,setup,SHORT,SHORT_TAIL,A,confirm level 0.0728
+2026-12-11T00:02:00Z,FFUSDT,setup,SHORT,SHORT_TAIL,A,confirm level 0.044
+2026-12-11T00:02:00Z,COMPUSDT,skip_cap,SHORT,SHORT_TAIL,A,
+2026-12-11T00:02:00Z,MONUSDT,skip_cap,SHORT,SHORT_TAIL,A,
+2026-12-11T00:02:00Z,*,scan,,,,v1.1 universe=211 regime=BTC_DOWN signals=7 armed=3 open=25 pending=5 equity=9230.58 closed=425

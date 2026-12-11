@@ -11298,3 +11298,36 @@ Why     mom rank 0.10 | liq rank 172 | BTC_DOWN
 LONG_MAJ, grade A
 Entry <code>1.13</code>  Stop <code>1.0627276</code>  Exit <code>1.0627276</code>
 Loss  <b>-1.02R net</b> ≈ 0.13% of equity
+===== 2026-12-11 00:04:27 UTC
+⏰ <b>EXIT NOW — XVGUSDT SHORT</b>
+XREV_SHORT, grade C  |  stop was <code>0.0017464</code>
+Entry <code>0.001716</code>  Mark <code>0.001515</code>
+Result <b>+1.17R gross / +1.17R net</b>
+Close this position now.
+===== 2026-12-11 00:04:28 UTC
+<b>🟡 SHORT SETUP  CHIPUSDT</b>
+Grade <b>A</b>  (SHORT_TAIL)
+Level   <code>0.01924</code>  (needs 4h close confirm)
+Stop    <code>0.021304843</code>  (10.7% away = 1R)
+Risk    0.12% of equity if stopped
+Valid until <b>2026-12-11 18:00</b>
+Why     mom rank 0.13 | liq rank 134 | BTC_DOWN
+<i>No position yet — waiting for the fill.</i>
+===== 2026-12-11 00:04:29 UTC
+<b>🟡 SHORT SETUP  RAVEUSDT</b>
+Grade <b>A</b>  (SHORT_TAIL)
+Level   <code>0.0728</code>  (needs 4h close confirm)
+Stop    <code>0.080373025</code>  (10.4% away = 1R)
+Risk    0.12% of equity if stopped
+Valid until <b>2026-12-11 18:00</b>
+Why     mom rank 0.10 | liq rank 191 | BTC_DOWN
+<i>No position yet — waiting for the fill.</i>
+===== 2026-12-11 00:04:30 UTC
+<b>🟡 SHORT SETUP  FFUSDT</b>
+Grade <b>A</b>  (SHORT_TAIL)
+Level   <code>0.044</code>  (needs 4h close confirm)
+Stop    <code>0.052570067</code>  (19.5% away = 1R)
+Risk    0.12% of equity if stopped
+Valid until <b>2026-12-11 18:00</b>
+Why     mom rank 0.02 | liq rank 81 | BTC_DOWN
+<i>No position yet — waiting for the fill.</i>
