@@ -11461,3 +11461,21 @@ Loss  <b>-1.02R net</b> ≈ 0.13% of equity
 LONG_MAJ, grade A
 Entry <code>49244</code>  Stop <code>46062.334</code>  Exit <code>46062.334</code>
 Loss  <b>-1.01R net</b> ≈ 0.13% of equity
+===== 2026-12-11 16:04:11 UTC
+<b>🔴 SHORT FILLED  STABLEUSDT</b>
+Grade <b>A</b>  (SHORT_TAIL)
+Entry   <code>0.01498</code>
+Stop    <code>0.017104296</code>  (14.2% away = 1R)
+Risk    0.12% of equity if stopped
+Qty     <code>5376.24</code>
+Exit by <b>2026-12-22 02:00</b>
+Why     mom rank 0.07 | liq rank 104 | BTC_DOWN
+===== 2026-12-11 16:04:12 UTC
+<b>🔴 SHORT FILLED  WAVESUSDT</b>
+Grade <b>A</b>  (SHORT_TAIL)
+Entry   <code>0.1046</code>
+Stop    <code>0.12617889</code>  (20.6% away = 1R)
+Risk    0.12% of equity if stopped
+Qty     <code>529.255</code>
+Exit by <b>2026-12-22 02:00</b>
+Why     mom rank 0.10 | liq rank 195 | BTC_DOWN

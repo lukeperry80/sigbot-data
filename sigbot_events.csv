@@ -3810,3 +3810,8 @@ ts,symbol,event,direction,module,grade,detail
 2026-12-11T15:02:00Z,SHIB1000USDT,stop,LONG,LONG_MAJ,A,stop 0.0031907207 exit 0.0031907207 bar 2026-12-11T14:00:00Z net -1.020R
 2026-12-11T15:02:00Z,BTCUSDT,stop,LONG,LONG_MAJ,A,stop 46062.334 exit 46062.334 bar 2026-12-11T14:00:00Z net -1.013R
 2026-12-11T15:02:00Z,*,scan,,,,v1.1 universe=215 regime=BTC_DOWN signals=0 armed=0 open=20 pending=6 equity=9136.59 closed=433
+2026-12-11T16:02:00Z,STABLEUSDT,fill,SHORT,SHORT_TAIL,A,confirmed 0.01498
+2026-12-11T16:02:00Z,MOVRUSDT,confirm_failed,SHORT,SHORT_TAIL,A,close 0.3698 >= level 0.3604
+2026-12-11T16:02:00Z,WAVESUSDT,fill,SHORT,SHORT_TAIL,A,confirmed 0.1046
+2026-12-11T16:02:00Z,HEIUSDT,confirm_failed,SHORT,SHORT_TAIL,A,close 0.04269 >= level 0.03954
+2026-12-11T16:02:00Z,*,scan,,,,v1.1 universe=215 regime=BTC_DOWN signals=1 armed=0 open=22 pending=2 equity=9136.59 closed=433
