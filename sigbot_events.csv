@@ -3806,3 +3806,7 @@ ts,symbol,event,direction,module,grade,detail
 2026-12-11T13:02:00Z,*,scan,,,,v1.1 universe=215 regime=BTC_DOWN signals=0 armed=0 open=24 pending=6 equity=9183.67 closed=429
 2026-12-11T14:02:00Z,XRPUSDT,stop,LONG,LONG_MAJ,A,stop 0.76964389 exit 0.76964389 bar 2026-12-11T13:00:00Z net -1.017R
 2026-12-11T14:02:00Z,*,scan,,,,v1.1 universe=215 regime=BTC_DOWN signals=0 armed=0 open=23 pending=6 equity=9171.89 closed=430
+2026-12-11T15:02:00Z,ETHUSDT,stop,LONG,LONG_MAJ,A,stop 1424.3458 exit 1424.3458 bar 2026-12-11T14:00:00Z net -1.014R
+2026-12-11T15:02:00Z,SHIB1000USDT,stop,LONG,LONG_MAJ,A,stop 0.0031907207 exit 0.0031907207 bar 2026-12-11T14:00:00Z net -1.020R
+2026-12-11T15:02:00Z,BTCUSDT,stop,LONG,LONG_MAJ,A,stop 46062.334 exit 46062.334 bar 2026-12-11T14:00:00Z net -1.013R
+2026-12-11T15:02:00Z,*,scan,,,,v1.1 universe=215 regime=BTC_DOWN signals=0 armed=0 open=20 pending=6 equity=9136.59 closed=433
