@@ -1,6 +1,6 @@
 {
  "version": "1.1",
- "equity": 9183.672832082904,
+ "equity": 9171.89137414513,
  "positions": {
   "ZROUSDT": {
    "symbol": "ZROUSDT",
@@ -18,7 +18,7 @@
    "qty": 57.26241177911564,
    "exit_alerted": false,
    "entry_fee_rate": 0.00075,
-   "last_bar_ts": 1796990400000
+   "last_bar_ts": 1796994000000
   },
   "PIPPINUSDT": {
    "symbol": "PIPPINUSDT",
@@ -36,7 +36,7 @@
    "qty": 5612.536095704677,
    "exit_alerted": false,
    "entry_fee_rate": 0.00075,
-   "last_bar_ts": 1796990400000
+   "last_bar_ts": 1796994000000
   },
   "DATAUSDT": {
    "symbol": "DATAUSDT",
@@ -54,7 +54,7 @@
    "qty": 1302.429060574845,
    "exit_alerted": false,
    "entry_fee_rate": 0.00075,
-   "last_bar_ts": 1796990400000
+   "last_bar_ts": 1796994000000
   },
   "NESAUSDT": {
    "symbol": "NESAUSDT",
@@ -72,7 +72,7 @@
    "qty": 202.34906278159997,
    "exit_alerted": false,
    "entry_fee_rate": 0.00075,
-   "last_bar_ts": 1796990400000
+   "last_bar_ts": 1796994000000
   },
   "EIGENUSDT": {
    "symbol": "EIGENUSDT",
@@ -90,7 +90,7 @@
    "qty": 791.2701667187182,
    "exit_alerted": false,
    "entry_fee_rate": 0.00075,
-   "last_bar_ts": 1796990400000
+   "last_bar_ts": 1796994000000
   },
   "JTOUSDT": {
    "symbol": "JTOUSDT",
@@ -108,7 +108,7 @@
    "qty": 324.1095786653666,
    "exit_alerted": false,
    "entry_fee_rate": 0.00075,
-   "last_bar_ts": 1796990400000
+   "last_bar_ts": 1796994000000
   },
   "1000PEPEUSDT": {
    "symbol": "1000PEPEUSDT",
@@ -126,7 +126,7 @@
    "qty": 33190.145020602686,
    "exit_alerted": false,
    "entry_fee_rate": 0.0002,
-   "last_bar_ts": 1796990400000
+   "last_bar_ts": 1796994000000
   },
   "XLMUSDT": {
    "symbol": "XLMUSDT",
@@ -144,7 +144,7 @@
    "qty": 376.5644375661562,
    "exit_alerted": false,
    "entry_fee_rate": 0.0002,
-   "last_bar_ts": 1796990400000
+   "last_bar_ts": 1796994000000
   },
   "PIEVERSEUSDT": {
    "symbol": "PIEVERSEUSDT",
@@ -162,7 +162,7 @@
    "qty": 5.829310108579014,
    "exit_alerted": false,
    "entry_fee_rate": 0.0002,
-   "last_bar_ts": 1796990400000
+   "last_bar_ts": 1796994000000
   },
   "TRXUSDT": {
    "symbol": "TRXUSDT",
@@ -180,7 +180,7 @@
    "qty": 2199.512894412091,
    "exit_alerted": false,
    "entry_fee_rate": 0.0002,
-   "last_bar_ts": 1796990400000
+   "last_bar_ts": 1796994000000
   },
   "STONKUSDT": {
    "symbol": "STONKUSDT",
@@ -198,7 +198,7 @@
    "qty": 1262.3073695368262,
    "exit_alerted": false,
    "entry_fee_rate": 0.0002,
-   "last_bar_ts": 1796990400000
+   "last_bar_ts": 1796994000000
   },
   "MARSCOINUSDT": {
    "symbol": "MARSCOINUSDT",
@@ -216,7 +216,7 @@
    "qty": 2269.428402191281,
    "exit_alerted": false,
    "entry_fee_rate": 0.0002,
-   "last_bar_ts": 1796990400000
+   "last_bar_ts": 1796994000000
   },
   "BERAUSDT": {
    "symbol": "BERAUSDT",
@@ -234,7 +234,7 @@
    "qty": 2007.2109117466898,
    "exit_alerted": false,
    "entry_fee_rate": 0.0002,
-   "last_bar_ts": 1796990400000
+   "last_bar_ts": 1796994000000
   },
   "EDENUSDT": {
    "symbol": "EDENUSDT",
@@ -252,7 +252,7 @@
    "qty": 957.6160167958265,
    "exit_alerted": false,
    "entry_fee_rate": 0.0002,
-   "last_bar_ts": 1796990400000
+   "last_bar_ts": 1796994000000
   },
   "FIGHTUSDT": {
    "symbol": "FIGHTUSDT",
@@ -270,7 +270,7 @@
    "qty": 2035.409825069169,
    "exit_alerted": false,
    "entry_fee_rate": 0.0002,
-   "last_bar_ts": 1796990400000
+   "last_bar_ts": 1796994000000
   },
   "ETHUSDT": {
    "symbol": "ETHUSDT",
@@ -288,25 +288,7 @@
    "qty": 0.12291383002977849,
    "exit_alerted": false,
    "entry_fee_rate": 0.0002,
-   "last_bar_ts": 1796990400000
-  },
-  "XRPUSDT": {
-   "symbol": "XRPUSDT",
-   "direction": "LONG",
-   "module": "LONG_MAJ",
-   "grade": "A",
-   "size_mult": 1.0,
-   "entry": 0.8158,
-   "entry_ts": 1796835600000,
-   "stop": 0.7696438930757867,
-   "R": 0.046156106924213236,
-   "exit_due_ts": 1797267600000,
-   "best": 0.8158,
-   "risk_amt": 11.585146165649428,
-   "qty": 250.99920547180994,
-   "exit_alerted": false,
-   "entry_fee_rate": 0.0002,
-   "last_bar_ts": 1796990400000
+   "last_bar_ts": 1796994000000
   },
   "AEROUSDT": {
    "symbol": "AEROUSDT",
@@ -324,7 +306,7 @@
    "qty": 404.7283976441219,
    "exit_alerted": false,
    "entry_fee_rate": 0.0002,
-   "last_bar_ts": 1796990400000
+   "last_bar_ts": 1796994000000
   },
   "SHIB1000USDT": {
    "symbol": "SHIB1000USDT",
@@ -342,7 +324,7 @@
    "qty": 70094.34129439204,
    "exit_alerted": false,
    "entry_fee_rate": 0.0002,
-   "last_bar_ts": 1796990400000
+   "last_bar_ts": 1796994000000
   },
   "BTCUSDT": {
    "symbol": "BTCUSDT",
@@ -360,7 +342,7 @@
    "qty": 0.0036412199346699185,
    "exit_alerted": false,
    "entry_fee_rate": 0.0002,
-   "last_bar_ts": 1796990400000
+   "last_bar_ts": 1796994000000
   },
   "ATHUSDT": {
    "symbol": "ATHUSDT",
@@ -378,7 +360,7 @@
    "qty": 47477.23237191075,
    "exit_alerted": false,
    "entry_fee_rate": 0.00075,
-   "last_bar_ts": 1796990400000
+   "last_bar_ts": 1796994000000
   },
   "ERAUSDT": {
    "symbol": "ERAUSDT",
@@ -396,7 +378,7 @@
    "qty": 2440.1212747267678,
    "exit_alerted": false,
    "entry_fee_rate": 0.00075,
-   "last_bar_ts": 1796990400000
+   "last_bar_ts": 1796994000000
   },
   "TAIKOUSDT": {
    "symbol": "TAIKOUSDT",
@@ -414,7 +396,7 @@
    "qty": 3117.381351204025,
    "exit_alerted": false,
    "entry_fee_rate": 0.00075,
-   "last_bar_ts": 1796990400000
+   "last_bar_ts": 1796994000000
   },
   "CHIPUSDT": {
    "symbol": "CHIPUSDT",
@@ -432,7 +414,7 @@
    "qty": 3310.9742225237255,
    "exit_alerted": false,
    "entry_fee_rate": 0.00075,
-   "last_bar_ts": 1796990400000
+   "last_bar_ts": 1796994000000
   }
  },
  "pending": {
@@ -529,7 +511,7 @@
  },
  "last_4h": 1796990400000,
  "last_day": 1796947200000,
- "last_run_ms": 1796994120907,
+ "last_run_ms": 1796997720918,
  "closed": [
   {
    "symbol": "MAGICUSDT",
@@ -15544,6 +15526,41 @@
    "equity_before": 9195.400994095846,
    "equity_after": 9183.672832082904,
    "hold_h": 146.0,
+   "runner_version": "1.1"
+  },
+  {
+   "symbol": "XRPUSDT",
+   "direction": "LONG",
+   "module": "LONG_MAJ",
+   "grade": "A",
+   "size_mult": 1.0,
+   "entry": 0.8158,
+   "entry_ts": 1796835600000,
+   "stop": 0.7696438930757867,
+   "R": 0.046156106924213236,
+   "exit_due_ts": 1797267600000,
+   "best": 0.8158,
+   "risk_amt": 11.585146165649428,
+   "qty": 250.99920547180994,
+   "exit_alerted": false,
+   "entry_fee_rate": 0.0002,
+   "last_bar_ts": 1796990400000,
+   "exit": 0.7696438930757867,
+   "exit_ts": 1796997600000,
+   "entry_ts_utc": "2026-12-09T17:00:00Z",
+   "exit_ts_utc": "2026-12-11T14:00:00Z",
+   "reason": "stop",
+   "r": -1.0,
+   "gross_r": -1.0,
+   "cost_r": 0.01604106085078926,
+   "funding_rate_sum": 5.1149999999999996e-05,
+   "funding_status": "ok",
+   "funding_r": -0.0009040660658082848,
+   "net_r": -1.0169451269165977,
+   "pnl_usdt": -11.781457937773693,
+   "equity_before": 9183.672832082904,
+   "equity_after": 9171.89137414513,
+   "hold_h": 45.0,
    "runner_version": "1.1"
   }
  ]

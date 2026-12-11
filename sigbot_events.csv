@@ -3804,3 +3804,5 @@ ts,symbol,event,direction,module,grade,detail
 2026-12-11T12:02:00Z,FFUSDT,setup,SHORT,SHORT_TAIL,A,confirm level 0.04312
 2026-12-11T12:02:00Z,*,scan,,,,v1.1 universe=216 regime=BTC_DOWN signals=3 armed=2 open=24 pending=6 equity=9183.67 closed=429
 2026-12-11T13:02:00Z,*,scan,,,,v1.1 universe=215 regime=BTC_DOWN signals=0 armed=0 open=24 pending=6 equity=9183.67 closed=429
+2026-12-11T14:02:00Z,XRPUSDT,stop,LONG,LONG_MAJ,A,stop 0.76964389 exit 0.76964389 bar 2026-12-11T13:00:00Z net -1.017R
+2026-12-11T14:02:00Z,*,scan,,,,v1.1 universe=215 regime=BTC_DOWN signals=0 armed=0 open=23 pending=6 equity=9171.89 closed=430
