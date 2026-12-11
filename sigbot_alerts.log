@@ -11349,3 +11349,72 @@ Risk    0.12% of equity if stopped
 Qty     <code>3117.38</code>
 Exit by <b>2026-12-21 14:00</b>
 Why     mom rank 0.10 | liq rank 172 | BTC_DOWN
+===== 2026-12-11 08:03:34 UTC
+<b>🔴 SHORT FILLED  CHIPUSDT</b>
+Grade <b>A</b>  (SHORT_TAIL)
+Entry   <code>0.01782</code>
+Stop    <code>0.021304843</code>  (19.6% away = 1R)
+Risk    0.12% of equity if stopped
+Qty     <code>3310.97</code>
+Exit by <b>2026-12-21 18:00</b>
+Why     mom rank 0.13 | liq rank 134 | BTC_DOWN
+===== 2026-12-11 08:03:35 UTC
+🛑 <b>STOPPED — USELESSUSDT LONG</b>
+LONG_MAJ, grade A
+Entry <code>0.08541</code>  Stop <code>0.074704981</code>  Exit <code>0.074704981</code>
+Loss  <b>-1.01R net</b> ≈ 0.13% of equity
+===== 2026-12-11 08:03:36 UTC
+🛑 <b>STOPPED — HYPEUSDT LONG</b>
+LONG_MAJ, grade A
+Entry <code>63.37</code>  Stop <code>58.682662</code>  Exit <code>58.682662</code>
+Loss  <b>-1.01R net</b> ≈ 0.13% of equity
+===== 2026-12-11 08:03:37 UTC
+🛑 <b>STOPPED — SUIUSDT LONG</b>
+LONG_MAJ, grade A
+Entry <code>0.6044</code>  Stop <code>0.56710408</code>  Exit <code>0.56710408</code>
+Loss  <b>-1.01R net</b> ≈ 0.13% of equity
+===== 2026-12-11 08:03:39 UTC
+<b>🟡 SHORT SETUP  STABLEUSDT</b>
+Grade <b>A</b>  (SHORT_TAIL)
+Level   <code>0.01558</code>  (needs 4h close confirm)
+Stop    <code>0.017104296</code>  (9.8% away = 1R)
+Risk    0.12% of equity if stopped
+Valid until <b>2026-12-12 02:00</b>
+Why     mom rank 0.07 | liq rank 104 | BTC_DOWN
+<i>No position yet — waiting for the fill.</i>
+===== 2026-12-11 08:03:40 UTC
+<b>🟡 SHORT SETUP  MOVRUSDT</b>
+Grade <b>A</b>  (SHORT_TAIL)
+Level   <code>0.3604</code>  (needs 4h close confirm)
+Stop    <code>0.44497985</code>  (23.5% away = 1R)
+Risk    0.12% of equity if stopped
+Valid until <b>2026-12-12 02:00</b>
+Why     mom rank 0.01 | liq rank 108 | BTC_DOWN
+<i>No position yet — waiting for the fill.</i>
+===== 2026-12-11 08:03:41 UTC
+<b>🟡 SHORT SETUP  PUFFERUSDT</b>
+Grade <b>A</b>  (SHORT_TAIL)
+Level   <code>0.01367</code>  (needs 4h close confirm)
+Stop    <code>0.014901069</code>  (9.0% away = 1R)
+Risk    0.12% of equity if stopped
+Valid until <b>2026-12-12 02:00</b>
+Why     mom rank 0.20 | liq rank 194 | BTC_DOWN
+<i>No position yet — waiting for the fill.</i>
+===== 2026-12-11 08:03:43 UTC
+<b>🟡 SHORT SETUP  WAVESUSDT</b>
+Grade <b>A</b>  (SHORT_TAIL)
+Level   <code>0.111</code>  (needs 4h close confirm)
+Stop    <code>0.12617889</code>  (13.7% away = 1R)
+Risk    0.12% of equity if stopped
+Valid until <b>2026-12-12 02:00</b>
+Why     mom rank 0.10 | liq rank 195 | BTC_DOWN
+<i>No position yet — waiting for the fill.</i>
+===== 2026-12-11 08:03:44 UTC
+<b>🟡 SHORT SETUP  HEIUSDT</b>
+Grade <b>A</b>  (SHORT_TAIL)
+Level   <code>0.03954</code>  (needs 4h close confirm)
+Stop    <code>0.051881759</code>  (31.2% away = 1R)
+Risk    0.12% of equity if stopped
+Valid until <b>2026-12-12 02:00</b>
+Why     mom rank 0.03 | liq rank 196 | BTC_DOWN
+<i>No position yet — waiting for the fill.</i>
