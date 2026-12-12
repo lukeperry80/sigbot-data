@@ -3846,3 +3846,4 @@ ts,symbol,event,direction,module,grade,detail
 2026-12-12T08:02:00Z,SKYAI1USDT,stop,LONG,LONG_MAJ,A,stop 0.048815202 exit 0.048815202 bar 2026-12-12T07:00:00Z net -1.006R
 2026-12-12T08:02:00Z,BARDUSDT,setup,LONG,LONG_MAJ,A,limit level 0.08467
 2026-12-12T08:02:00Z,*,scan,,,,v1.1 universe=196 regime=BTC_UP signals=1 armed=1 open=26 pending=1 equity=9114.07 closed=435
+2026-12-12T09:02:00Z,*,scan,,,,v1.1 universe=194 regime=BTC_UP signals=0 armed=0 open=26 pending=1 equity=9114.07 closed=435
