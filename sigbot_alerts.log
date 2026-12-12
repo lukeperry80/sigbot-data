@@ -11583,3 +11583,17 @@ Risk    0.12% of equity if stopped
 Qty     <code>14.5523</code>
 Exit by <b>2026-12-17 16:00</b>
 Why     mom rank 0.14 | liq rank 82 | BTC_UP
+===== 2026-12-12 08:04:12 UTC
+🛑 <b>STOPPED — SKYAI1USDT LONG</b>
+LONG_MAJ, grade A
+Entry <code>0.05876</code>  Stop <code>0.048815202</code>  Exit <code>0.048815202</code>
+Loss  <b>-1.01R net</b> ≈ 0.13% of equity
+===== 2026-12-12 08:04:13 UTC
+<b>🟡 LONG SETUP  BARDUSDT</b>
+Grade <b>A</b>  (LONG_MAJ)
+Limit   <code>0.08467</code>  (post-only retest)
+Stop    <code>0.073587362</code>  (13.1% away = 1R)
+Risk    0.12% of equity if stopped
+Valid until <b>2026-12-13 06:02</b>
+Why     mom rank 0.85 | liq rank 79 | BTC_UP
+<i>No position yet — waiting for the fill.</i>
