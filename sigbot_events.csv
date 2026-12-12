@@ -3847,3 +3847,6 @@ ts,symbol,event,direction,module,grade,detail
 2026-12-12T08:02:00Z,BARDUSDT,setup,LONG,LONG_MAJ,A,limit level 0.08467
 2026-12-12T08:02:00Z,*,scan,,,,v1.1 universe=196 regime=BTC_UP signals=1 armed=1 open=26 pending=1 equity=9114.07 closed=435
 2026-12-12T09:02:00Z,*,scan,,,,v1.1 universe=194 regime=BTC_UP signals=0 armed=0 open=26 pending=1 equity=9114.07 closed=435
+2026-12-12T10:02:00Z,BARDUSDT,fill,LONG,LONG_MAJ,A,entry 0.08467 level 0.08467 bar 2026-12-12T09:00:00Z
+2026-12-12T10:02:00Z,1000PEPEUSDT,exit_due,LONG,LONG_MAJ,A,-0.020R gross -0.024R net
+2026-12-12T10:02:00Z,*,scan,,,,v1.1 universe=194 regime=BTC_UP signals=0 armed=0 open=26 pending=0 equity=9113.79 closed=436
