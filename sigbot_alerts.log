@@ -11612,3 +11612,12 @@ LONG_MAJ, grade A  |  stop was <code>0.0032953696</code>
 Entry <code>0.003642</code>  Mark <code>0.003635</code>
 Result <b>-0.02R gross / -0.02R net</b>
 Close this position now.
+===== 2026-12-12 12:03:35 UTC
+<b>🟡 LONG SETUP  RIVERUSDT</b>
+Grade <b>C</b>  (LONG_MAJ)
+Limit   <code>1.1322</code>  (post-only retest)
+Stop    <code>0.91271454</code>  (19.4% away = 1R)
+Risk    0.04% of equity if stopped
+Valid until <b>2026-12-13 10:02</b>
+Why     mom rank 0.98 | liq rank 40 | BTC_UP
+<i>No position yet — waiting for the fill.</i>

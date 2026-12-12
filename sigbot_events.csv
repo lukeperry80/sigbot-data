@@ -3851,3 +3851,5 @@ ts,symbol,event,direction,module,grade,detail
 2026-12-12T10:02:00Z,1000PEPEUSDT,exit_due,LONG,LONG_MAJ,A,-0.020R gross -0.024R net
 2026-12-12T10:02:00Z,*,scan,,,,v1.1 universe=194 regime=BTC_UP signals=0 armed=0 open=26 pending=0 equity=9113.79 closed=436
 2026-12-12T11:02:00Z,*,scan,,,,v1.1 universe=192 regime=BTC_UP signals=0 armed=0 open=26 pending=0 equity=9113.79 closed=436
+2026-12-12T12:02:00Z,RIVERUSDT,setup,LONG,LONG_MAJ,C,limit level 1.1322
+2026-12-12T12:02:00Z,*,scan,,,,v1.1 universe=192 regime=BTC_UP signals=1 armed=1 open=26 pending=1 equity=9113.79 closed=436
