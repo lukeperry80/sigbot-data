@@ -3824,3 +3824,8 @@ ts,symbol,event,direction,module,grade,detail
 2026-12-11T21:02:00Z,*,scan,,,,v1.1 universe=216 regime=BTC_DOWN signals=0 armed=0 open=23 pending=0 equity=9136.59 closed=433
 2026-12-11T22:02:00Z,*,scan,,,,v1.1 universe=214 regime=BTC_DOWN signals=0 armed=0 open=23 pending=0 equity=9136.59 closed=433
 2026-12-11T23:02:01Z,*,scan,,,,v1.1 universe=209 regime=BTC_DOWN signals=0 armed=0 open=23 pending=0 equity=9136.59 closed=433
+2026-12-12T00:02:00Z,BTWUSDT,setup,LONG,LONG_MAJ,A,limit level 4.3935
+2026-12-12T00:02:00Z,COMPUSDT,setup,LONG,LONG_MAJ,A,limit level 11.48
+2026-12-12T00:02:00Z,SKYAI1USDT,setup,LONG,LONG_MAJ,A,limit level 0.05876
+2026-12-12T00:02:00Z,BIOUSDT,open,SHORT,XREV_SHORT,C,entry 0.01381
+2026-12-12T00:02:00Z,*,scan,,,,v1.1 universe=200 regime=BTC_UP signals=5 armed=4 open=24 pending=3 equity=9136.59 closed=433
