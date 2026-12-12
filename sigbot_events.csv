@@ -3837,3 +3837,5 @@ ts,symbol,event,direction,module,grade,detail
 2026-12-12T04:02:00Z,EVAAUSDT,setup,LONG,LONG_MAJ,A,limit level 0.8181
 2026-12-12T04:02:00Z,XPLUSDT,setup,LONG,LONG_MAJ,C,limit level 0.02606
 2026-12-12T04:02:00Z,*,scan,,,,v1.1 universe=196 regime=BTC_UP signals=2 armed=2 open=26 pending=3 equity=9136.59 closed=433
+2026-12-12T05:02:00Z,BTWUSDT,stop,LONG,LONG_MAJ,A,stop 3.6699798 exit 3.6699798 bar 2026-12-12T04:00:00Z net -0.966R
+2026-12-12T05:02:00Z,*,scan,,,,v1.1 universe=197 regime=BTC_UP signals=0 armed=0 open=25 pending=3 equity=9125.56 closed=434
