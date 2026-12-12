@@ -11574,3 +11574,12 @@ Risk    0.04% of equity if stopped
 Qty     <code>1151.81</code>
 Exit by <b>2026-12-17 15:00</b>
 Why     mom rank 0.04 | liq rank 42 | BTC_UP
+===== 2026-12-12 07:04:12 UTC
+<b>🟢 LONG FILLED  COMPUSDT</b>
+Grade <b>A</b>  (LONG_MAJ)
+Entry   <code>11.48</code>
+Stop    <code>10.696141</code>  (6.8% away = 1R)
+Risk    0.12% of equity if stopped
+Qty     <code>14.5523</code>
+Exit by <b>2026-12-17 16:00</b>
+Why     mom rank 0.14 | liq rank 82 | BTC_UP

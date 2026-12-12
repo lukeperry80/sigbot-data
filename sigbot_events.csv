@@ -3841,3 +3841,5 @@ ts,symbol,event,direction,module,grade,detail
 2026-12-12T05:02:00Z,*,scan,,,,v1.1 universe=197 regime=BTC_UP signals=0 armed=0 open=25 pending=3 equity=9125.56 closed=434
 2026-12-12T06:02:00Z,XPLUSDT,fill,LONG,LONG_MAJ,C,entry 0.02606 level 0.02606 bar 2026-12-12T05:00:00Z
 2026-12-12T06:02:00Z,*,scan,,,,v1.1 universe=198 regime=BTC_UP signals=0 armed=0 open=26 pending=1 equity=9125.56 closed=434
+2026-12-12T07:02:00Z,COMPUSDT,fill,LONG,LONG_MAJ,A,entry 11.48 level 11.48 bar 2026-12-12T06:00:00Z
+2026-12-12T07:02:00Z,*,scan,,,,v1.1 universe=197 regime=BTC_UP signals=0 armed=0 open=27 pending=0 equity=9125.56 closed=434
