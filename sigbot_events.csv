@@ -3831,3 +3831,5 @@ ts,symbol,event,direction,module,grade,detail
 2026-12-12T00:02:00Z,*,scan,,,,v1.1 universe=200 regime=BTC_UP signals=5 armed=4 open=24 pending=3 equity=9136.59 closed=433
 2026-12-12T01:02:00Z,*,scan,,,,v1.1 universe=199 regime=BTC_DOWN signals=0 armed=0 open=24 pending=3 equity=9136.59 closed=433
 2026-12-12T02:02:00Z,*,scan,,,,v1.1 universe=199 regime=BTC_UP signals=0 armed=0 open=24 pending=3 equity=9136.59 closed=433
+2026-12-12T03:02:00Z,SKYAI1USDT,fill,LONG,LONG_MAJ,A,entry 0.05876 level 0.05876 bar 2026-12-12T02:00:00Z
+2026-12-12T03:02:00Z,*,scan,,,,v1.1 universe=198 regime=BTC_UP signals=0 armed=0 open=25 pending=2 equity=9136.59 closed=433
