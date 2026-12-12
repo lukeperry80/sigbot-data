@@ -11621,3 +11621,9 @@ Risk    0.04% of equity if stopped
 Valid until <b>2026-12-13 10:02</b>
 Why     mom rank 0.98 | liq rank 40 | BTC_UP
 <i>No position yet — waiting for the fill.</i>
+===== 2026-12-12 13:04:27 UTC
+⏰ <b>EXIT NOW — XLMUSDT LONG</b>
+LONG_MAJ, grade C  |  stop was <code>0.11263447</code>
+Entry <code>0.1218</code>  Mark <code>0.1242</code>
+Result <b>+0.26R gross / +0.26R net</b>
+Close this position now.
