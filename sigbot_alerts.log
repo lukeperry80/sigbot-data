@@ -11627,3 +11627,18 @@ LONG_MAJ, grade C  |  stop was <code>0.11263447</code>
 Entry <code>0.1218</code>  Mark <code>0.1242</code>
 Result <b>+0.26R gross / +0.26R net</b>
 Close this position now.
+===== 2026-12-12 15:04:10 UTC
+<b>🟢 LONG FILLED  RIVERUSDT</b>
+Grade <b>C</b>  (LONG_MAJ)
+Entry   <code>1.1322</code>
+Stop    <code>0.91271454</code>  (19.4% away = 1R)
+Risk    0.04% of equity if stopped
+Qty     <code>15.5728</code>
+Exit by <b>2026-12-18 00:00</b>
+Why     mom rank 0.98 | liq rank 40 | BTC_UP
+===== 2026-12-12 15:04:12 UTC
+⏰ <b>EXIT NOW — PIEVERSEUSDT LONG</b>
+LONG_MAJ, grade C  |  stop was <code>3.1830206</code>
+Entry <code>3.7751</code>  Mark <code>4.41</code>
+Result <b>+1.07R gross / +1.04R net</b>
+Close this position now.
