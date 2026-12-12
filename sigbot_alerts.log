@@ -11565,3 +11565,12 @@ Why     mom rank 0.04 | liq rank 42 | BTC_UP
 LONG_MAJ, grade A
 Entry <code>4.3935</code>  Stop <code>3.6699798</code>  Exit <code>3.6699798</code>
 Loss  <b>-0.97R net</b> ≈ 0.12% of equity
+===== 2026-12-12 06:04:10 UTC
+<b>🟢 LONG FILLED  XPLUSDT</b>
+Grade <b>C</b>  (LONG_MAJ)
+Entry   <code>0.02606</code>
+Stop    <code>0.023088962</code>  (11.4% away = 1R)
+Risk    0.04% of equity if stopped
+Qty     <code>1151.81</code>
+Exit by <b>2026-12-17 15:00</b>
+Why     mom rank 0.04 | liq rank 42 | BTC_UP
