@@ -3863,3 +3863,6 @@ ts,symbol,event,direction,module,grade,detail
 2026-12-12T17:02:00Z,*,scan,,,,v1.1 universe=191 regime=BTC_UP signals=0 armed=0 open=25 pending=0 equity=9118.29 closed=438
 2026-12-12T18:02:00Z,*,scan,,,,v1.1 universe=192 regime=BTC_UP signals=0 armed=0 open=25 pending=0 equity=9118.29 closed=438
 2026-12-12T19:02:00Z,*,scan,,,,v1.1 universe=192 regime=BTC_UP signals=0 armed=0 open=25 pending=0 equity=9118.29 closed=438
+2026-12-12T20:02:00Z,QNTUSDT,setup,LONG,LONG_MAJ,A,limit level 123.09
+2026-12-12T20:02:00Z,PONSUSDT,setup,LONG,LONG_MAJ,C,limit level 0.1471
+2026-12-12T20:02:00Z,*,scan,,,,v1.1 universe=191 regime=BTC_UP signals=2 armed=2 open=25 pending=2 equity=9118.29 closed=438

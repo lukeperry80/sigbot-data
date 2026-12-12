@@ -11642,3 +11642,21 @@ LONG_MAJ, grade C  |  stop was <code>3.1830206</code>
 Entry <code>3.7751</code>  Mark <code>4.41</code>
 Result <b>+1.07R gross / +1.04R net</b>
 Close this position now.
+===== 2026-12-12 20:04:10 UTC
+<b>🟡 LONG SETUP  QNTUSDT</b>
+Grade <b>A</b>  (LONG_MAJ)
+Limit   <code>123.09</code>  (post-only retest)
+Stop    <code>114.76104</code>  (6.8% away = 1R)
+Risk    0.12% of equity if stopped
+Valid until <b>2026-12-13 18:02</b>
+Why     mom rank 0.49 | liq rank 85 | BTC_UP
+<i>No position yet — waiting for the fill.</i>
+===== 2026-12-12 20:04:11 UTC
+<b>🟡 LONG SETUP  PONSUSDT</b>
+Grade <b>C</b>  (LONG_MAJ)
+Limit   <code>0.1471</code>  (post-only retest)
+Stop    <code>0.12474081</code>  (15.2% away = 1R)
+Risk    0.04% of equity if stopped
+Valid until <b>2026-12-13 18:02</b>
+Why     mom rank 0.94 | liq rank 42 | BTC_UP
+<i>No position yet — waiting for the fill.</i>
