@@ -3829,3 +3829,4 @@ ts,symbol,event,direction,module,grade,detail
 2026-12-12T00:02:00Z,SKYAI1USDT,setup,LONG,LONG_MAJ,A,limit level 0.05876
 2026-12-12T00:02:00Z,BIOUSDT,open,SHORT,XREV_SHORT,C,entry 0.01381
 2026-12-12T00:02:00Z,*,scan,,,,v1.1 universe=200 regime=BTC_UP signals=5 armed=4 open=24 pending=3 equity=9136.59 closed=433
+2026-12-12T01:02:00Z,*,scan,,,,v1.1 universe=199 regime=BTC_DOWN signals=0 armed=0 open=24 pending=3 equity=9136.59 closed=433
