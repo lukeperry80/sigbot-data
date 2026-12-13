@@ -1,25 +1,7 @@
 {
  "version": "1.1",
- "equity": 9116.687698572508,
+ "equity": 9132.792654409757,
  "positions": {
-  "ZROUSDT": {
-   "symbol": "ZROUSDT",
-   "direction": "SHORT",
-   "module": "SHORT_TAIL",
-   "grade": "A",
-   "size_mult": 1.0,
-   "entry": 0.9242,
-   "entry_ts": 1796299200000,
-   "stop": 0.8910465345777301,
-   "R": 0.19856435638515346,
-   "exit_due_ts": 1797163200000,
-   "best": 0.5932,
-   "risk_amt": 11.370273939981727,
-   "qty": 57.26241177911564,
-   "exit_alerted": false,
-   "entry_fee_rate": 0.00075,
-   "last_bar_ts": 1797156000000
-  },
   "PIPPINUSDT": {
    "symbol": "PIPPINUSDT",
    "direction": "SHORT",
@@ -36,7 +18,7 @@
    "qty": 5612.536095704677,
    "exit_alerted": false,
    "entry_fee_rate": 0.00075,
-   "last_bar_ts": 1797156000000
+   "last_bar_ts": 1797159600000
   },
   "NESAUSDT": {
    "symbol": "NESAUSDT",
@@ -54,7 +36,7 @@
    "qty": 202.34906278159997,
    "exit_alerted": false,
    "entry_fee_rate": 0.00075,
-   "last_bar_ts": 1797156000000
+   "last_bar_ts": 1797159600000
   },
   "EIGENUSDT": {
    "symbol": "EIGENUSDT",
@@ -72,7 +54,7 @@
    "qty": 791.2701667187182,
    "exit_alerted": false,
    "entry_fee_rate": 0.00075,
-   "last_bar_ts": 1797156000000
+   "last_bar_ts": 1797159600000
   },
   "JTOUSDT": {
    "symbol": "JTOUSDT",
@@ -90,7 +72,7 @@
    "qty": 324.1095786653666,
    "exit_alerted": false,
    "entry_fee_rate": 0.00075,
-   "last_bar_ts": 1797156000000
+   "last_bar_ts": 1797159600000
   },
   "TRXUSDT": {
    "symbol": "TRXUSDT",
@@ -108,7 +90,7 @@
    "qty": 2199.512894412091,
    "exit_alerted": false,
    "entry_fee_rate": 0.0002,
-   "last_bar_ts": 1797156000000
+   "last_bar_ts": 1797159600000
   },
   "STONKUSDT": {
    "symbol": "STONKUSDT",
@@ -126,7 +108,7 @@
    "qty": 1262.3073695368262,
    "exit_alerted": false,
    "entry_fee_rate": 0.0002,
-   "last_bar_ts": 1797156000000
+   "last_bar_ts": 1797159600000
   },
   "MARSCOINUSDT": {
    "symbol": "MARSCOINUSDT",
@@ -144,7 +126,7 @@
    "qty": 2269.428402191281,
    "exit_alerted": false,
    "entry_fee_rate": 0.0002,
-   "last_bar_ts": 1797156000000
+   "last_bar_ts": 1797159600000
   },
   "BERAUSDT": {
    "symbol": "BERAUSDT",
@@ -162,7 +144,7 @@
    "qty": 2007.2109117466898,
    "exit_alerted": false,
    "entry_fee_rate": 0.0002,
-   "last_bar_ts": 1797156000000
+   "last_bar_ts": 1797159600000
   },
   "EDENUSDT": {
    "symbol": "EDENUSDT",
@@ -180,7 +162,7 @@
    "qty": 957.6160167958265,
    "exit_alerted": false,
    "entry_fee_rate": 0.0002,
-   "last_bar_ts": 1797156000000
+   "last_bar_ts": 1797159600000
   },
   "FIGHTUSDT": {
    "symbol": "FIGHTUSDT",
@@ -198,7 +180,7 @@
    "qty": 2035.409825069169,
    "exit_alerted": false,
    "entry_fee_rate": 0.0002,
-   "last_bar_ts": 1797156000000
+   "last_bar_ts": 1797159600000
   },
   "AEROUSDT": {
    "symbol": "AEROUSDT",
@@ -216,7 +198,7 @@
    "qty": 404.7283976441219,
    "exit_alerted": false,
    "entry_fee_rate": 0.0002,
-   "last_bar_ts": 1797156000000
+   "last_bar_ts": 1797159600000
   },
   "ATHUSDT": {
    "symbol": "ATHUSDT",
@@ -234,7 +216,7 @@
    "qty": 47477.23237191075,
    "exit_alerted": false,
    "entry_fee_rate": 0.00075,
-   "last_bar_ts": 1797156000000
+   "last_bar_ts": 1797159600000
   },
   "ERAUSDT": {
    "symbol": "ERAUSDT",
@@ -252,7 +234,7 @@
    "qty": 2440.1212747267678,
    "exit_alerted": false,
    "entry_fee_rate": 0.00075,
-   "last_bar_ts": 1797156000000
+   "last_bar_ts": 1797159600000
   },
   "CHIPUSDT": {
    "symbol": "CHIPUSDT",
@@ -270,7 +252,7 @@
    "qty": 3310.9742225237255,
    "exit_alerted": false,
    "entry_fee_rate": 0.00075,
-   "last_bar_ts": 1797156000000
+   "last_bar_ts": 1797159600000
   },
   "STABLEUSDT": {
    "symbol": "STABLEUSDT",
@@ -288,7 +270,7 @@
    "qty": 5376.243564685972,
    "exit_alerted": false,
    "entry_fee_rate": 0.00075,
-   "last_bar_ts": 1797156000000
+   "last_bar_ts": 1797159600000
   },
   "WAVESUSDT": {
    "symbol": "WAVESUSDT",
@@ -306,7 +288,7 @@
    "qty": 529.2548690774544,
    "exit_alerted": false,
    "entry_fee_rate": 0.00075,
-   "last_bar_ts": 1797156000000
+   "last_bar_ts": 1797159600000
   },
   "ZAMAUSDT": {
    "symbol": "ZAMAUSDT",
@@ -316,15 +298,15 @@
    "size_mult": 1.0,
    "entry": 0.03787,
    "entry_ts": 1797019200000,
-   "stop": 0.041231428220174504,
+   "stop": 0.04083214233026176,
    "R": 0.0033614282201745033,
    "exit_due_ts": 1797883200000,
-   "best": 0.03639,
+   "best": 0.03579,
    "risk_amt": 11.420734856884106,
    "qty": 3397.584035363164,
    "exit_alerted": false,
    "entry_fee_rate": 0.00075,
-   "last_bar_ts": 1797156000000
+   "last_bar_ts": 1797159600000
   },
   "XPLUSDT": {
    "symbol": "XPLUSDT",
@@ -342,7 +324,7 @@
    "qty": 1151.8144707614244,
    "exit_alerted": false,
    "entry_fee_rate": 0.0002,
-   "last_bar_ts": 1797156000000
+   "last_bar_ts": 1797159600000
   },
   "COMPUSDT": {
    "symbol": "COMPUSDT",
@@ -360,7 +342,7 @@
    "qty": 14.552294206224017,
    "exit_alerted": false,
    "entry_fee_rate": 0.0002,
-   "last_bar_ts": 1797156000000
+   "last_bar_ts": 1797159600000
   },
   "RIVERUSDT": {
    "symbol": "RIVERUSDT",
@@ -378,7 +360,7 @@
    "qty": 15.572832806369865,
    "exit_alerted": false,
    "entry_fee_rate": 0.0002,
-   "last_bar_ts": 1797156000000
+   "last_bar_ts": 1797159600000
   },
   "PONSUSDT": {
    "symbol": "PONSUSDT",
@@ -396,7 +378,7 @@
    "qty": 152.92846878182365,
    "exit_alerted": false,
    "entry_fee_rate": 0.0002,
-   "last_bar_ts": 1797156000000
+   "last_bar_ts": 1797159600000
   },
   "QNTUSDT": {
    "symbol": "QNTUSDT",
@@ -414,7 +396,7 @@
    "qty": 1.3684605518836332,
    "exit_alerted": false,
    "entry_fee_rate": 0.0002,
-   "last_bar_ts": 1797156000000
+   "last_bar_ts": 1797159600000
   },
   "DOTUSDT": {
    "symbol": "DOTUSDT",
@@ -432,7 +414,7 @@
    "qty": 422.2200561816844,
    "exit_alerted": false,
    "entry_fee_rate": 0.0002,
-   "last_bar_ts": 1797156000000
+   "last_bar_ts": 1797159600000
   },
   "UNIUSDT": {
    "symbol": "UNIUSDT",
@@ -450,7 +432,7 @@
    "qty": 16.101223328949963,
    "exit_alerted": false,
    "entry_fee_rate": 0.0002,
-   "last_bar_ts": 1797156000000
+   "last_bar_ts": 1797159600000
   },
   "LITUSDT": {
    "symbol": "LITUSDT",
@@ -468,7 +450,7 @@
    "qty": 20.64935079658032,
    "exit_alerted": false,
    "entry_fee_rate": 0.0002,
-   "last_bar_ts": 1797156000000
+   "last_bar_ts": 1797159600000
   }
  },
  "pending": {
@@ -486,11 +468,26 @@
    "liq_rank": 75,
    "regime": "BTC_UP",
    "note": "mom rank 0.70"
+  },
+  "INITUSDT": {
+   "symbol": "INITUSDT",
+   "direction": "LONG",
+   "module": "LONG_MAJ",
+   "grade": "A",
+   "size_mult": 1.0,
+   "kind": "limit",
+   "level": 0.1612,
+   "atr": 0.010268312361732871,
+   "created_ts": 1797163320883,
+   "expires_ts": 1797206520883,
+   "liq_rank": 51,
+   "regime": "BTC_UP",
+   "note": "mom rank 0.97"
   }
  },
- "last_4h": 1797148800000,
+ "last_4h": 1797163200000,
  "last_day": 1797120000000,
- "last_run_ms": 1797159720947,
+ "last_run_ms": 1797163320883,
  "closed": [
   {
    "symbol": "MAGICUSDT",
@@ -15960,6 +15957,41 @@
    "equity_before": 9128.347139790038,
    "equity_after": 9116.687698572508,
    "hold_h": 49.0,
+   "runner_version": "1.1"
+  },
+  {
+   "symbol": "ZROUSDT",
+   "direction": "SHORT",
+   "module": "SHORT_TAIL",
+   "grade": "A",
+   "size_mult": 1.0,
+   "entry": 0.9242,
+   "entry_ts": 1796299200000,
+   "stop": 0.8910465345777301,
+   "R": 0.19856435638515346,
+   "exit_due_ts": 1797163200000,
+   "best": 0.5932,
+   "risk_amt": 11.370273939981727,
+   "qty": 57.26241177911564,
+   "exit_alerted": false,
+   "entry_fee_rate": 0.00075,
+   "last_bar_ts": 1797159600000,
+   "exit": 0.644,
+   "exit_ts": 1797163200000,
+   "entry_ts_utc": "2026-12-03T12:00:00Z",
+   "exit_ts_utc": "2026-12-13T12:00:00Z",
+   "reason": "time",
+   "r": 1.4111293945248593,
+   "gross_r": 1.4111293945248593,
+   "cost_r": 0.0059232685130992625,
+   "funding_rate_sum": 0.00240689,
+   "funding_status": "ok",
+   "funding_r": 0.011202653781856293,
+   "net_r": 1.4164087797936165,
+   "pnl_usdt": 16.104955837248674,
+   "equity_before": 9116.687698572508,
+   "equity_after": 9132.792654409757,
+   "hold_h": 240.0,
    "runner_version": "1.1"
   }
  ]
