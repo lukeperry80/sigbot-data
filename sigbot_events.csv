@@ -3916,3 +3916,6 @@ ts,symbol,event,direction,module,grade,detail
 2026-12-13T20:02:01Z,*,scan,,,,v1.1 universe=184 regime=BTC_UP signals=1 armed=1 open=20 pending=4 equity=9182.80 closed=448
 2026-12-13T21:02:00Z,EDENUSDT,exit_due,LONG,LONG_MAJ,A,+3.750R gross +3.732R net
 2026-12-13T21:02:00Z,*,scan,,,,v1.1 universe=182 regime=BTC_UP signals=0 armed=0 open=19 pending=4 equity=9226.02 closed=449
+2026-12-13T22:02:00Z,INITUSDT,fill,LONG,LONG_MAJ,A,entry 0.1612 level 0.1612 bar 2026-12-13T21:00:00Z
+2026-12-13T22:02:00Z,ICNTUSDT,fill,LONG,LONG_MAJ,A,entry 0.3534 level 0.3534 bar 2026-12-13T21:00:00Z
+2026-12-13T22:02:00Z,*,scan,,,,v1.1 universe=183 regime=BTC_DOWN signals=0 armed=0 open=21 pending=2 equity=9226.02 closed=449
