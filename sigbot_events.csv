@@ -3897,3 +3897,7 @@ ts,symbol,event,direction,module,grade,detail
 2026-12-13T12:02:00Z,ZROUSDT,exit_due,SHORT,SHORT_TAIL,A,+1.411R gross +1.416R net
 2026-12-13T12:02:00Z,INITUSDT,setup,LONG,LONG_MAJ,A,limit level 0.1612
 2026-12-13T12:02:00Z,*,scan,,,,v1.1 universe=188 regime=BTC_UP signals=2 armed=1 open=25 pending=2 equity=9132.79 closed=443
+2026-12-13T13:02:00Z,TRXUSDT,exit_due,LONG,LONG_MAJ,A,+1.524R gross +1.497R net
+2026-12-13T13:02:00Z,STONKUSDT,exit_due,LONG,LONG_MAJ,A,+0.503R gross +0.490R net
+2026-12-13T13:02:00Z,MARSCOINUSDT,exit_due,LONG,LONG_MAJ,A,+0.641R gross +0.619R net
+2026-12-13T13:02:00Z,*,scan,,,,v1.1 universe=189 regime=BTC_UP signals=0 armed=0 open=22 pending=2 equity=9162.87 closed=446

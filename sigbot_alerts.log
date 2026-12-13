@@ -11777,3 +11777,21 @@ Risk    0.12% of equity if stopped
 Valid until <b>2026-12-14 10:02</b>
 Why     mom rank 0.97 | liq rank 51 | BTC_UP
 <i>No position yet — waiting for the fill.</i>
+===== 2026-12-13 13:03:31 UTC
+⏰ <b>EXIT NOW — TRXUSDT LONG</b>
+LONG_MAJ, grade A  |  stop was <code>0.26185033</code>
+Entry <code>0.2671</code>  Mark <code>0.2751</code>
+Result <b>+1.52R gross / +1.50R net</b>
+Close this position now.
+===== 2026-12-13 13:03:32 UTC
+⏰ <b>EXIT NOW — STONKUSDT LONG</b>
+LONG_MAJ, grade A  |  stop was <code>0.046362698</code>
+Entry <code>0.05551</code>  Mark <code>0.06011</code>
+Result <b>+0.50R gross / +0.49R net</b>
+Close this position now.
+===== 2026-12-13 13:03:33 UTC
+⏰ <b>EXIT NOW — MARSCOINUSDT LONG</b>
+LONG_MAJ, grade A  |  stop was <code>0.032272064</code>
+Entry <code>0.03736</code>  Mark <code>0.04062</code>
+Result <b>+0.64R gross / +0.62R net</b>
+Close this position now.
