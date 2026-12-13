@@ -3909,3 +3909,4 @@ ts,symbol,event,direction,module,grade,detail
 2026-12-13T16:02:00Z,MOVRUSDT,setup,SHORT,SHORT_TAIL,A,confirm level 0.3044
 2026-12-13T16:02:00Z,*,scan,,,,v1.1 universe=187 regime=BTC_DOWN signals=2 armed=2 open=20 pending=4 equity=9182.80 closed=448
 2026-12-13T17:02:00Z,*,scan,,,,v1.1 universe=185 regime=BTC_DOWN signals=0 armed=0 open=20 pending=4 equity=9182.80 closed=448
+2026-12-13T18:02:00Z,*,scan,,,,v1.1 universe=184 regime=BTC_UP signals=0 armed=0 open=20 pending=4 equity=9182.80 closed=448
