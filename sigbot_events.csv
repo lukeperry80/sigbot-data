@@ -3873,3 +3873,5 @@ ts,symbol,event,direction,module,grade,detail
 2026-12-13T00:02:00Z,QNTUSDT,fill,LONG,LONG_MAJ,A,entry 123.09 level 123.09 bar 2026-12-12T23:00:00Z
 2026-12-13T00:02:00Z,BIOUSDT,exit_due,SHORT,XREV_SHORT,C,+1.173R gross +1.162R net
 2026-12-13T00:02:00Z,*,scan,,,,v1.1 universe=188 regime=BTC_UP signals=0 armed=0 open=26 pending=0 equity=9122.27 closed=439
+2026-12-13T01:02:00Z,DATAUSDT,stop,SHORT,SHORT_TAIL,A,stop 0.058307801 exit 0.058307801 bar 2026-12-13T00:00:00Z net +1.212R
+2026-12-13T01:02:00Z,*,scan,,,,v1.1 universe=189 regime=BTC_UP signals=0 armed=0 open=25 pending=0 equity=9136.02 closed=440
