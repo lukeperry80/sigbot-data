@@ -3903,3 +3903,4 @@ ts,symbol,event,direction,module,grade,detail
 2026-12-13T13:02:00Z,*,scan,,,,v1.1 universe=189 regime=BTC_UP signals=0 armed=0 open=22 pending=2 equity=9162.87 closed=446
 2026-12-13T14:02:00Z,BERAUSDT,exit_due,LONG,LONG_MAJ,A,+0.139R gross +0.274R net
 2026-12-13T14:02:00Z,*,scan,,,,v1.1 universe=188 regime=BTC_UP signals=0 armed=0 open=21 pending=2 equity=9166.04 closed=447
+2026-12-13T15:02:00Z,*,scan,,,,v1.1 universe=187 regime=BTC_DOWN signals=0 armed=0 open=21 pending=2 equity=9166.04 closed=447
