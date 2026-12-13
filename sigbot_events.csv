@@ -3876,3 +3876,5 @@ ts,symbol,event,direction,module,grade,detail
 2026-12-13T01:02:00Z,DATAUSDT,stop,SHORT,SHORT_TAIL,A,stop 0.058307801 exit 0.058307801 bar 2026-12-13T00:00:00Z net +1.212R
 2026-12-13T01:02:00Z,*,scan,,,,v1.1 universe=189 regime=BTC_UP signals=0 armed=0 open=25 pending=0 equity=9136.02 closed=440
 2026-12-13T02:02:00Z,*,scan,,,,v1.1 universe=187 regime=BTC_UP signals=0 armed=0 open=25 pending=0 equity=9136.02 closed=440
+2026-12-13T03:02:00Z,BARDUSDT,stop,LONG,LONG_MAJ,A,stop 0.073587362 exit 0.073587362 bar 2026-12-13T02:00:00Z net -0.673R
+2026-12-13T03:02:00Z,*,scan,,,,v1.1 universe=187 regime=BTC_UP signals=0 armed=0 open=24 pending=0 equity=9128.35 closed=441
