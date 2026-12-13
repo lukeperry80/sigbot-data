@@ -11801,3 +11801,27 @@ LONG_MAJ, grade A  |  stop was <code>0.059847387</code>
 Entry <code>0.0656</code>  Mark <code>0.0664</code>
 Result <b>+0.14R gross / +0.27R net</b>
 Close this position now.
+===== 2026-12-13 16:04:11 UTC
+⏰ <b>EXIT NOW — PIPPINUSDT SHORT</b>
+SHORT_TAIL, grade A  |  stop was <code>0.011382476</code>
+Entry <code>0.01251</code>  Mark <code>0.00955</code>
+Result <b>+1.46R gross / +1.48R net</b>
+Close this position now.
+===== 2026-12-13 16:04:13 UTC
+<b>🟡 SHORT SETUP  BANKUSDT</b>
+Grade <b>A</b>  (SHORT_TAIL)
+Level   <code>0.01026</code>  (needs 4h close confirm)
+Stop    <code>0.010746828</code>  (4.7% away = 1R)
+Risk    0.12% of equity if stopped
+Valid until <b>2026-12-14 10:00</b>
+Why     mom rank 0.15 | liq rank 179 | BTC_DOWN
+<i>No position yet — waiting for the fill.</i>
+===== 2026-12-13 16:04:14 UTC
+<b>🟡 SHORT SETUP  MOVRUSDT</b>
+Grade <b>A</b>  (SHORT_TAIL)
+Level   <code>0.3044</code>  (needs 4h close confirm)
+Stop    <code>0.36670654</code>  (20.5% away = 1R)
+Risk    0.12% of equity if stopped
+Valid until <b>2026-12-14 10:00</b>
+Why     mom rank 0.01 | liq rank 86 | BTC_DOWN
+<i>No position yet — waiting for the fill.</i>
