@@ -11735,3 +11735,30 @@ Risk    0.04% of equity if stopped
 Valid until <b>2026-12-14 06:02</b>
 Why     mom rank 0.27 | liq rank 49 | BTC_UP
 <i>No position yet — waiting for the fill.</i>
+===== 2026-12-13 10:03:31 UTC
+<b>🟢 LONG FILLED  DOTUSDT</b>
+Grade <b>A</b>  (LONG_MAJ)
+Entry   <code>0.5576</code>
+Stop    <code>0.53060967</code>  (4.8% away = 1R)
+Risk    0.12% of equity if stopped
+Qty     <code>422.22</code>
+Exit by <b>2026-12-18 19:00</b>
+Why     mom rank 0.45 | liq rank 66 | BTC_UP
+===== 2026-12-13 10:03:32 UTC
+<b>🟢 LONG FILLED  UNIUSDT</b>
+Grade <b>C</b>  (LONG_MAJ)
+Entry   <code>3.969</code>
+Stop    <code>3.7566709</code>  (5.3% away = 1R)
+Risk    0.04% of equity if stopped
+Qty     <code>16.1012</code>
+Exit by <b>2026-12-18 19:00</b>
+Why     mom rank 0.40 | liq rank 32 | BTC_UP
+===== 2026-12-13 10:03:33 UTC
+<b>🟢 LONG FILLED  LITUSDT</b>
+Grade <b>C</b>  (LONG_MAJ)
+Entry   <code>2.1085</code>
+Stop    <code>1.9429375</code>  (7.9% away = 1R)
+Risk    0.04% of equity if stopped
+Qty     <code>20.6494</code>
+Exit by <b>2026-12-18 19:00</b>
+Why     mom rank 0.27 | liq rank 49 | BTC_UP

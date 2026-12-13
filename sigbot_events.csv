@@ -3889,3 +3889,7 @@ ts,symbol,event,direction,module,grade,detail
 2026-12-13T08:02:00Z,LITUSDT,setup,LONG,LONG_MAJ,C,limit level 2.1085
 2026-12-13T08:02:00Z,*,scan,,,,v1.1 universe=187 regime=BTC_UP signals=5 armed=4 open=23 pending=4 equity=9116.69 closed=442
 2026-12-13T09:02:00Z,*,scan,,,,v1.1 universe=188 regime=BTC_UP signals=0 armed=0 open=23 pending=4 equity=9116.69 closed=442
+2026-12-13T10:02:00Z,DOTUSDT,fill,LONG,LONG_MAJ,A,entry 0.5576 level 0.5576 bar 2026-12-13T09:00:00Z
+2026-12-13T10:02:00Z,UNIUSDT,fill,LONG,LONG_MAJ,C,entry 3.969 level 3.969 bar 2026-12-13T09:00:00Z
+2026-12-13T10:02:00Z,LITUSDT,fill,LONG,LONG_MAJ,C,entry 2.1085 level 2.1085 bar 2026-12-13T09:00:00Z
+2026-12-13T10:02:00Z,*,scan,,,,v1.1 universe=189 regime=BTC_UP signals=0 armed=0 open=26 pending=1 equity=9116.69 closed=442
