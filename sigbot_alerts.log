@@ -11669,3 +11669,18 @@ Risk    0.04% of equity if stopped
 Qty     <code>152.928</code>
 Exit by <b>2026-12-18 07:00</b>
 Why     mom rank 0.94 | liq rank 42 | BTC_UP
+===== 2026-12-13 00:04:17 UTC
+<b>🟢 LONG FILLED  QNTUSDT</b>
+Grade <b>A</b>  (LONG_MAJ)
+Entry   <code>123.09</code>
+Stop    <code>114.76104</code>  (6.8% away = 1R)
+Risk    0.12% of equity if stopped
+Qty     <code>1.36846</code>
+Exit by <b>2026-12-18 09:00</b>
+Why     mom rank 0.49 | liq rank 85 | BTC_UP
+===== 2026-12-13 00:04:18 UTC
+⏰ <b>EXIT NOW — BIOUSDT SHORT</b>
+XREV_SHORT, grade C  |  stop was <code>0.0141015</code>
+Entry <code>0.01381</code>  Mark <code>0.01219</code>
+Result <b>+1.17R gross / +1.16R net</b>
+Close this position now.
