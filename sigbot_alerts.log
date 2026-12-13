@@ -11825,3 +11825,12 @@ Risk    0.12% of equity if stopped
 Valid until <b>2026-12-14 10:00</b>
 Why     mom rank 0.01 | liq rank 86 | BTC_DOWN
 <i>No position yet — waiting for the fill.</i>
+===== 2026-12-13 20:03:29 UTC
+<b>🟡 LONG SETUP  ICNTUSDT</b>
+Grade <b>A</b>  (LONG_MAJ)
+Limit   <code>0.3534</code>  (post-only retest)
+Stop    <code>0.3054916</code>  (13.6% away = 1R)
+Risk    0.12% of equity if stopped
+Valid until <b>2026-12-14 18:02</b>
+Why     mom rank 0.78 | liq rank 54 | BTC_UP
+<i>No position yet — waiting for the fill.</i>
