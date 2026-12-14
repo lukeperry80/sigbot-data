@@ -3954,3 +3954,9 @@ ts,symbol,event,direction,module,grade,detail
 2026-12-14T14:02:01Z,*,scan,,,,v1.1 universe=183 regime=BTC_DOWN signals=0 armed=0 open=16 pending=6 equity=9252.20 closed=455
 2026-12-14T15:02:00Z,QNTUSDT,stop,LONG,LONG_MAJ,A,stop 114.76104 exit 114.76104 bar 2026-12-14T14:00:00Z net -1.013R
 2026-12-14T15:02:00Z,*,scan,,,,v1.1 universe=183 regime=BTC_DOWN signals=0 armed=0 open=15 pending=6 equity=9240.66 closed=456
+2026-12-14T16:02:00Z,ESPORTSUSDT,fill,SHORT,SHORT_TAIL,A,confirmed 0.007372
+2026-12-14T16:02:00Z,NIGHTUSDT,setup,SHORT,SHORT_TAIL,A,confirm level 0.03733
+2026-12-14T16:02:00Z,ICPUSDT,setup,SHORT,SHORT_TAIL,A,confirm level 1.463
+2026-12-14T16:02:00Z,BABYUSDT,setup,SHORT,SHORT_TAIL,A,confirm level 0.004744
+2026-12-14T16:02:00Z,CRVUSDT,setup,SHORT,SHORT_TAIL,A,confirm level 0.1242
+2026-12-14T16:02:00Z,*,scan,,,,v1.1 universe=182 regime=BTC_DOWN signals=6 armed=4 open=16 pending=6 equity=9240.66 closed=456

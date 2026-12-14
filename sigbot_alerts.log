@@ -11986,3 +11986,48 @@ Why     mom rank 0.09 | liq rank 61 | BTC_DOWN
 LONG_MAJ, grade A
 Entry <code>123.09</code>  Stop <code>114.76104</code>  Exit <code>114.76104</code>
 Loss  <b>-1.01R net</b> ≈ 0.13% of equity
+===== 2026-12-14 16:04:18 UTC
+<b>🔴 SHORT FILLED  ESPORTSUSDT</b>
+Grade <b>A</b>  (SHORT_TAIL)
+Entry   <code>0.007372</code>
+Stop    <code>0.0079699848</code>  (8.1% away = 1R)
+Risk    0.12% of equity if stopped
+Qty     <code>19316.2</code>
+Exit by <b>2026-12-25 02:00</b>
+Why     mom rank 0.15 | liq rank 162 | BTC_DOWN
+===== 2026-12-14 16:04:20 UTC
+<b>🟡 SHORT SETUP  NIGHTUSDT</b>
+Grade <b>A</b>  (SHORT_TAIL)
+Level   <code>0.03733</code>  (needs 4h close confirm)
+Stop    <code>0.039465481</code>  (5.7% away = 1R)
+Risk    0.12% of equity if stopped
+Valid until <b>2026-12-15 10:00</b>
+Why     mom rank 0.14 | liq rank 181 | BTC_DOWN
+<i>No position yet — waiting for the fill.</i>
+===== 2026-12-14 16:04:21 UTC
+<b>🟡 SHORT SETUP  ICPUSDT</b>
+Grade <b>A</b>  (SHORT_TAIL)
+Level   <code>1.463</code>  (needs 4h close confirm)
+Stop    <code>1.5245507</code>  (4.2% away = 1R)
+Risk    0.12% of equity if stopped
+Valid until <b>2026-12-15 10:00</b>
+Why     mom rank 0.20 | liq rank 88 | BTC_DOWN
+<i>No position yet — waiting for the fill.</i>
+===== 2026-12-14 16:04:22 UTC
+<b>🟡 SHORT SETUP  BABYUSDT</b>
+Grade <b>A</b>  (SHORT_TAIL)
+Level   <code>0.004744</code>  (needs 4h close confirm)
+Stop    <code>0.005235174</code>  (10.4% away = 1R)
+Risk    0.12% of equity if stopped
+Valid until <b>2026-12-15 10:00</b>
+Why     mom rank 0.06 | liq rank 90 | BTC_DOWN
+<i>No position yet — waiting for the fill.</i>
+===== 2026-12-14 16:04:23 UTC
+<b>🟡 SHORT SETUP  CRVUSDT</b>
+Grade <b>A</b>  (SHORT_TAIL)
+Level   <code>0.1242</code>  (needs 4h close confirm)
+Stop    <code>0.13024932</code>  (4.9% away = 1R)
+Risk    0.12% of equity if stopped
+Valid until <b>2026-12-15 10:00</b>
+Why     mom rank 0.14 | liq rank 96 | BTC_DOWN
+<i>No position yet — waiting for the fill.</i>
