@@ -11952,3 +11952,8 @@ LONG_MAJ, grade A  |  stop was <code>0.0224812</code>
 Entry <code>0.028173</code>  Mark <code>0.03729</code>
 Result <b>+1.60R gross / +1.58R net</b>
 Close this position now.
+===== 2026-12-14 10:04:17 UTC
+🛑 <b>STOPPED — ICNTUSDT LONG</b>
+LONG_MAJ, grade A
+Entry <code>0.3534</code>  Stop <code>0.3054916</code>  Exit <code>0.3054916</code>
+Loss  <b>-1.01R net</b> ≈ 0.13% of equity
