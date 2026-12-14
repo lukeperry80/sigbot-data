@@ -11895,3 +11895,54 @@ Loss  <b>-1.01R net</b> ≈ 0.13% of equity
 LONG_MAJ, grade C
 Entry <code>1.1322</code>  Stop <code>0.91271454</code>  Exit <code>0.91271454</code>
 Loss  <b>-1.02R net</b> ≈ 0.04% of equity
+===== 2026-12-14 08:04:08 UTC
+<b>🔴 SHORT FILLED  FFUSDT</b>
+Grade <b>A</b>  (SHORT_TAIL)
+Entry   <code>0.03854</code>
+Stop    <code>0.044608731</code>  (15.7% away = 1R)
+Risk    0.12% of equity if stopped
+Qty     <code>1897.21</code>
+Exit by <b>2026-12-24 18:00</b>
+Why     mom rank 0.02 | liq rank 63 | BTC_DOWN
+===== 2026-12-14 08:04:10 UTC
+⏰ <b>EXIT NOW — NESAUSDT SHORT</b>
+SHORT_TAIL, grade A  |  stop was <code>0.1647115</code>
+Entry <code>0.2394</code>  Mark <code>0.0978</code>
+Result <b>+2.53R gross / +1.73R net</b>
+Close this position now.
+===== 2026-12-14 08:04:13 UTC
+<b>🟡 SHORT SETUP  HEIUSDT</b>
+Grade <b>A</b>  (SHORT_TAIL)
+Level   <code>0.03572</code>  (needs 4h close confirm)
+Stop    <code>0.048086594</code>  (34.6% away = 1R)
+Risk    0.12% of equity if stopped
+Valid until <b>2026-12-15 02:00</b>
+Why     mom rank 0.02 | liq rank 121 | BTC_DOWN
+<i>No position yet — waiting for the fill.</i>
+===== 2026-12-14 08:04:14 UTC
+<b>🟡 SHORT SETUP  TRUTHUSDT</b>
+Grade <b>A</b>  (SHORT_TAIL)
+Level   <code>0.006551</code>  (needs 4h close confirm)
+Stop    <code>0.0083936183</code>  (28.1% away = 1R)
+Risk    0.12% of equity if stopped
+Valid until <b>2026-12-15 02:00</b>
+Why     mom rank 0.02 | liq rank 133 | BTC_DOWN
+<i>No position yet — waiting for the fill.</i>
+===== 2026-12-14 08:04:16 UTC
+<b>🟡 SHORT SETUP  ESPORTSUSDT</b>
+Grade <b>A</b>  (SHORT_TAIL)
+Level   <code>0.00743</code>  (needs 4h close confirm)
+Stop    <code>0.0079699848</code>  (7.3% away = 1R)
+Risk    0.12% of equity if stopped
+Valid until <b>2026-12-15 02:00</b>
+Why     mom rank 0.15 | liq rank 162 | BTC_DOWN
+<i>No position yet — waiting for the fill.</i>
+===== 2026-12-14 08:04:17 UTC
+<b>🟡 SHORT SETUP  MOVRUSDT</b>
+Grade <b>A</b>  (SHORT_TAIL)
+Level   <code>0.2429</code>  (needs 4h close confirm)
+Stop    <code>0.30899401</code>  (27.2% away = 1R)
+Risk    0.12% of equity if stopped
+Valid until <b>2026-12-15 02:00</b>
+Why     mom rank 0.01 | liq rank 82 | BTC_DOWN
+<i>No position yet — waiting for the fill.</i>
