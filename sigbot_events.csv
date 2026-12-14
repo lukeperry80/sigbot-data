@@ -3963,3 +3963,4 @@ ts,symbol,event,direction,module,grade,detail
 2026-12-14T17:02:00Z,AEROUSDT,exit_due,LONG,LONG_MAJ,A,-0.115R gross -0.139R net
 2026-12-14T17:02:00Z,*,scan,,,,v1.1 universe=181 regime=BTC_DOWN signals=0 armed=0 open=15 pending=6 equity=9239.05 closed=457
 2026-12-14T18:02:00Z,*,scan,,,,v1.1 universe=181 regime=BTC_DOWN signals=0 armed=0 open=15 pending=6 equity=9239.05 closed=457
+2026-12-14T19:02:00Z,*,scan,,,,v1.1 universe=181 regime=BTC_DOWN signals=0 armed=0 open=15 pending=6 equity=9239.05 closed=457
