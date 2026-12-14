@@ -3946,3 +3946,7 @@ ts,symbol,event,direction,module,grade,detail
 2026-12-14T10:02:00Z,ICNTUSDT,stop,LONG,LONG_MAJ,A,stop 0.3054916 exit 0.3054916 bar 2026-12-14T09:00:00Z net -1.007R
 2026-12-14T10:02:00Z,*,scan,,,,v1.1 universe=183 regime=BTC_DOWN signals=0 armed=0 open=17 pending=4 equity=9237.17 closed=454
 2026-12-14T11:02:00Z,*,scan,,,,v1.1 universe=183 regime=BTC_DOWN signals=0 armed=0 open=17 pending=4 equity=9237.17 closed=454
+2026-12-14T12:02:00Z,EIGENUSDT,exit_due,SHORT,SHORT_TAIL,A,+1.325R gross +1.325R net
+2026-12-14T12:02:00Z,KITEUSDT,setup,SHORT,SHORT_TAIL,A,confirm level 0.07051
+2026-12-14T12:02:00Z,AKEUSDT,setup,SHORT,SHORT_TAIL,A,confirm level 0.000513
+2026-12-14T12:02:00Z,*,scan,,,,v1.1 universe=183 regime=BTC_DOWN signals=4 armed=2 open=16 pending=6 equity=9252.20 closed=455
