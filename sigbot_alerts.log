@@ -11981,3 +11981,8 @@ Risk    0.12% of equity if stopped
 Valid until <b>2026-12-15 06:00</b>
 Why     mom rank 0.09 | liq rank 61 | BTC_DOWN
 <i>No position yet — waiting for the fill.</i>
+===== 2026-12-14 15:04:15 UTC
+🛑 <b>STOPPED — QNTUSDT LONG</b>
+LONG_MAJ, grade A
+Entry <code>123.09</code>  Stop <code>114.76104</code>  Exit <code>114.76104</code>
+Loss  <b>-1.01R net</b> ≈ 0.13% of equity
