@@ -12031,3 +12031,9 @@ Risk    0.12% of equity if stopped
 Valid until <b>2026-12-15 10:00</b>
 Why     mom rank 0.14 | liq rank 96 | BTC_DOWN
 <i>No position yet — waiting for the fill.</i>
+===== 2026-12-14 17:04:17 UTC
+⏰ <b>EXIT NOW — AEROUSDT LONG</b>
+LONG_MAJ, grade A  |  stop was <code>0.3087755</code>
+Entry <code>0.3374</code>  Mark <code>0.3341</code>
+Result <b>-0.12R gross / -0.14R net</b>
+Close this position now.

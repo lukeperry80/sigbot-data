@@ -3960,3 +3960,5 @@ ts,symbol,event,direction,module,grade,detail
 2026-12-14T16:02:00Z,BABYUSDT,setup,SHORT,SHORT_TAIL,A,confirm level 0.004744
 2026-12-14T16:02:00Z,CRVUSDT,setup,SHORT,SHORT_TAIL,A,confirm level 0.1242
 2026-12-14T16:02:00Z,*,scan,,,,v1.1 universe=182 regime=BTC_DOWN signals=6 armed=4 open=16 pending=6 equity=9240.66 closed=456
+2026-12-14T17:02:00Z,AEROUSDT,exit_due,LONG,LONG_MAJ,A,-0.115R gross -0.139R net
+2026-12-14T17:02:00Z,*,scan,,,,v1.1 universe=181 regime=BTC_DOWN signals=0 armed=0 open=15 pending=6 equity=9239.05 closed=457
