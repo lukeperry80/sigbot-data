@@ -1,6 +1,6 @@
 {
  "version": "1.1",
- "equity": 9214.411622851247,
+ "equity": 9210.934270397865,
  "positions": {
   "NESAUSDT": {
    "symbol": "NESAUSDT",
@@ -18,7 +18,7 @@
    "qty": 202.34906278159997,
    "exit_alerted": false,
    "entry_fee_rate": 0.00075,
-   "last_bar_ts": 1797224400000
+   "last_bar_ts": 1797228000000
   },
   "EIGENUSDT": {
    "symbol": "EIGENUSDT",
@@ -36,7 +36,7 @@
    "qty": 791.2701667187182,
    "exit_alerted": false,
    "entry_fee_rate": 0.00075,
-   "last_bar_ts": 1797224400000
+   "last_bar_ts": 1797228000000
   },
   "JTOUSDT": {
    "symbol": "JTOUSDT",
@@ -54,7 +54,7 @@
    "qty": 324.1095786653666,
    "exit_alerted": false,
    "entry_fee_rate": 0.00075,
-   "last_bar_ts": 1797224400000
+   "last_bar_ts": 1797228000000
   },
   "FIGHTUSDT": {
    "symbol": "FIGHTUSDT",
@@ -72,7 +72,7 @@
    "qty": 2035.409825069169,
    "exit_alerted": false,
    "entry_fee_rate": 0.0002,
-   "last_bar_ts": 1797224400000
+   "last_bar_ts": 1797228000000
   },
   "AEROUSDT": {
    "symbol": "AEROUSDT",
@@ -90,7 +90,7 @@
    "qty": 404.7283976441219,
    "exit_alerted": false,
    "entry_fee_rate": 0.0002,
-   "last_bar_ts": 1797224400000
+   "last_bar_ts": 1797228000000
   },
   "ATHUSDT": {
    "symbol": "ATHUSDT",
@@ -108,7 +108,7 @@
    "qty": 47477.23237191075,
    "exit_alerted": false,
    "entry_fee_rate": 0.00075,
-   "last_bar_ts": 1797224400000
+   "last_bar_ts": 1797228000000
   },
   "ERAUSDT": {
    "symbol": "ERAUSDT",
@@ -126,7 +126,7 @@
    "qty": 2440.1212747267678,
    "exit_alerted": false,
    "entry_fee_rate": 0.00075,
-   "last_bar_ts": 1797224400000
+   "last_bar_ts": 1797228000000
   },
   "CHIPUSDT": {
    "symbol": "CHIPUSDT",
@@ -144,7 +144,7 @@
    "qty": 3310.9742225237255,
    "exit_alerted": false,
    "entry_fee_rate": 0.00075,
-   "last_bar_ts": 1797224400000
+   "last_bar_ts": 1797228000000
   },
   "STABLEUSDT": {
    "symbol": "STABLEUSDT",
@@ -162,7 +162,7 @@
    "qty": 5376.243564685972,
    "exit_alerted": false,
    "entry_fee_rate": 0.00075,
-   "last_bar_ts": 1797224400000
+   "last_bar_ts": 1797228000000
   },
   "WAVESUSDT": {
    "symbol": "WAVESUSDT",
@@ -180,7 +180,7 @@
    "qty": 529.2548690774544,
    "exit_alerted": false,
    "entry_fee_rate": 0.00075,
-   "last_bar_ts": 1797224400000
+   "last_bar_ts": 1797228000000
   },
   "ZAMAUSDT": {
    "symbol": "ZAMAUSDT",
@@ -198,7 +198,7 @@
    "qty": 3397.584035363164,
    "exit_alerted": false,
    "entry_fee_rate": 0.00075,
-   "last_bar_ts": 1797224400000
+   "last_bar_ts": 1797228000000
   },
   "XPLUSDT": {
    "symbol": "XPLUSDT",
@@ -216,7 +216,7 @@
    "qty": 1151.8144707614244,
    "exit_alerted": false,
    "entry_fee_rate": 0.0002,
-   "last_bar_ts": 1797224400000
+   "last_bar_ts": 1797228000000
   },
   "COMPUSDT": {
    "symbol": "COMPUSDT",
@@ -234,25 +234,7 @@
    "qty": 14.552294206224017,
    "exit_alerted": false,
    "entry_fee_rate": 0.0002,
-   "last_bar_ts": 1797224400000
-  },
-  "RIVERUSDT": {
-   "symbol": "RIVERUSDT",
-   "direction": "LONG",
-   "module": "LONG_MAJ",
-   "grade": "C",
-   "size_mult": 0.3,
-   "entry": 1.1322,
-   "entry_ts": 1797084000000,
-   "stop": 0.9127145436497559,
-   "R": 0.2194854563502442,
-   "exit_due_ts": 1797516000000,
-   "best": 1.1322,
-   "risk_amt": 3.4180103151721437,
-   "qty": 15.572832806369865,
-   "exit_alerted": false,
-   "entry_fee_rate": 0.0002,
-   "last_bar_ts": 1797224400000
+   "last_bar_ts": 1797228000000
   },
   "PONSUSDT": {
    "symbol": "PONSUSDT",
@@ -270,7 +252,7 @@
    "qty": 152.92846878182365,
    "exit_alerted": false,
    "entry_fee_rate": 0.0002,
-   "last_bar_ts": 1797224400000
+   "last_bar_ts": 1797228000000
   },
   "QNTUSDT": {
    "symbol": "QNTUSDT",
@@ -288,7 +270,7 @@
    "qty": 1.3684605518836332,
    "exit_alerted": false,
    "entry_fee_rate": 0.0002,
-   "last_bar_ts": 1797224400000
+   "last_bar_ts": 1797228000000
   },
   "DOTUSDT": {
    "symbol": "DOTUSDT",
@@ -306,7 +288,7 @@
    "qty": 422.2200561816844,
    "exit_alerted": false,
    "entry_fee_rate": 0.0002,
-   "last_bar_ts": 1797224400000
+   "last_bar_ts": 1797228000000
   },
   "UNIUSDT": {
    "symbol": "UNIUSDT",
@@ -324,7 +306,7 @@
    "qty": 16.101223328949963,
    "exit_alerted": false,
    "entry_fee_rate": 0.0002,
-   "last_bar_ts": 1797224400000
+   "last_bar_ts": 1797228000000
   },
   "LITUSDT": {
    "symbol": "LITUSDT",
@@ -342,7 +324,7 @@
    "qty": 20.64935079658032,
    "exit_alerted": false,
    "entry_fee_rate": 0.0002,
-   "last_bar_ts": 1797224400000
+   "last_bar_ts": 1797228000000
   },
   "ICNTUSDT": {
    "symbol": "ICNTUSDT",
@@ -360,7 +342,7 @@
    "qty": 240.720360632305,
    "exit_alerted": false,
    "entry_fee_rate": 0.0002,
-   "last_bar_ts": 1797224400000
+   "last_bar_ts": 1797228000000
   }
  },
  "pending": {
@@ -412,7 +394,7 @@
  },
  "last_4h": 1797220800000,
  "last_day": 1797206400000,
- "last_run_ms": 1797228120918,
+ "last_run_ms": 1797231720902,
  "closed": [
   {
    "symbol": "MAGICUSDT",
@@ -16162,6 +16144,41 @@
    "equity_before": 9226.022737395793,
    "equity_after": 9214.411622851247,
    "hold_h": 6.0,
+   "runner_version": "1.1"
+  },
+  {
+   "symbol": "RIVERUSDT",
+   "direction": "LONG",
+   "module": "LONG_MAJ",
+   "grade": "C",
+   "size_mult": 0.3,
+   "entry": 1.1322,
+   "entry_ts": 1797084000000,
+   "stop": 0.9127145436497559,
+   "R": 0.2194854563502442,
+   "exit_due_ts": 1797516000000,
+   "best": 1.1322,
+   "risk_amt": 3.4180103151721437,
+   "qty": 15.572832806369865,
+   "exit_alerted": false,
+   "entry_fee_rate": 0.0002,
+   "last_bar_ts": 1797224400000,
+   "exit": 0.9127145436497559,
+   "exit_ts": 1797231600000,
+   "entry_ts_utc": "2026-12-12T14:00:00Z",
+   "exit_ts_utc": "2026-12-14T07:00:00Z",
+   "reason": "stop",
+   "r": -1.0,
+   "gross_r": -1.0,
+   "cost_r": 0.004150506930553185,
+   "funding_rate_sum": 0.00256107,
+   "funding_status": "ok",
+   "funding_r": -0.013211096089086152,
+   "net_r": -1.0173616030196393,
+   "pnl_usdt": -3.4773524533811946,
+   "equity_before": 9214.411622851247,
+   "equity_after": 9210.934270397865,
+   "hold_h": 41.0,
    "runner_version": "1.1"
   }
  ]
