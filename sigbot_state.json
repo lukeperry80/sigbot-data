@@ -1,6 +1,6 @@
 {
  "version": "1.1",
- "equity": 9230.531805538476,
+ "equity": 9248.783828964682,
  "positions": {
   "EIGENUSDT": {
    "symbol": "EIGENUSDT",
@@ -18,7 +18,7 @@
    "qty": 791.2701667187182,
    "exit_alerted": false,
    "entry_fee_rate": 0.00075,
-   "last_bar_ts": 1797231600000
+   "last_bar_ts": 1797235200000
   },
   "JTOUSDT": {
    "symbol": "JTOUSDT",
@@ -36,25 +36,7 @@
    "qty": 324.1095786653666,
    "exit_alerted": false,
    "entry_fee_rate": 0.00075,
-   "last_bar_ts": 1797231600000
-  },
-  "FIGHTUSDT": {
-   "symbol": "FIGHTUSDT",
-   "direction": "LONG",
-   "module": "LONG_MAJ",
-   "grade": "A",
-   "size_mult": 1.0,
-   "entry": 0.028173,
-   "entry_ts": 1796806800000,
-   "stop": 0.022481199742891714,
-   "R": 0.005691800257108286,
-   "exit_due_ts": 1797238800000,
-   "best": 0.028173,
-   "risk_amt": 11.585146165649428,
-   "qty": 2035.409825069169,
-   "exit_alerted": false,
-   "entry_fee_rate": 0.0002,
-   "last_bar_ts": 1797231600000
+   "last_bar_ts": 1797235200000
   },
   "AEROUSDT": {
    "symbol": "AEROUSDT",
@@ -72,7 +54,7 @@
    "qty": 404.7283976441219,
    "exit_alerted": false,
    "entry_fee_rate": 0.0002,
-   "last_bar_ts": 1797231600000
+   "last_bar_ts": 1797235200000
   },
   "ATHUSDT": {
    "symbol": "ATHUSDT",
@@ -90,7 +72,7 @@
    "qty": 47477.23237191075,
    "exit_alerted": false,
    "entry_fee_rate": 0.00075,
-   "last_bar_ts": 1797231600000
+   "last_bar_ts": 1797235200000
   },
   "ERAUSDT": {
    "symbol": "ERAUSDT",
@@ -108,7 +90,7 @@
    "qty": 2440.1212747267678,
    "exit_alerted": false,
    "entry_fee_rate": 0.00075,
-   "last_bar_ts": 1797231600000
+   "last_bar_ts": 1797235200000
   },
   "CHIPUSDT": {
    "symbol": "CHIPUSDT",
@@ -126,7 +108,7 @@
    "qty": 3310.9742225237255,
    "exit_alerted": false,
    "entry_fee_rate": 0.00075,
-   "last_bar_ts": 1797231600000
+   "last_bar_ts": 1797235200000
   },
   "STABLEUSDT": {
    "symbol": "STABLEUSDT",
@@ -144,7 +126,7 @@
    "qty": 5376.243564685972,
    "exit_alerted": false,
    "entry_fee_rate": 0.00075,
-   "last_bar_ts": 1797231600000
+   "last_bar_ts": 1797235200000
   },
   "WAVESUSDT": {
    "symbol": "WAVESUSDT",
@@ -162,7 +144,7 @@
    "qty": 529.2548690774544,
    "exit_alerted": false,
    "entry_fee_rate": 0.00075,
-   "last_bar_ts": 1797231600000
+   "last_bar_ts": 1797235200000
   },
   "ZAMAUSDT": {
    "symbol": "ZAMAUSDT",
@@ -180,7 +162,7 @@
    "qty": 3397.584035363164,
    "exit_alerted": false,
    "entry_fee_rate": 0.00075,
-   "last_bar_ts": 1797231600000
+   "last_bar_ts": 1797235200000
   },
   "XPLUSDT": {
    "symbol": "XPLUSDT",
@@ -198,7 +180,7 @@
    "qty": 1151.8144707614244,
    "exit_alerted": false,
    "entry_fee_rate": 0.0002,
-   "last_bar_ts": 1797231600000
+   "last_bar_ts": 1797235200000
   },
   "COMPUSDT": {
    "symbol": "COMPUSDT",
@@ -216,7 +198,7 @@
    "qty": 14.552294206224017,
    "exit_alerted": false,
    "entry_fee_rate": 0.0002,
-   "last_bar_ts": 1797231600000
+   "last_bar_ts": 1797235200000
   },
   "PONSUSDT": {
    "symbol": "PONSUSDT",
@@ -234,7 +216,7 @@
    "qty": 152.92846878182365,
    "exit_alerted": false,
    "entry_fee_rate": 0.0002,
-   "last_bar_ts": 1797231600000
+   "last_bar_ts": 1797235200000
   },
   "QNTUSDT": {
    "symbol": "QNTUSDT",
@@ -252,7 +234,7 @@
    "qty": 1.3684605518836332,
    "exit_alerted": false,
    "entry_fee_rate": 0.0002,
-   "last_bar_ts": 1797231600000
+   "last_bar_ts": 1797235200000
   },
   "DOTUSDT": {
    "symbol": "DOTUSDT",
@@ -270,7 +252,7 @@
    "qty": 422.2200561816844,
    "exit_alerted": false,
    "entry_fee_rate": 0.0002,
-   "last_bar_ts": 1797231600000
+   "last_bar_ts": 1797235200000
   },
   "UNIUSDT": {
    "symbol": "UNIUSDT",
@@ -288,7 +270,7 @@
    "qty": 16.101223328949963,
    "exit_alerted": false,
    "entry_fee_rate": 0.0002,
-   "last_bar_ts": 1797231600000
+   "last_bar_ts": 1797235200000
   },
   "LITUSDT": {
    "symbol": "LITUSDT",
@@ -306,7 +288,7 @@
    "qty": 20.64935079658032,
    "exit_alerted": false,
    "entry_fee_rate": 0.0002,
-   "last_bar_ts": 1797231600000
+   "last_bar_ts": 1797235200000
   },
   "ICNTUSDT": {
    "symbol": "ICNTUSDT",
@@ -324,7 +306,7 @@
    "qty": 240.720360632305,
    "exit_alerted": false,
    "entry_fee_rate": 0.0002,
-   "last_bar_ts": 1797231600000
+   "last_bar_ts": 1797235200000
   },
   "FFUSDT": {
    "symbol": "FFUSDT",
@@ -337,12 +319,12 @@
    "stop": 0.04460873084822633,
    "R": 0.006068730848226331,
    "exit_due_ts": 1798099200000,
-   "best": 0.03854,
+   "best": 0.03836,
    "risk_amt": 11.513667837997332,
    "qty": 1897.2118101698904,
    "exit_alerted": false,
    "entry_fee_rate": 0.00075,
-   "last_bar_ts": 1797231600000
+   "last_bar_ts": 1797235200000
   }
  },
  "pending": {
@@ -409,7 +391,7 @@
  },
  "last_4h": 1797235200000,
  "last_day": 1797206400000,
- "last_run_ms": 1797235320906,
+ "last_run_ms": 1797238920366,
  "closed": [
   {
    "symbol": "MAGICUSDT",
@@ -16229,6 +16211,41 @@
    "equity_before": 9210.934270397865,
    "equity_after": 9230.531805538476,
    "hold_h": 240.0,
+   "runner_version": "1.1"
+  },
+  {
+   "symbol": "FIGHTUSDT",
+   "direction": "LONG",
+   "module": "LONG_MAJ",
+   "grade": "A",
+   "size_mult": 1.0,
+   "entry": 0.028173,
+   "entry_ts": 1796806800000,
+   "stop": 0.022481199742891714,
+   "R": 0.005691800257108286,
+   "exit_due_ts": 1797238800000,
+   "best": 0.028173,
+   "risk_amt": 11.585146165649428,
+   "qty": 2035.409825069169,
+   "exit_alerted": false,
+   "entry_fee_rate": 0.0002,
+   "last_bar_ts": 1797235200000,
+   "exit": 0.03729,
+   "exit_ts": 1797238800000,
+   "entry_ts_utc": "2026-12-09T09:00:00Z",
+   "exit_ts_utc": "2026-12-14T09:00:00Z",
+   "reason": "time",
+   "r": 1.601777924060863,
+   "gross_r": 1.601777924060863,
+   "cost_r": 0.005903597892079142,
+   "funding_rate_sum": 0.00412276,
+   "funding_status": "ok",
+   "funding_r": -0.020406639768312976,
+   "net_r": 1.5754676864004709,
+   "pnl_usdt": 18.252023426206993,
+   "equity_before": 9230.531805538476,
+   "equity_after": 9248.783828964682,
+   "hold_h": 120.0,
    "runner_version": "1.1"
   }
  ]

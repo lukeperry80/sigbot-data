@@ -3941,3 +3941,5 @@ ts,symbol,event,direction,module,grade,detail
 2026-12-14T08:02:00Z,ESPORTSUSDT,setup,SHORT,SHORT_TAIL,A,confirm level 0.00743
 2026-12-14T08:02:00Z,MOVRUSDT,setup,SHORT,SHORT_TAIL,A,confirm level 0.2429
 2026-12-14T08:02:00Z,*,scan,,,,v1.1 universe=183 regime=BTC_DOWN signals=4 armed=4 open=19 pending=4 equity=9230.53 closed=452
+2026-12-14T09:02:00Z,FIGHTUSDT,exit_due,LONG,LONG_MAJ,A,+1.602R gross +1.575R net
+2026-12-14T09:02:00Z,*,scan,,,,v1.1 universe=183 regime=BTC_DOWN signals=0 armed=0 open=18 pending=4 equity=9248.78 closed=453
