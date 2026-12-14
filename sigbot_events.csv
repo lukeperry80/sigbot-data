@@ -3972,3 +3972,4 @@ ts,symbol,event,direction,module,grade,detail
 2026-12-14T20:02:00Z,MOVRUSDT,setup,SHORT,SHORT_TAIL,A,confirm level 0.2233
 2026-12-14T20:02:00Z,PENGUUSDT,setup,SHORT,SHORT_TAIL,A,confirm level 0.003119
 2026-12-14T20:02:00Z,*,scan,,,,v1.1 universe=182 regime=BTC_DOWN signals=6 armed=4 open=16 pending=8 equity=9247.42 closed=458
+2026-12-14T21:02:00Z,*,scan,,,,v1.1 universe=182 regime=BTC_DOWN signals=0 armed=0 open=16 pending=8 equity=9247.42 closed=458
