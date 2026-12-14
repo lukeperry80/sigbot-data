@@ -3920,3 +3920,8 @@ ts,symbol,event,direction,module,grade,detail
 2026-12-13T22:02:00Z,ICNTUSDT,fill,LONG,LONG_MAJ,A,entry 0.3534 level 0.3534 bar 2026-12-13T21:00:00Z
 2026-12-13T22:02:00Z,*,scan,,,,v1.1 universe=183 regime=BTC_DOWN signals=0 armed=0 open=21 pending=2 equity=9226.02 closed=449
 2026-12-13T23:02:01Z,*,scan,,,,v1.1 universe=183 regime=BTC_DOWN signals=0 armed=0 open=21 pending=2 equity=9226.02 closed=449
+2026-12-14T00:02:00Z,BANKUSDT,confirm_failed,SHORT,SHORT_TAIL,A,close 0.01028 >= level 0.01026
+2026-12-14T00:02:00Z,TRUTHUSDT,setup,SHORT,SHORT_TAIL,A,confirm level 0.00758
+2026-12-14T00:02:00Z,FFUSDT,setup,SHORT,SHORT_TAIL,A,confirm level 0.03998
+2026-12-14T00:02:00Z,MOVRUSDT,setup,SHORT,SHORT_TAIL,A,confirm level 0.2916
+2026-12-14T00:02:00Z,*,scan,,,,v1.1 universe=183 regime=BTC_DOWN signals=4 armed=3 open=21 pending=3 equity=9226.02 closed=449

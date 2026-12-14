@@ -11858,3 +11858,30 @@ Risk    0.12% of equity if stopped
 Qty     <code>240.72</code>
 Exit by <b>2026-12-19 07:00</b>
 Why     mom rank 0.78 | liq rank 54 | BTC_UP
+===== 2026-12-14 00:03:41 UTC
+<b>🟡 SHORT SETUP  TRUTHUSDT</b>
+Grade <b>A</b>  (SHORT_TAIL)
+Level   <code>0.00758</code>  (needs 4h close confirm)
+Stop    <code>0.0091092733</code>  (20.2% away = 1R)
+Risk    0.12% of equity if stopped
+Valid until <b>2026-12-14 18:00</b>
+Why     mom rank 0.03 | liq rank 165 | BTC_DOWN
+<i>No position yet — waiting for the fill.</i>
+===== 2026-12-14 00:03:42 UTC
+<b>🟡 SHORT SETUP  FFUSDT</b>
+Grade <b>A</b>  (SHORT_TAIL)
+Level   <code>0.03998</code>  (needs 4h close confirm)
+Stop    <code>0.044608731</code>  (11.6% away = 1R)
+Risk    0.12% of equity if stopped
+Valid until <b>2026-12-14 18:00</b>
+Why     mom rank 0.02 | liq rank 63 | BTC_DOWN
+<i>No position yet — waiting for the fill.</i>
+===== 2026-12-14 00:03:43 UTC
+<b>🟡 SHORT SETUP  MOVRUSDT</b>
+Grade <b>A</b>  (SHORT_TAIL)
+Level   <code>0.2916</code>  (needs 4h close confirm)
+Stop    <code>0.35725105</code>  (22.5% away = 1R)
+Risk    0.12% of equity if stopped
+Valid until <b>2026-12-14 18:00</b>
+Why     mom rank 0.01 | liq rank 82 | BTC_DOWN
+<i>No position yet — waiting for the fill.</i>
