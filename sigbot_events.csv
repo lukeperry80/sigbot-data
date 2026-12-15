@@ -4017,3 +4017,4 @@ ts,symbol,event,direction,module,grade,detail
 2026-12-15T09:02:00Z,ESPORTSUSDT,stop,SHORT,SHORT_TAIL,A,stop 0.0075919772 exit 0.0075919772 bar 2026-12-15T08:00:00Z net -0.384R
 2026-12-15T09:02:00Z,*,scan,,,,v1.1 universe=179 regime=BTC_DOWN signals=0 armed=0 open=19 pending=2 equity=9212.07 closed=465
 2026-12-15T10:02:00Z,*,scan,,,,v1.1 universe=179 regime=BTC_DOWN signals=0 armed=0 open=19 pending=2 equity=9212.07 closed=465
+2026-12-15T11:02:00Z,*,scan,,,,v1.1 universe=180 regime=BTC_DOWN signals=0 armed=0 open=19 pending=2 equity=9212.07 closed=465
