@@ -4022,3 +4022,4 @@ ts,symbol,event,direction,module,grade,detail
 2026-12-15T12:02:00Z,PNUTUSDT,setup,SHORT,SHORT_TAIL,A,confirm level 0.02084
 2026-12-15T12:02:00Z,APEUSDT,skip_module_cap,SHORT,SHORT_TAIL,A,
 2026-12-15T12:02:00Z,*,scan,,,,v1.1 universe=182 regime=BTC_DOWN signals=2 armed=1 open=20 pending=2 equity=9212.07 closed=465
+2026-12-15T13:02:00Z,*,scan,,,,v1.1 universe=182 regime=BTC_DOWN signals=0 armed=0 open=20 pending=2 equity=9212.07 closed=465
