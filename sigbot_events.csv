@@ -4002,3 +4002,5 @@ ts,symbol,event,direction,module,grade,detail
 2026-12-15T04:02:00Z,COMPUSDT,setup,SHORT,SHORT_TAIL,A,confirm level 10.75
 2026-12-15T04:02:00Z,*,scan,,,,v1.1 universe=181 regime=BTC_DOWN signals=4 armed=1 open=21 pending=3 equity=9220.98 closed=461
 2026-12-15T05:02:00Z,*,scan,,,,v1.1 universe=181 regime=BTC_DOWN signals=0 armed=0 open=21 pending=3 equity=9220.98 closed=461
+2026-12-15T06:02:00Z,PREDICTUSDT,stop,SHORT,XREV_SHORT,C,stop 0.76406 exit 0.76406 bar 2026-12-15T05:00:00Z net -1.024R
+2026-12-15T06:02:00Z,*,scan,,,,v1.1 universe=181 regime=BTC_DOWN signals=0 armed=0 open=20 pending=3 equity=9217.44 closed=462

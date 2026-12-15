@@ -12211,3 +12211,8 @@ Risk    0.12% of equity if stopped
 Valid until <b>2026-12-15 22:00</b>
 Why     mom rank 0.09 | liq rank 169 | BTC_DOWN
 <i>No position yet — waiting for the fill.</i>
+===== 2026-12-15 06:04:11 UTC
+🛑 <b>STOPPED — PREDICTUSDT SHORT</b>
+XREV_SHORT, grade C
+Entry <code>0.6946</code>  Stop <code>0.76406</code>  Exit <code>0.76406</code>
+Loss  <b>-1.02R net</b> ≈ 0.04% of equity
