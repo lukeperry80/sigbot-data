@@ -4039,3 +4039,4 @@ ts,symbol,event,direction,module,grade,detail
 2026-12-15T20:02:00Z,MOVRUSDT,skip_module_cap,SHORT,SHORT_TAIL,A,
 2026-12-15T20:02:00Z,*,scan,,,,v1.1 universe=181 regime=BTC_DOWN signals=3 armed=1 open=19 pending=2 equity=9208.61 closed=466
 2026-12-15T21:02:00Z,*,scan,,,,v1.1 universe=184 regime=BTC_DOWN signals=0 armed=0 open=19 pending=2 equity=9208.61 closed=466
+2026-12-15T22:02:01Z,*,scan,,,,v1.1 universe=185 regime=BTC_DOWN signals=0 armed=0 open=19 pending=2 equity=9208.61 closed=466
