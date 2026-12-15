@@ -4025,3 +4025,9 @@ ts,symbol,event,direction,module,grade,detail
 2026-12-15T13:02:00Z,*,scan,,,,v1.1 universe=182 regime=BTC_DOWN signals=0 armed=0 open=20 pending=2 equity=9212.07 closed=465
 2026-12-15T14:02:00Z,*,scan,,,,v1.1 universe=180 regime=BTC_DOWN signals=0 armed=0 open=20 pending=2 equity=9212.07 closed=465
 2026-12-15T15:02:00Z,*,scan,,,,v1.1 universe=180 regime=BTC_DOWN signals=0 armed=0 open=20 pending=2 equity=9212.07 closed=465
+2026-12-15T16:02:00Z,STXUSDT,confirm_failed,SHORT,SHORT_TAIL,A,close 0.184 >= level 0.1829
+2026-12-15T16:02:00Z,HEIUSDT,setup,SHORT,SHORT_TAIL,A,confirm level 0.02445
+2026-12-15T16:02:00Z,LYNUSDT,skip_module_cap,SHORT,SHORT_TAIL,A,
+2026-12-15T16:02:00Z,NESAUSDT,skip_module_cap,SHORT,SHORT_TAIL,A,
+2026-12-15T16:02:00Z,BLESSUSDT,skip_module_cap,SHORT,SHORT_TAIL,A,
+2026-12-15T16:02:00Z,*,scan,,,,v1.1 universe=181 regime=BTC_DOWN signals=5 armed=1 open=20 pending=2 equity=9212.07 closed=465

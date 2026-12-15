@@ -12276,3 +12276,12 @@ Risk    0.12% of equity if stopped
 Valid until <b>2026-12-16 06:00</b>
 Why     mom rank 0.19 | liq rank 158 | BTC_DOWN
 <i>No position yet — waiting for the fill.</i>
+===== 2026-12-15 16:04:07 UTC
+<b>🟡 SHORT SETUP  HEIUSDT</b>
+Grade <b>A</b>  (SHORT_TAIL)
+Level   <code>0.02445</code>  (needs 4h close confirm)
+Stop    <code>0.033931088</code>  (38.8% away = 1R)
+Risk    0.12% of equity if stopped
+Valid until <b>2026-12-16 10:00</b>
+Why     mom rank 0.02 | liq rank 117 | BTC_DOWN
+<i>No position yet — waiting for the fill.</i>
