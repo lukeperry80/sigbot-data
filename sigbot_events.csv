@@ -4035,3 +4035,6 @@ ts,symbol,event,direction,module,grade,detail
 2026-12-15T18:02:00Z,XPLUSDT,stop,LONG,LONG_MAJ,C,stop 0.023088962 exit 0.023088962 bar 2026-12-15T17:00:00Z net -1.009R
 2026-12-15T18:02:00Z,*,scan,,,,v1.1 universe=181 regime=BTC_DOWN signals=0 armed=0 open=19 pending=2 equity=9208.61 closed=466
 2026-12-15T19:02:00Z,*,scan,,,,v1.1 universe=181 regime=BTC_DOWN signals=0 armed=0 open=19 pending=2 equity=9208.61 closed=466
+2026-12-15T20:02:00Z,PNUTUSDT,setup,SHORT,SHORT_TAIL,A,confirm level 0.01821
+2026-12-15T20:02:00Z,MOVRUSDT,skip_module_cap,SHORT,SHORT_TAIL,A,
+2026-12-15T20:02:00Z,*,scan,,,,v1.1 universe=181 regime=BTC_DOWN signals=3 armed=1 open=19 pending=2 equity=9208.61 closed=466
