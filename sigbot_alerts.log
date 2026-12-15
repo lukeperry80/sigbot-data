@@ -12253,3 +12253,8 @@ Risk    0.12% of equity if stopped
 Valid until <b>2026-12-16 02:00</b>
 Why     mom rank 0.18 | liq rank 153 | BTC_DOWN
 <i>No position yet — waiting for the fill.</i>
+===== 2026-12-15 09:04:20 UTC
+🛑 <b>STOPPED — ESPORTSUSDT SHORT</b>
+SHORT_TAIL, grade A
+Entry <code>0.007372</code>  Stop <code>0.0075919772</code>  Exit <code>0.0075919772</code>
+Loss  <b>-0.38R net</b> ≈ 0.05% of equity
