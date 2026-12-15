@@ -4031,3 +4031,4 @@ ts,symbol,event,direction,module,grade,detail
 2026-12-15T16:02:00Z,NESAUSDT,skip_module_cap,SHORT,SHORT_TAIL,A,
 2026-12-15T16:02:00Z,BLESSUSDT,skip_module_cap,SHORT,SHORT_TAIL,A,
 2026-12-15T16:02:00Z,*,scan,,,,v1.1 universe=181 regime=BTC_DOWN signals=5 armed=1 open=20 pending=2 equity=9212.07 closed=465
+2026-12-15T17:02:00Z,*,scan,,,,v1.1 universe=181 regime=BTC_DOWN signals=0 armed=0 open=20 pending=2 equity=9212.07 closed=465
