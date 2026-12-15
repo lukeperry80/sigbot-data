@@ -12285,3 +12285,8 @@ Risk    0.12% of equity if stopped
 Valid until <b>2026-12-16 10:00</b>
 Why     mom rank 0.02 | liq rank 117 | BTC_DOWN
 <i>No position yet — waiting for the fill.</i>
+===== 2026-12-15 18:04:13 UTC
+🛑 <b>STOPPED — XPLUSDT LONG</b>
+LONG_MAJ, grade C
+Entry <code>0.02606</code>  Stop <code>0.023088962</code>  Exit <code>0.023088962</code>
+Loss  <b>-1.01R net</b> ≈ 0.04% of equity
