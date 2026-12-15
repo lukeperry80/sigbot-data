@@ -4007,3 +4007,10 @@ ts,symbol,event,direction,module,grade,detail
 2026-12-15T07:02:00Z,LITUSDT,stop,LONG,LONG_MAJ,C,stop 1.9429375 exit 1.9429375 bar 2026-12-15T06:00:00Z net -1.018R
 2026-12-15T07:02:00Z,BRUSDT,stop,SHORT,XREV_SHORT,C,stop 0.36116 exit 0.36116 bar 2026-12-15T06:00:00Z net +0.735R
 2026-12-15T07:02:00Z,*,scan,,,,v1.1 universe=181 regime=BTC_DOWN signals=0 armed=0 open=18 pending=3 equity=9216.50 closed=464
+2026-12-15T08:02:00Z,KATUSDT,fill,SHORT,SHORT_TAIL,A,confirmed 0.002052
+2026-12-15T08:02:00Z,KAITOUSDT,fill,SHORT,SHORT_TAIL,A,confirmed 0.1024
+2026-12-15T08:02:00Z,STXUSDT,setup,SHORT,SHORT_TAIL,A,confirm level 0.1829
+2026-12-15T08:02:00Z,FARTCOINUSDT,skip_module_cap,SHORT,SHORT_TAIL,A,
+2026-12-15T08:02:00Z,APEUSDT,skip_module_cap,SHORT,SHORT_TAIL,A,
+2026-12-15T08:02:00Z,VIRTUALUSDT,skip_module_cap,SHORT,SHORT_TAIL,A,
+2026-12-15T08:02:00Z,*,scan,,,,v1.1 universe=181 regime=BTC_DOWN signals=12 armed=1 open=20 pending=2 equity=9216.50 closed=464
