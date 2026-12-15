@@ -12258,3 +12258,21 @@ Why     mom rank 0.18 | liq rank 153 | BTC_DOWN
 SHORT_TAIL, grade A
 Entry <code>0.007372</code>  Stop <code>0.0075919772</code>  Exit <code>0.0075919772</code>
 Loss  <b>-0.38R net</b> ≈ 0.05% of equity
+===== 2026-12-15 12:04:15 UTC
+<b>🔴 SHORT FILLED  COMPUSDT</b>
+Grade <b>A</b>  (SHORT_TAIL)
+Entry   <code>10.62</code>
+Stop    <code>11.215593</code>  (5.6% away = 1R)
+Risk    0.12% of equity if stopped
+Qty     <code>19.3338</code>
+Exit by <b>2026-12-25 22:00</b>
+Why     mom rank 0.09 | liq rank 169 | BTC_DOWN
+===== 2026-12-15 12:04:16 UTC
+<b>🟡 SHORT SETUP  PNUTUSDT</b>
+Grade <b>A</b>  (SHORT_TAIL)
+Level   <code>0.02084</code>  (needs 4h close confirm)
+Stop    <code>0.022338957</code>  (7.2% away = 1R)
+Risk    0.12% of equity if stopped
+Valid until <b>2026-12-16 06:00</b>
+Why     mom rank 0.19 | liq rank 158 | BTC_DOWN
+<i>No position yet — waiting for the fill.</i>
