@@ -3996,3 +3996,8 @@ ts,symbol,event,direction,module,grade,detail
 2026-12-15T01:02:00Z,*,scan,,,,v1.1 universe=182 regime=BTC_DOWN signals=0 armed=0 open=19 pending=6 equity=9220.98 closed=461
 2026-12-15T02:02:00Z,*,scan,,,,v1.1 universe=183 regime=BTC_DOWN signals=0 armed=0 open=19 pending=6 equity=9220.98 closed=461
 2026-12-15T03:02:00Z,*,scan,,,,v1.1 universe=182 regime=BTC_DOWN signals=0 armed=0 open=19 pending=6 equity=9220.98 closed=461
+2026-12-15T04:02:00Z,JCTUSDT,fill,SHORT,SHORT_TAIL,A,confirmed 0.000782
+2026-12-15T04:02:00Z,BANKUSDT,confirm_failed,SHORT,SHORT_TAIL,A,close 0.01165 >= level 0.01019
+2026-12-15T04:02:00Z,PENGUUSDT,fill,SHORT,SHORT_TAIL,A,confirmed 0.002991
+2026-12-15T04:02:00Z,COMPUSDT,setup,SHORT,SHORT_TAIL,A,confirm level 10.75
+2026-12-15T04:02:00Z,*,scan,,,,v1.1 universe=181 regime=BTC_DOWN signals=4 armed=1 open=21 pending=3 equity=9220.98 closed=461
