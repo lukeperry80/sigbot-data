@@ -12107,3 +12107,75 @@ Loss  <b>-1.02R net</b> ≈ 0.13% of equity
 LONG_MAJ, grade C
 Entry <code>3.969</code>  Stop <code>3.7566709</code>  Exit <code>3.7566709</code>
 Loss  <b>-1.02R net</b> ≈ 0.04% of equity
+===== 2026-12-15 00:04:32 UTC
+<b>🔴 SHORT FILLED  NIGHTUSDT</b>
+Grade <b>A</b>  (SHORT_TAIL)
+Entry   <code>0.03442</code>
+Stop    <code>0.039465481</code>  (14.7% away = 1R)
+Risk    0.12% of equity if stopped
+Qty     <code>2287.27</code>
+Exit by <b>2026-12-25 10:00</b>
+Why     mom rank 0.14 | liq rank 181 | BTC_DOWN
+===== 2026-12-15 00:04:33 UTC
+<b>🔴 SHORT FILLED  ICPUSDT</b>
+Grade <b>A</b>  (SHORT_TAIL)
+Entry   <code>1.403</code>
+Stop    <code>1.5245507</code>  (8.7% away = 1R)
+Risk    0.12% of equity if stopped
+Qty     <code>94.9429</code>
+Exit by <b>2026-12-25 10:00</b>
+Why     mom rank 0.20 | liq rank 88 | BTC_DOWN
+===== 2026-12-15 00:04:34 UTC
+<b>🔴 SHORT FILLED  BABYUSDT</b>
+Grade <b>A</b>  (SHORT_TAIL)
+Entry   <code>0.004573</code>
+Stop    <code>0.005235174</code>  (14.5% away = 1R)
+Risk    0.12% of equity if stopped
+Qty     <code>17428</code>
+Exit by <b>2026-12-25 10:00</b>
+Why     mom rank 0.06 | liq rank 90 | BTC_DOWN
+===== 2026-12-15 00:04:35 UTC
+<b>🔴 SHORT FILLED  CRVUSDT</b>
+Grade <b>A</b>  (SHORT_TAIL)
+Entry   <code>0.1166</code>
+Stop    <code>0.13024932</code>  (11.7% away = 1R)
+Risk    0.12% of equity if stopped
+Qty     <code>845.491</code>
+Exit by <b>2026-12-25 10:00</b>
+Why     mom rank 0.14 | liq rank 96 | BTC_DOWN
+===== 2026-12-15 00:04:36 UTC
+<b>🟡 SHORT SETUP  KATUSDT</b>
+Grade <b>A</b>  (SHORT_TAIL)
+Level   <code>0.002223</code>  (needs 4h close confirm)
+Stop    <code>0.0023685977</code>  (6.5% away = 1R)
+Risk    0.12% of equity if stopped
+Valid until <b>2026-12-15 18:00</b>
+Why     mom rank 0.19 | liq rank 105 | BTC_DOWN
+<i>No position yet — waiting for the fill.</i>
+===== 2026-12-15 00:04:37 UTC
+<b>🟡 SHORT SETUP  KAITOUSDT</b>
+Grade <b>A</b>  (SHORT_TAIL)
+Level   <code>0.1096</code>  (needs 4h close confirm)
+Stop    <code>0.11620257</code>  (6.0% away = 1R)
+Risk    0.12% of equity if stopped
+Valid until <b>2026-12-15 18:00</b>
+Why     mom rank 0.17 | liq rank 166 | BTC_DOWN
+<i>No position yet — waiting for the fill.</i>
+===== 2026-12-15 00:04:38 UTC
+<b>🔴 SHORT FILLED  PREDICTUSDT</b>
+Grade <b>C</b>  (XREV_SHORT)
+Entry   <code>0.6946</code>
+Stop    <code>0.76406</code>  (10.0% away = 1R)
+Risk    0.04% of equity if stopped
+Qty     <code>49.8433</code>
+Exit by <b>2026-12-16 10:00</b>
+Why     6h ret +5.7% | liq rank 121 | BTC_DOWN
+===== 2026-12-15 00:04:39 UTC
+<b>🔴 SHORT FILLED  BRUSDT</b>
+Grade <b>C</b>  (XREV_SHORT)
+Entry   <code>0.3904</code>
+Stop    <code>0.42944</code>  (10.0% away = 1R)
+Risk    0.04% of equity if stopped
+Qty     <code>88.6812</code>
+Exit by <b>2026-12-16 10:00</b>
+Why     6h ret +10.4% | liq rank 148 | BTC_DOWN
