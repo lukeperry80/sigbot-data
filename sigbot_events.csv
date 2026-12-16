@@ -4089,3 +4089,4 @@ ts,symbol,event,direction,module,grade,detail
 2026-12-16T20:02:00Z,STXUSDT,fill,SHORT,SHORT_TAIL,A,confirmed 0.1677
 2026-12-16T20:02:00Z,NESAUSDT,skip_module_cap,SHORT,SHORT_TAIL,A,
 2026-12-16T20:02:00Z,*,scan,,,,v1.1 universe=192 regime=BTC_DOWN signals=4 armed=0 open=23 pending=1 equity=9192.92 closed=469
+2026-12-16T21:02:00Z,*,scan,,,,v1.1 universe=192 regime=BTC_DOWN signals=0 armed=0 open=23 pending=1 equity=9192.92 closed=469
