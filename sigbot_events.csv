@@ -4041,3 +4041,12 @@ ts,symbol,event,direction,module,grade,detail
 2026-12-15T21:02:00Z,*,scan,,,,v1.1 universe=184 regime=BTC_DOWN signals=0 armed=0 open=19 pending=2 equity=9208.61 closed=466
 2026-12-15T22:02:01Z,*,scan,,,,v1.1 universe=185 regime=BTC_DOWN signals=0 armed=0 open=19 pending=2 equity=9208.61 closed=466
 2026-12-15T23:02:01Z,*,scan,,,,v1.1 universe=184 regime=BTC_DOWN signals=0 armed=0 open=19 pending=2 equity=9208.61 closed=466
+2026-12-16T00:02:00Z,HEIUSDT,setup,SHORT,SHORT_TAIL,A,confirm level 0.02178
+2026-12-16T00:02:00Z,NESAUSDT,skip_module_cap,SHORT,SHORT_TAIL,A,
+2026-12-16T00:02:00Z,SOMIUSDT,open,SHORT,XREV_SHORT,C,entry 0.1553
+2026-12-16T00:02:00Z,LABUSDT,open,SHORT,XREV_SHORT,C,entry 0.01923
+2026-12-16T00:02:00Z,LUMIAUSDT,open,SHORT,XREV_SHORT,C,entry 0.04428
+2026-12-16T00:02:00Z,LYNUSDT,open,SHORT,XREV_SHORT,C,entry 0.00809
+2026-12-16T00:02:00Z,FARTCOINUSDT,skip_c_cap,SHORT,XREV_SHORT,C,5 C-grade already open
+2026-12-16T00:02:00Z,CFGUSDT,skip_c_cap,SHORT,XREV_SHORT,C,5 C-grade already open
+2026-12-16T00:02:00Z,*,scan,,,,v1.1 universe=185 regime=BTC_DOWN signals=10 armed=5 open=23 pending=2 equity=9208.61 closed=466
