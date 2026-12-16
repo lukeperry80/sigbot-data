@@ -4071,3 +4071,5 @@ ts,symbol,event,direction,module,grade,detail
 2026-12-16T12:02:00Z,BLESSUSDT,skip_module_cap,SHORT,SHORT_TAIL,A,
 2026-12-16T12:02:00Z,*,scan,,,,v1.1 universe=194 regime=BTC_DOWN signals=5 armed=2 open=21 pending=3 equity=9202.50 closed=468
 2026-12-16T13:02:00Z,*,scan,,,,v1.1 universe=196 regime=BTC_DOWN signals=0 armed=0 open=21 pending=3 equity=9202.50 closed=468
+2026-12-16T14:02:00Z,TRXUSDT,fill,LONG,LONG_MAJ,A,entry 0.2809 level 0.2809 bar 2026-12-16T13:00:00Z
+2026-12-16T14:02:00Z,*,scan,,,,v1.1 universe=194 regime=BTC_DOWN signals=0 armed=0 open=22 pending=2 equity=9202.50 closed=468
