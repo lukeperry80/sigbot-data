@@ -12390,3 +12390,17 @@ Risk    0.12% of equity if stopped
 Qty     <code>3055.41</code>
 Exit by <b>2026-12-21 23:00</b>
 Why     mom rank 0.78 | liq rank 65 | BTC_UP
+===== 2026-12-16 16:03:36 UTC
+🛑 <b>STOPPED — FFUSDT SHORT</b>
+SHORT_TAIL, grade A
+Entry <code>0.03854</code>  Stop <code>0.043543096</code>  Exit <code>0.043543096</code>
+Loss  <b>-0.83R net</b> ≈ 0.10% of equity
+===== 2026-12-16 16:03:37 UTC
+<b>🟡 SHORT SETUP  JTOUSDT</b>
+Grade <b>A</b>  (SHORT_TAIL)
+Level   <code>0.1453</code>  (needs 4h close confirm)
+Stop    <code>0.15575921</code>  (7.2% away = 1R)
+Risk    0.12% of equity if stopped
+Valid until <b>2026-12-17 10:00</b>
+Why     mom rank 0.15 | liq rank 117 | BTC_DOWN
+<i>No position yet — waiting for the fill.</i>
