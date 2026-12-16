@@ -4061,3 +4061,4 @@ ts,symbol,event,direction,module,grade,detail
 2026-12-16T07:02:00Z,*,scan,,,,v1.1 universe=193 regime=BTC_UP signals=0 armed=0 open=21 pending=1 equity=9202.50 closed=468
 2026-12-16T08:02:00Z,TRXUSDT,setup,LONG,LONG_MAJ,A,limit level 0.2809
 2026-12-16T08:02:00Z,*,scan,,,,v1.1 universe=194 regime=BTC_UP signals=1 armed=1 open=21 pending=1 equity=9202.50 closed=468
+2026-12-16T09:02:00Z,*,scan,,,,v1.1 universe=194 regime=BTC_DOWN signals=0 armed=0 open=21 pending=1 equity=9202.50 closed=468
