@@ -12349,3 +12349,8 @@ Why     6h ret +49.3% | liq rank 121 | BTC_DOWN
 XREV_SHORT, grade C
 Entry <code>0.00809</code>  Stop <code>0.008899</code>  Exit <code>0.008899</code>
 Loss  <b>-1.02R net</b> ≈ 0.04% of equity
+===== 2026-12-16 07:03:41 UTC
+🛑 <b>STOPPED — LUMIAUSDT SHORT</b>
+XREV_SHORT, grade C
+Entry <code>0.04428</code>  Stop <code>0.047552</code>  Exit <code>0.047552</code>
+Loss  <b>-0.75R net</b> ≈ 0.03% of equity
