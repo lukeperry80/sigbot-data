@@ -12363,3 +12363,21 @@ Risk    0.12% of equity if stopped
 Valid until <b>2026-12-17 06:02</b>
 Why     mom rank 0.78 | liq rank 65 | BTC_UP
 <i>No position yet — waiting for the fill.</i>
+===== 2026-12-16 12:03:42 UTC
+<b>🟡 SHORT SETUP  DYMUSDT</b>
+Grade <b>A</b>  (SHORT_TAIL)
+Level   <code>0.00749</code>  (needs 4h close confirm)
+Stop    <code>0.0083255254</code>  (11.2% away = 1R)
+Risk    0.12% of equity if stopped
+Valid until <b>2026-12-17 06:00</b>
+Why     mom rank 0.16 | liq rank 109 | BTC_DOWN
+<i>No position yet — waiting for the fill.</i>
+===== 2026-12-16 12:03:43 UTC
+<b>🟡 SHORT SETUP  STXUSDT</b>
+Grade <b>A</b>  (SHORT_TAIL)
+Level   <code>0.1747</code>  (needs 4h close confirm)
+Stop    <code>0.18611965</code>  (6.5% away = 1R)
+Risk    0.12% of equity if stopped
+Valid until <b>2026-12-17 06:00</b>
+Why     mom rank 0.14 | liq rank 153 | BTC_DOWN
+<i>No position yet — waiting for the fill.</i>
