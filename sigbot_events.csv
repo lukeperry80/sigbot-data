@@ -4055,3 +4055,4 @@ ts,symbol,event,direction,module,grade,detail
 2026-12-16T02:02:00Z,*,scan,,,,v1.1 universe=187 regime=BTC_DOWN signals=0 armed=0 open=22 pending=2 equity=9205.10 closed=467
 2026-12-16T03:02:00Z,*,scan,,,,v1.1 universe=188 regime=BTC_DOWN signals=0 armed=0 open=22 pending=2 equity=9205.10 closed=467
 2026-12-16T04:02:00Z,*,scan,,,,v1.1 universe=189 regime=BTC_DOWN signals=1 armed=0 open=22 pending=1 equity=9205.10 closed=467
+2026-12-16T05:02:00Z,*,scan,,,,v1.1 universe=191 regime=BTC_UP signals=0 armed=0 open=22 pending=1 equity=9205.10 closed=467
