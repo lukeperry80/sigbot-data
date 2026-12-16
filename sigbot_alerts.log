@@ -12344,3 +12344,8 @@ Risk    0.04% of equity if stopped
 Qty     <code>4268.52</code>
 Exit by <b>2026-12-17 10:00</b>
 Why     6h ret +49.3% | liq rank 121 | BTC_DOWN
+===== 2026-12-16 01:03:40 UTC
+🛑 <b>STOPPED — LYNUSDT SHORT</b>
+XREV_SHORT, grade C
+Entry <code>0.00809</code>  Stop <code>0.008899</code>  Exit <code>0.008899</code>
+Loss  <b>-1.02R net</b> ≈ 0.04% of equity

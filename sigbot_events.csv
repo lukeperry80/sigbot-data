@@ -4050,3 +4050,5 @@ ts,symbol,event,direction,module,grade,detail
 2026-12-16T00:02:00Z,FARTCOINUSDT,skip_c_cap,SHORT,XREV_SHORT,C,5 C-grade already open
 2026-12-16T00:02:00Z,CFGUSDT,skip_c_cap,SHORT,XREV_SHORT,C,5 C-grade already open
 2026-12-16T00:02:00Z,*,scan,,,,v1.1 universe=185 regime=BTC_DOWN signals=10 armed=5 open=23 pending=2 equity=9208.61 closed=466
+2026-12-16T01:02:00Z,LYNUSDT,stop,SHORT,XREV_SHORT,C,stop 0.008899 exit 0.008899 bar 2026-12-16T00:00:00Z net -1.016R
+2026-12-16T01:02:00Z,*,scan,,,,v1.1 universe=187 regime=BTC_DOWN signals=0 armed=0 open=22 pending=2 equity=9205.10 closed=467
