@@ -4156,3 +4156,7 @@ ts,symbol,event,direction,module,grade,detail
 2026-12-17T16:02:00Z,*,scan,,,,v1.1 universe=196 regime=BTC_UP signals=12 armed=2 open=27 pending=3 equity=9170.59 closed=473
 2026-12-17T17:02:00Z,ICPUSDT,stop,SHORT,SHORT_TAIL,A,stop 1.4923261 exit 1.4923261 bar 2026-12-17T16:00:00Z net -0.750R
 2026-12-17T17:02:00Z,*,scan,,,,v1.1 universe=199 regime=BTC_UP signals=0 armed=0 open=26 pending=3 equity=9161.93 closed=474
+2026-12-17T18:02:00Z,ATHUSDT,stop,SHORT,SHORT_TAIL,A,stop 0.0027678445 exit 0.0027678445 bar 2026-12-17T17:00:00Z net -0.154R
+2026-12-17T18:02:00Z,AKEUSDT,stop,SHORT,SHORT_TAIL,A,stop 0.00058348655 exit 0.00058348655 bar 2026-12-17T17:00:00Z net -1.004R
+2026-12-17T18:02:00Z,USELESSUSDT,stop,SHORT,XREV_SHORT,C,stop 0.093522 exit 0.093522 bar 2026-12-17T17:00:00Z net -1.014R
+2026-12-17T18:02:00Z,*,scan,,,,v1.1 universe=201 regime=BTC_UP signals=0 armed=0 open=23 pending=3 equity=9145.07 closed=477

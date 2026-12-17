@@ -12584,3 +12584,18 @@ Why     mom rank 0.71 | liq rank 19 | BTC_UP
 SHORT_TAIL, grade A
 Entry <code>1.403</code>  Stop <code>1.4923261</code>  Exit <code>1.4923261</code>
 Loss  <b>-0.75R net</b> ≈ 0.09% of equity
+===== 2026-12-17 18:03:57 UTC
+🛑 <b>STOPPED — ATHUSDT SHORT</b>
+SHORT_TAIL, grade A
+Entry <code>0.002733</code>  Stop <code>0.0027678445</code>  Exit <code>0.0027678445</code>
+Loss  <b>-0.15R net</b> ≈ 0.02% of equity
+===== 2026-12-17 18:03:59 UTC
+🛑 <b>STOPPED — AKEUSDT SHORT</b>
+SHORT_TAIL, grade A
+Entry <code>0.00048</code>  Stop <code>0.00058348655</code>  Exit <code>0.00058348655</code>
+Loss  <b>-1.00R net</b> ≈ 0.13% of equity
+===== 2026-12-17 18:04:00 UTC
+🛑 <b>STOPPED — USELESSUSDT SHORT</b>
+XREV_SHORT, grade C
+Entry <code>0.08502</code>  Stop <code>0.093522</code>  Exit <code>0.093522</code>
+Loss  <b>-1.01R net</b> ≈ 0.04% of equity
