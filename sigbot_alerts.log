@@ -12579,3 +12579,8 @@ Risk    0.12% of equity if stopped
 Valid until <b>2026-12-18 14:02</b>
 Why     mom rank 0.71 | liq rank 19 | BTC_UP
 <i>No position yet — waiting for the fill.</i>
+===== 2026-12-17 17:04:12 UTC
+🛑 <b>STOPPED — ICPUSDT SHORT</b>
+SHORT_TAIL, grade A
+Entry <code>1.403</code>  Stop <code>1.4923261</code>  Exit <code>1.4923261</code>
+Loss  <b>-0.75R net</b> ≈ 0.09% of equity
