@@ -12470,3 +12470,30 @@ Risk    0.04% of equity if stopped
 Qty     <code>577.312</code>
 Exit by <b>2026-12-18 10:00</b>
 Why     6h ret +13.9% | liq rank 99 | BTC_DOWN
+===== 2026-12-17 04:03:40 UTC
+<b>🟡 LONG SETUP  HYPEUSDT</b>
+Grade <b>A</b>  (LONG_MAJ)
+Limit   <code>65.33</code>  (post-only retest)
+Stop    <code>61.119713</code>  (6.4% away = 1R)
+Risk    0.12% of equity if stopped
+Valid until <b>2026-12-18 02:02</b>
+Why     mom rank 0.79 | liq rank 6 | BTC_UP
+<i>No position yet — waiting for the fill.</i>
+===== 2026-12-17 04:03:42 UTC
+<b>🟡 LONG SETUP  1000PEPEUSDT</b>
+Grade <b>A</b>  (LONG_MAJ)
+Limit   <code>0.003708</code>  (post-only retest)
+Stop    <code>0.0034929307</code>  (5.8% away = 1R)
+Risk    0.12% of equity if stopped
+Valid until <b>2026-12-18 02:02</b>
+Why     mom rank 0.84 | liq rank 14 | BTC_UP
+<i>No position yet — waiting for the fill.</i>
+===== 2026-12-17 04:03:43 UTC
+<b>🟡 LONG SETUP  ZROUSDT</b>
+Grade <b>A</b>  (LONG_MAJ)
+Limit   <code>0.6585</code>  (post-only retest)
+Stop    <code>0.60185319</code>  (8.6% away = 1R)
+Risk    0.12% of equity if stopped
+Valid until <b>2026-12-18 02:02</b>
+Why     mom rank 0.13 | liq rank 79 | BTC_UP
+<i>No position yet — waiting for the fill.</i>
