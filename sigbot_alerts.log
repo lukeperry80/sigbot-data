@@ -12650,3 +12650,12 @@ Risk    0.12% of equity if stopped
 Qty     <code>684.306</code>
 Exit by <b>2026-12-23 07:00</b>
 Why     mom rank 0.22 | liq rank 68 | BTC_UP
+===== 2026-12-17 23:04:11 UTC
+<b>🟢 LONG FILLED  QNTUSDT</b>
+Grade <b>A</b>  (LONG_MAJ)
+Entry   <code>117.82</code>
+Stop    <code>111.19904</code>  (5.6% away = 1R)
+Risk    0.12% of equity if stopped
+Qty     <code>1.72646</code>
+Exit by <b>2026-12-23 08:00</b>
+Why     mom rank 0.32 | liq rank 65 | BTC_UP
