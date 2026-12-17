@@ -4092,3 +4092,12 @@ ts,symbol,event,direction,module,grade,detail
 2026-12-16T21:02:00Z,*,scan,,,,v1.1 universe=192 regime=BTC_DOWN signals=0 armed=0 open=23 pending=1 equity=9192.92 closed=469
 2026-12-16T22:02:00Z,*,scan,,,,v1.1 universe=191 regime=BTC_DOWN signals=0 armed=0 open=23 pending=1 equity=9192.92 closed=469
 2026-12-16T23:02:01Z,*,scan,,,,v1.1 universe=190 regime=BTC_DOWN signals=0 armed=0 open=23 pending=1 equity=9192.92 closed=469
+2026-12-17T00:02:00Z,JTOUSDT,confirm_failed,SHORT,SHORT_TAIL,A,close 0.1493 >= level 0.1453
+2026-12-17T00:02:00Z,SOMIUSDT,exit_due,SHORT,XREV_SHORT,C,-0.000R gross -0.012R net
+2026-12-17T00:02:00Z,LABUSDT,exit_due,SHORT,XREV_SHORT,C,+0.302R gross +0.290R net
+2026-12-17T00:02:00Z,SENTUSDT,open,SHORT,XREV_SHORT,C,entry 0.026927
+2026-12-17T00:02:00Z,GRVTUSDT,open,SHORT,XREV_SHORT,C,entry 0.1462
+2026-12-17T00:02:00Z,USELESSUSDT,open,SHORT,XREV_SHORT,C,entry 0.08502
+2026-12-17T00:02:00Z,BASEDUSDT,open,SHORT,XREV_SHORT,C,entry 0.05972
+2026-12-17T00:02:00Z,MOVRUSDT,skip_c_cap,SHORT,XREV_SHORT,C,5 C-grade already open
+2026-12-17T00:02:00Z,*,scan,,,,v1.1 universe=190 regime=BTC_DOWN signals=6 armed=4 open=25 pending=0 equity=9193.88 closed=471
