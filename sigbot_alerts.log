@@ -12641,3 +12641,12 @@ LONG_MAJ, grade C  |  stop was <code>0.12474081</code>
 Entry <code>0.1471</code>  Mark <code>0.1446</code>
 Result <b>-0.11R gross / -0.13R net</b>
 Close this position now.
+===== 2026-12-17 22:04:13 UTC
+<b>🟢 LONG FILLED  TIAUSDT</b>
+Grade <b>A</b>  (LONG_MAJ)
+Entry   <code>0.2489</code>
+Stop    <code>0.23219579</code>  (6.7% away = 1R)
+Risk    0.12% of equity if stopped
+Qty     <code>684.306</code>
+Exit by <b>2026-12-23 07:00</b>
+Why     mom rank 0.22 | liq rank 68 | BTC_UP
