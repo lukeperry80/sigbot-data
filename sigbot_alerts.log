@@ -12551,3 +12551,13 @@ Risk    0.12% of equity if stopped
 Qty     <code>310.429</code>
 Exit by <b>2026-12-22 19:00</b>
 Why     mom rank 1.00 | liq rank 17 | BTC_UP
+===== 2026-12-17 15:03:28 UTC
+🛑 <b>STOPPED — CRVUSDT SHORT</b>
+SHORT_TAIL, grade A
+Entry <code>0.1166</code>  Stop <code>0.13024932</code>  Exit <code>0.13024932</code>
+Loss  <b>-1.01R net</b> ≈ 0.13% of equity
+===== 2026-12-17 15:03:29 UTC
+🛑 <b>STOPPED — PENGUUSDT SHORT</b>
+SHORT_TAIL, grade A
+Entry <code>0.002991</code>  Stop <code>0.0032823713</code>  Exit <code>0.0032823713</code>
+Loss  <b>-1.01R net</b> ≈ 0.13% of equity
