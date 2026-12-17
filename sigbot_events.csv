@@ -4115,3 +4115,5 @@ ts,symbol,event,direction,module,grade,detail
 2026-12-17T05:02:00Z,*,scan,,,,v1.1 universe=192 regime=BTC_DOWN signals=0 armed=0 open=25 pending=3 equity=9193.88 closed=471
 2026-12-17T06:02:00Z,ZROUSDT,fill,LONG,LONG_MAJ,A,entry 0.6585 level 0.6585 bar 2026-12-17T05:00:00Z
 2026-12-17T06:02:00Z,*,scan,,,,v1.1 universe=193 regime=BTC_UP signals=0 armed=0 open=26 pending=2 equity=9193.88 closed=471
+2026-12-17T07:02:00Z,HYPEUSDT,fill,LONG,LONG_MAJ,A,entry 65.33 level 65.33 bar 2026-12-17T06:00:00Z
+2026-12-17T07:02:00Z,*,scan,,,,v1.1 universe=193 regime=BTC_UP signals=0 armed=0 open=27 pending=1 equity=9193.88 closed=471
