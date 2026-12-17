@@ -4117,3 +4117,9 @@ ts,symbol,event,direction,module,grade,detail
 2026-12-17T06:02:00Z,*,scan,,,,v1.1 universe=193 regime=BTC_UP signals=0 armed=0 open=26 pending=2 equity=9193.88 closed=471
 2026-12-17T07:02:00Z,HYPEUSDT,fill,LONG,LONG_MAJ,A,entry 65.33 level 65.33 bar 2026-12-17T06:00:00Z
 2026-12-17T07:02:00Z,*,scan,,,,v1.1 universe=193 regime=BTC_UP signals=0 armed=0 open=27 pending=1 equity=9193.88 closed=471
+2026-12-17T08:02:00Z,INITUSDT,setup,LONG,LONG_MAJ,A,limit level 0.19619
+2026-12-17T08:02:00Z,AAVEUSDT,setup,LONG,LONG_MAJ,A,limit level 91.44
+2026-12-17T08:02:00Z,OPUSDT,skip_cap,LONG,LONG_MAJ,A,
+2026-12-17T08:02:00Z,LINKUSDT,skip_cap,LONG,LONG_MAJ,C,
+2026-12-17T08:02:00Z,AVAXUSDT,skip_cap,LONG,LONG_MAJ,C,
+2026-12-17T08:02:00Z,*,scan,,,,v1.1 universe=193 regime=BTC_UP signals=5 armed=2 open=27 pending=3 equity=9193.88 closed=471
