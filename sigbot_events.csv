@@ -4102,3 +4102,4 @@ ts,symbol,event,direction,module,grade,detail
 2026-12-17T00:02:00Z,MOVRUSDT,skip_c_cap,SHORT,XREV_SHORT,C,5 C-grade already open
 2026-12-17T00:02:00Z,*,scan,,,,v1.1 universe=190 regime=BTC_DOWN signals=6 armed=4 open=25 pending=0 equity=9193.88 closed=471
 2026-12-17T01:02:00Z,*,scan,,,,v1.1 universe=190 regime=BTC_DOWN signals=0 armed=0 open=25 pending=0 equity=9193.88 closed=471
+2026-12-17T02:02:00Z,*,scan,,,,v1.1 universe=190 regime=BTC_UP signals=0 armed=0 open=25 pending=0 equity=9193.88 closed=471
