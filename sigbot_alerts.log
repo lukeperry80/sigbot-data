@@ -12635,3 +12635,9 @@ Risk    0.12% of equity if stopped
 Valid until <b>2026-12-18 18:02</b>
 Why     mom rank 0.22 | liq rank 68 | BTC_UP
 <i>No position yet — waiting for the fill.</i>
+===== 2026-12-17 21:04:13 UTC
+⏰ <b>EXIT NOW — PONSUSDT LONG</b>
+LONG_MAJ, grade C  |  stop was <code>0.12474081</code>
+Entry <code>0.1471</code>  Mark <code>0.1446</code>
+Result <b>-0.11R gross / -0.13R net</b>
+Close this position now.
