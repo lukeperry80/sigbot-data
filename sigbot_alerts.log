@@ -12659,3 +12659,66 @@ Risk    0.12% of equity if stopped
 Qty     <code>1.72646</code>
 Exit by <b>2026-12-23 08:00</b>
 Why     mom rank 0.32 | liq rank 65 | BTC_UP
+===== 2026-12-18 00:04:22 UTC
+<b>🟢 LONG FILLED  MONUSDT</b>
+Grade <b>A</b>  (LONG_MAJ)
+Entry   <code>0.00803</code>
+Stop    <code>0.0072626994</code>  (9.6% away = 1R)
+Risk    0.12% of equity if stopped
+Qty     <code>14897.4</code>
+Exit by <b>2026-12-23 09:00</b>
+Why     mom rank 0.65 | liq rank 62 | BTC_UP
+===== 2026-12-18 00:04:23 UTC
+⏰ <b>EXIT NOW — SENTUSDT SHORT</b>
+XREV_SHORT, grade C  |  stop was <code>0.0296197</code>
+Entry <code>0.026927</code>  Mark <code>0.027348</code>
+Result <b>-0.16R gross / -0.17R net</b>
+Close this position now.
+===== 2026-12-18 00:04:24 UTC
+⏰ <b>EXIT NOW — GRVTUSDT SHORT</b>
+XREV_SHORT, grade C  |  stop was <code>0.14453</code>
+Entry <code>0.1462</code>  Mark <code>0.1286</code>
+Result <b>+1.20R gross / +1.19R net</b>
+Close this position now.
+===== 2026-12-18 00:04:26 UTC
+⏰ <b>EXIT NOW — BASEDUSDT SHORT</b>
+XREV_SHORT, grade C  |  stop was <code>0.062158</code>
+Entry <code>0.05972</code>  Mark <code>0.05551</code>
+Result <b>+0.70R gross / +0.69R net</b>
+Close this position now.
+===== 2026-12-18 00:04:27 UTC
+<b>🔴 SHORT FILLED  MMTUSDT</b>
+Grade <b>C</b>  (XREV_SHORT)
+Entry   <code>0.1351</code>
+Stop    <code>0.14861</code>  (10.0% away = 1R)
+Risk    0.04% of equity if stopped
+Qty     <code>253.994</code>
+Exit by <b>2026-12-19 10:00</b>
+Why     6h ret +6.2% | liq rank 107 | BTC_UP
+===== 2026-12-18 00:04:28 UTC
+<b>🔴 SHORT FILLED  SKYUSDT</b>
+Grade <b>C</b>  (XREV_SHORT)
+Entry   <code>0.0474</code>
+Stop    <code>0.05214</code>  (10.0% away = 1R)
+Risk    0.04% of equity if stopped
+Qty     <code>723.937</code>
+Exit by <b>2026-12-19 10:00</b>
+Why     6h ret +7.9% | liq rank 197 | BTC_UP
+===== 2026-12-18 00:04:29 UTC
+<b>🔴 SHORT FILLED  CAPUSDT</b>
+Grade <b>C</b>  (XREV_SHORT)
+Entry   <code>0.09226</code>
+Stop    <code>0.101486</code>  (10.0% away = 1R)
+Risk    0.04% of equity if stopped
+Qty     <code>371.934</code>
+Exit by <b>2026-12-19 10:00</b>
+Why     6h ret +5.5% | liq rank 60 | BTC_UP
+===== 2026-12-18 00:04:30 UTC
+<b>🔴 SHORT FILLED  BLESSUSDT</b>
+Grade <b>C</b>  (XREV_SHORT)
+Entry   <code>0.009147</code>
+Stop    <code>0.0100617</code>  (10.0% away = 1R)
+Risk    0.04% of equity if stopped
+Qty     <code>3751.46</code>
+Exit by <b>2026-12-19 10:00</b>
+Why     6h ret +20.6% | liq rank 83 | BTC_UP

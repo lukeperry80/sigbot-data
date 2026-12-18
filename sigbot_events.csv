@@ -4185,3 +4185,12 @@ ts,symbol,event,direction,module,grade,detail
 2026-12-17T22:02:00Z,*,scan,,,,v1.1 universe=203 regime=BTC_UP signals=0 armed=0 open=23 pending=5 equity=9144.64 closed=478
 2026-12-17T23:02:00Z,QNTUSDT,fill,LONG,LONG_MAJ,A,entry 117.82 level 117.82 bar 2026-12-17T22:00:00Z
 2026-12-17T23:02:00Z,*,scan,,,,v1.1 universe=204 regime=BTC_UP signals=0 armed=0 open=24 pending=4 equity=9144.64 closed=478
+2026-12-18T00:02:00Z,MONUSDT,fill,LONG,LONG_MAJ,A,entry 0.00803 level 0.00803 bar 2026-12-17T23:00:00Z
+2026-12-18T00:02:00Z,SENTUSDT,exit_due,SHORT,XREV_SHORT,C,-0.156R gross -0.168R net
+2026-12-18T00:02:00Z,GRVTUSDT,exit_due,SHORT,XREV_SHORT,C,+1.204R gross +1.193R net
+2026-12-18T00:02:00Z,BASEDUSDT,exit_due,SHORT,XREV_SHORT,C,+0.705R gross +0.693R net
+2026-12-18T00:02:00Z,MMTUSDT,open,SHORT,XREV_SHORT,C,entry 0.1351
+2026-12-18T00:02:00Z,SKYUSDT,open,SHORT,XREV_SHORT,C,entry 0.0474
+2026-12-18T00:02:00Z,CAPUSDT,open,SHORT,XREV_SHORT,C,entry 0.09226
+2026-12-18T00:02:00Z,BLESSUSDT,open,SHORT,XREV_SHORT,C,entry 0.009147
+2026-12-18T00:02:00Z,*,scan,,,,v1.1 universe=205 regime=BTC_UP signals=4 armed=4 open=26 pending=3 equity=9150.56 closed=481
