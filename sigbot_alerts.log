@@ -12732,3 +12732,8 @@ Loss  <b>-1.02R net</b> ≈ 0.04% of equity
 SHORT_TAIL, grade A
 Entry <code>0.1677</code>  Stop <code>0.18611965</code>  Exit <code>0.18611965</code>
 Loss  <b>-1.01R net</b> ≈ 0.13% of equity
+===== 2026-12-18 13:04:23 UTC
+🛑 <b>STOPPED — CAPUSDT SHORT</b>
+XREV_SHORT, grade C
+Entry <code>0.09226</code>  Stop <code>0.101486</code>  Exit <code>0.101486</code>
+Loss  <b>-1.01R net</b> ≈ 0.04% of equity

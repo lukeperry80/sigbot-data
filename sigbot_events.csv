@@ -4211,3 +4211,5 @@ ts,symbol,event,direction,module,grade,detail
 2026-12-18T10:02:00Z,*,scan,,,,v1.1 universe=202 regime=BTC_DOWN signals=0 armed=0 open=24 pending=0 equity=9135.45 closed=483
 2026-12-18T11:02:00Z,*,scan,,,,v1.1 universe=203 regime=BTC_DOWN signals=0 armed=0 open=24 pending=0 equity=9135.45 closed=483
 2026-12-18T12:02:00Z,*,scan,,,,v1.1 universe=203 regime=BTC_DOWN signals=1 armed=0 open=24 pending=0 equity=9135.45 closed=483
+2026-12-18T13:02:00Z,CAPUSDT,stop,SHORT,XREV_SHORT,C,stop 0.101486 exit 0.101486 bar 2026-12-18T12:00:00Z net -1.014R
+2026-12-18T13:02:00Z,*,scan,,,,v1.1 universe=203 regime=BTC_DOWN signals=0 armed=0 open=23 pending=0 equity=9131.97 closed=484
