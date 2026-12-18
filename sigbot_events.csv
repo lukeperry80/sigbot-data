@@ -4206,3 +4206,5 @@ ts,symbol,event,direction,module,grade,detail
 2026-12-18T06:02:00Z,*,scan,,,,v1.1 universe=205 regime=BTC_DOWN signals=0 armed=0 open=24 pending=1 equity=9135.45 closed=483
 2026-12-18T07:02:00Z,*,scan,,,,v1.1 universe=204 regime=BTC_DOWN signals=0 armed=0 open=24 pending=1 equity=9135.45 closed=483
 2026-12-18T08:02:00Z,*,scan,,,,v1.1 universe=204 regime=BTC_DOWN signals=1 armed=0 open=24 pending=1 equity=9135.45 closed=483
+2026-12-18T09:02:00Z,AKEUSDT,expired,LONG,LONG_MAJ,A,level 0.000522
+2026-12-18T09:02:00Z,*,scan,,,,v1.1 universe=203 regime=BTC_DOWN signals=0 armed=0 open=24 pending=0 equity=9135.45 closed=483
