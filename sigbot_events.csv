@@ -4200,3 +4200,6 @@ ts,symbol,event,direction,module,grade,detail
 2026-12-18T03:02:00Z,*,scan,,,,v1.1 universe=207 regime=BTC_DOWN signals=0 armed=0 open=25 pending=3 equity=9147.08 closed=482
 2026-12-18T04:02:00Z,STXUSDT,stop,SHORT,SHORT_TAIL,A,stop 0.18611965 exit 0.18611965 bar 2026-12-18T03:00:00Z net -1.012R
 2026-12-18T04:02:00Z,*,scan,,,,v1.1 universe=206 regime=BTC_DOWN signals=0 armed=0 open=24 pending=3 equity=9135.45 closed=483
+2026-12-18T05:02:00Z,ENAUSDT,expired,LONG,LONG_MAJ,A,level 0.11372
+2026-12-18T05:02:00Z,WLDUSDT,expired,LONG,LONG_MAJ,A,level 0.2113
+2026-12-18T05:02:00Z,*,scan,,,,v1.1 universe=206 regime=BTC_DOWN signals=0 armed=0 open=24 pending=1 equity=9135.45 closed=483
