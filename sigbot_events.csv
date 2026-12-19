@@ -4237,3 +4237,4 @@ ts,symbol,event,direction,module,grade,detail
 2026-12-19T00:02:00Z,VELOUSDT,open,SHORT,XREV_SHORT,C,entry 0.001668
 2026-12-19T00:02:00Z,FILUSDT,open,SHORT,XREV_SHORT,C,entry 0.4668
 2026-12-19T00:02:00Z,*,scan,,,,v1.1 universe=205 regime=BTC_UP signals=15 armed=10 open=22 pending=8 equity=9139.51 closed=487
+2026-12-19T01:02:00Z,*,scan,,,,v1.1 universe=205 regime=BTC_UP signals=0 armed=0 open=22 pending=8 equity=9139.51 closed=487
