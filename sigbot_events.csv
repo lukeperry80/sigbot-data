@@ -4288,3 +4288,4 @@ ts,symbol,event,direction,module,grade,detail
 2026-12-19T08:02:00Z,TAOUSDT,skip_cap,LONG,LONG_MAJ,C,
 2026-12-19T08:02:00Z,BNBUSDT,skip_cap,LONG,LONG_MAJ,C,
 2026-12-19T08:02:00Z,*,scan,,,,v1.1 universe=207 regime=BTC_UP signals=19 armed=2 open=22 pending=8 equity=9112.14 closed=489
+2026-12-19T09:02:00Z,*,scan,,,,v1.1 universe=206 regime=BTC_UP signals=0 armed=0 open=22 pending=8 equity=9112.14 closed=489
