@@ -4271,3 +4271,5 @@ ts,symbol,event,direction,module,grade,detail
 2026-12-19T05:02:00Z,*,scan,,,,v1.1 universe=208 regime=BTC_UP signals=0 armed=0 open=23 pending=7 equity=9139.51 closed=487
 2026-12-19T06:02:00Z,AAVEUSDT,fill,LONG,LONG_MAJ,C,entry 96.14 level 96.14 bar 2026-12-19T05:00:00Z
 2026-12-19T06:02:00Z,*,scan,,,,v1.1 universe=208 regime=BTC_UP signals=0 armed=0 open=24 pending=6 equity=9139.51 closed=487
+2026-12-19T07:02:00Z,NIGHTUSDT,stop,SHORT,SHORT_TAIL,A,stop 0.039438221 exit 0.039438221 bar 2026-12-19T06:00:00Z net -0.997R
+2026-12-19T07:02:00Z,*,scan,,,,v1.1 universe=209 regime=BTC_UP signals=0 armed=0 open=23 pending=6 equity=9128.00 closed=488

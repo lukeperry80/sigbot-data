@@ -12861,3 +12861,8 @@ Risk    0.04% of equity if stopped
 Qty     <code>0.686369</code>
 Exit by <b>2026-12-24 15:00</b>
 Why     mom rank 0.75 | liq rank 23 | BTC_UP
+===== 2026-12-19 07:04:15 UTC
+🛑 <b>STOPPED — NIGHTUSDT SHORT</b>
+SHORT_TAIL, grade A
+Entry <code>0.03442</code>  Stop <code>0.039438221</code>  Exit <code>0.039438221</code>
+Loss  <b>-1.00R net</b> ≈ 0.12% of equity
