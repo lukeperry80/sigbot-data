@@ -12912,3 +12912,57 @@ Why     mom rank 0.37 | liq rank 4 | BTC_UP
 XREV_SHORT, grade C
 Entry <code>0.001668</code>  Stop <code>0.0018348</code>  Exit <code>0.0018348</code>
 Loss  <b>-1.02R net</b> ≈ 0.04% of equity
+===== 2026-12-19 16:04:12 UTC
+<b>🟡 LONG SETUP  WLFIUSDT</b>
+Grade <b>A</b>  (LONG_MAJ)
+Limit   <code>0.00722</code>  (post-only retest)
+Stop    <code>0.0067334572</code>  (6.7% away = 1R)
+Risk    0.12% of equity if stopped
+Valid until <b>2026-12-20 14:02</b>
+Why     mom rank 0.22 | liq rank 59 | BTC_UP
+<i>No position yet — waiting for the fill.</i>
+===== 2026-12-19 16:04:13 UTC
+<b>🟡 LONG SETUP  USELESSUSDT</b>
+Grade <b>A</b>  (LONG_MAJ)
+Limit   <code>0.10166</code>  (post-only retest)
+Stop    <code>0.092358421</code>  (9.1% away = 1R)
+Risk    0.12% of equity if stopped
+Valid until <b>2026-12-20 14:02</b>
+Why     mom rank 0.84 | liq rank 71 | BTC_UP
+<i>No position yet — waiting for the fill.</i>
+===== 2026-12-19 16:04:14 UTC
+<b>🟡 LONG SETUP  SKYAI1USDT</b>
+Grade <b>A</b>  (LONG_MAJ)
+Limit   <code>0.07095</code>  (post-only retest)
+Stop    <code>0.062343175</code>  (12.1% away = 1R)
+Risk    0.12% of equity if stopped
+Valid until <b>2026-12-20 14:02</b>
+Why     mom rank 1.00 | liq rank 83 | BTC_UP
+<i>No position yet — waiting for the fill.</i>
+===== 2026-12-19 16:04:15 UTC
+<b>🟡 LONG SETUP  AEROUSDT</b>
+Grade <b>A</b>  (LONG_MAJ)
+Limit   <code>0.3988</code>  (post-only retest)
+Stop    <code>0.37658956</code>  (5.6% away = 1R)
+Risk    0.12% of equity if stopped
+Valid until <b>2026-12-20 14:02</b>
+Why     mom rank 0.81 | liq rank 91 | BTC_UP
+<i>No position yet — waiting for the fill.</i>
+===== 2026-12-19 16:04:16 UTC
+<b>🟡 LONG SETUP  TAOUSDT</b>
+Grade <b>C</b>  (LONG_MAJ)
+Limit   <code>181.25</code>  (post-only retest)
+Stop    <code>170.8572</code>  (5.7% away = 1R)
+Risk    0.04% of equity if stopped
+Valid until <b>2026-12-20 14:02</b>
+Why     mom rank 0.73 | liq rank 26 | BTC_UP
+<i>No position yet — waiting for the fill.</i>
+===== 2026-12-19 16:04:17 UTC
+<b>🟡 LONG SETUP  XMRUSDT</b>
+Grade <b>C</b>  (LONG_MAJ)
+Limit   <code>372.76</code>  (post-only retest)
+Stop    <code>345.54545</code>  (7.3% away = 1R)
+Risk    0.04% of equity if stopped
+Valid until <b>2026-12-20 14:02</b>
+Why     mom rank 0.89 | liq rank 33 | BTC_UP
+<i>No position yet — waiting for the fill.</i>
