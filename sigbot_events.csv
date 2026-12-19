@@ -4327,3 +4327,4 @@ ts,symbol,event,direction,module,grade,detail
 2026-12-19T20:02:00Z,*,scan,,,,v1.1 universe=208 regime=BTC_UP signals=2 armed=0 open=28 pending=1 equity=9108.65 closed=490
 2026-12-19T21:02:00Z,*,scan,,,,v1.1 universe=208 regime=BTC_UP signals=0 armed=0 open=28 pending=1 equity=9108.65 closed=490
 2026-12-19T22:02:00Z,*,scan,,,,v1.1 universe=208 regime=BTC_UP signals=0 armed=0 open=28 pending=1 equity=9108.65 closed=490
+2026-12-19T23:02:00Z,*,scan,,,,v1.1 universe=207 regime=BTC_UP signals=0 armed=0 open=28 pending=1 equity=9108.65 closed=490
