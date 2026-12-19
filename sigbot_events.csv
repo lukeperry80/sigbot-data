@@ -4225,3 +4225,15 @@ ts,symbol,event,direction,module,grade,detail
 2026-12-18T21:02:00Z,*,scan,,,,v1.1 universe=204 regime=BTC_DOWN signals=0 armed=0 open=21 pending=0 equity=9138.46 closed=486
 2026-12-18T22:02:00Z,*,scan,,,,v1.1 universe=205 regime=BTC_UP signals=0 armed=0 open=21 pending=0 equity=9138.46 closed=486
 2026-12-18T23:02:00Z,*,scan,,,,v1.1 universe=205 regime=BTC_DOWN signals=0 armed=0 open=21 pending=0 equity=9138.46 closed=486
+2026-12-19T00:02:00Z,SKYUSDT,exit_due,SHORT,XREV_SHORT,C,+0.319R gross +0.307R net
+2026-12-19T00:02:00Z,ETHUSDT,setup,LONG,LONG_MAJ,A,limit level 1511.57
+2026-12-19T00:02:00Z,ENAUSDT,setup,LONG,LONG_MAJ,A,limit level 0.12
+2026-12-19T00:02:00Z,ETCUSDT,setup,LONG,LONG_MAJ,A,limit level 4.817
+2026-12-19T00:02:00Z,AEROUSDT,setup,LONG,LONG_MAJ,A,limit level 0.3644
+2026-12-19T00:02:00Z,VIRTUALUSDT,setup,LONG,LONG_MAJ,A,limit level 0.2956
+2026-12-19T00:02:00Z,ASTERUSDT,setup,LONG,LONG_MAJ,A,limit level 0.4046
+2026-12-19T00:02:00Z,AAVEUSDT,setup,LONG,LONG_MAJ,C,limit level 96.14
+2026-12-19T00:02:00Z,UNIUSDT,setup,LONG,LONG_MAJ,C,limit level 4.238
+2026-12-19T00:02:00Z,VELOUSDT,open,SHORT,XREV_SHORT,C,entry 0.001668
+2026-12-19T00:02:00Z,FILUSDT,open,SHORT,XREV_SHORT,C,entry 0.4668
+2026-12-19T00:02:00Z,*,scan,,,,v1.1 universe=205 regime=BTC_UP signals=15 armed=10 open=22 pending=8 equity=9139.51 closed=487
