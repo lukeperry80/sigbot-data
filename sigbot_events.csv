@@ -4316,3 +4316,4 @@ ts,symbol,event,direction,module,grade,detail
 2026-12-19T16:02:00Z,TAOUSDT,setup,LONG,LONG_MAJ,C,limit level 181.25
 2026-12-19T16:02:00Z,XMRUSDT,setup,LONG,LONG_MAJ,C,limit level 372.76
 2026-12-19T16:02:00Z,*,scan,,,,v1.1 universe=207 regime=BTC_UP signals=7 armed=6 open=23 pending=6 equity=9108.65 closed=490
+2026-12-19T17:02:00Z,*,scan,,,,v1.1 universe=207 regime=BTC_UP signals=0 armed=0 open=23 pending=6 equity=9108.65 closed=490
