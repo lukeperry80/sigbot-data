@@ -4299,3 +4299,10 @@ ts,symbol,event,direction,module,grade,detail
 2026-12-19T12:02:00Z,SKYAI1USDT,skip_cap,LONG,LONG_MAJ,A,
 2026-12-19T12:02:00Z,TAOUSDT,skip_cap,LONG,LONG_MAJ,C,
 2026-12-19T12:02:00Z,*,scan,,,,v1.1 universe=206 regime=BTC_UP signals=6 armed=0 open=24 pending=6 equity=9112.14 closed=489
+2026-12-19T13:02:00Z,ETHUSDT,expired,LONG,LONG_MAJ,A,level 1511.57
+2026-12-19T13:02:00Z,ETCUSDT,expired,LONG,LONG_MAJ,A,level 4.817
+2026-12-19T13:02:00Z,AEROUSDT,expired,LONG,LONG_MAJ,A,level 0.3644
+2026-12-19T13:02:00Z,VIRTUALUSDT,expired,LONG,LONG_MAJ,A,level 0.2956
+2026-12-19T13:02:00Z,ASTERUSDT,expired,LONG,LONG_MAJ,A,level 0.4046
+2026-12-19T13:02:00Z,UNIUSDT,expired,LONG,LONG_MAJ,C,level 4.238
+2026-12-19T13:02:00Z,*,scan,,,,v1.1 universe=206 regime=BTC_UP signals=0 armed=0 open=24 pending=0 equity=9112.14 closed=489
