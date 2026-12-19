@@ -4306,3 +4306,5 @@ ts,symbol,event,direction,module,grade,detail
 2026-12-19T13:02:00Z,ASTERUSDT,expired,LONG,LONG_MAJ,A,level 0.4046
 2026-12-19T13:02:00Z,UNIUSDT,expired,LONG,LONG_MAJ,C,level 4.238
 2026-12-19T13:02:00Z,*,scan,,,,v1.1 universe=206 regime=BTC_UP signals=0 armed=0 open=24 pending=0 equity=9112.14 closed=489
+2026-12-19T14:02:00Z,VELOUSDT,stop,SHORT,XREV_SHORT,C,stop 0.0018348 exit 0.0018348 bar 2026-12-19T13:00:00Z net -1.018R
+2026-12-19T14:02:00Z,*,scan,,,,v1.1 universe=207 regime=BTC_UP signals=0 armed=0 open=23 pending=0 equity=9108.65 closed=490

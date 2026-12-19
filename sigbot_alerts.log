@@ -12907,3 +12907,8 @@ Risk    0.12% of equity if stopped
 Qty     <code>345.511</code>
 Exit by <b>2026-12-24 20:00</b>
 Why     mom rank 0.37 | liq rank 4 | BTC_UP
+===== 2026-12-19 14:04:10 UTC
+🛑 <b>STOPPED — VELOUSDT SHORT</b>
+XREV_SHORT, grade C
+Entry <code>0.001668</code>  Stop <code>0.0018348</code>  Exit <code>0.0018348</code>
+Loss  <b>-1.02R net</b> ≈ 0.04% of equity
