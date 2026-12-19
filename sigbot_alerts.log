@@ -12866,3 +12866,26 @@ Why     mom rank 0.75 | liq rank 23 | BTC_UP
 SHORT_TAIL, grade A
 Entry <code>0.03442</code>  Stop <code>0.039438221</code>  Exit <code>0.039438221</code>
 Loss  <b>-1.00R net</b> ≈ 0.12% of equity
+===== 2026-12-19 08:04:11 UTC
+🛑 <b>STOPPED — ERAUSDT SHORT</b>
+SHORT_TAIL, grade A
+Entry <code>0.04443</code>  Stop <code>0.049158546</code>  Exit <code>0.049158546</code>
+Loss  <b>-1.38R net</b> ≈ 0.17% of equity
+===== 2026-12-19 08:04:12 UTC
+<b>🟡 LONG SETUP  SOLUSDT</b>
+Grade <b>A</b>  (LONG_MAJ)
+Limit   <code>60.07</code>  (post-only retest)
+Stop    <code>57.145342</code>  (4.9% away = 1R)
+Risk    0.12% of equity if stopped
+Valid until <b>2026-12-20 06:02</b>
+Why     mom rank 0.31 | liq rank 3 | BTC_UP
+<i>No position yet — waiting for the fill.</i>
+===== 2026-12-19 08:04:13 UTC
+<b>🟡 LONG SETUP  XRPUSDT</b>
+Grade <b>A</b>  (LONG_MAJ)
+Limit   <code>0.7947</code>  (post-only retest)
+Stop    <code>0.76173388</code>  (4.1% away = 1R)
+Risk    0.12% of equity if stopped
+Valid until <b>2026-12-20 06:02</b>
+Why     mom rank 0.37 | liq rank 4 | BTC_UP
+<i>No position yet — waiting for the fill.</i>
