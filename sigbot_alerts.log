@@ -13002,3 +13002,12 @@ Risk    0.04% of equity if stopped
 Qty     <code>0.328664</code>
 Exit by <b>2026-12-25 03:00</b>
 Why     mom rank 0.73 | liq rank 26 | BTC_UP
+===== 2026-12-19 19:04:09 UTC
+<b>🟢 LONG FILLED  XMRUSDT</b>
+Grade <b>C</b>  (LONG_MAJ)
+Entry   <code>372.76</code>
+Stop    <code>345.54545</code>  (7.3% away = 1R)
+Risk    0.04% of equity if stopped
+Qty     <code>0.125512</code>
+Exit by <b>2026-12-25 04:00</b>
+Why     mom rank 0.89 | liq rank 33 | BTC_UP
