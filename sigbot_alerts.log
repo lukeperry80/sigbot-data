@@ -12966,3 +12966,39 @@ Risk    0.04% of equity if stopped
 Valid until <b>2026-12-20 14:02</b>
 Why     mom rank 0.89 | liq rank 33 | BTC_UP
 <i>No position yet — waiting for the fill.</i>
+===== 2026-12-19 18:04:12 UTC
+<b>🟢 LONG FILLED  WLFIUSDT</b>
+Grade <b>A</b>  (LONG_MAJ)
+Entry   <code>0.00722</code>
+Stop    <code>0.0067334572</code>  (6.7% away = 1R)
+Risk    0.12% of equity if stopped
+Qty     <code>23401.5</code>
+Exit by <b>2026-12-25 03:00</b>
+Why     mom rank 0.22 | liq rank 59 | BTC_UP
+===== 2026-12-19 18:04:13 UTC
+<b>🟢 LONG FILLED  SKYAI1USDT</b>
+Grade <b>A</b>  (LONG_MAJ)
+Entry   <code>0.07095</code>
+Stop    <code>0.062343175</code>  (12.1% away = 1R)
+Risk    0.12% of equity if stopped
+Qty     <code>1322.88</code>
+Exit by <b>2026-12-25 03:00</b>
+Why     mom rank 1.00 | liq rank 83 | BTC_UP
+===== 2026-12-19 18:04:14 UTC
+<b>🟢 LONG FILLED  AEROUSDT</b>
+Grade <b>A</b>  (LONG_MAJ)
+Entry   <code>0.3988</code>
+Stop    <code>0.37658956</code>  (5.6% away = 1R)
+Risk    0.12% of equity if stopped
+Qty     <code>512.633</code>
+Exit by <b>2026-12-25 03:00</b>
+Why     mom rank 0.81 | liq rank 91 | BTC_UP
+===== 2026-12-19 18:04:15 UTC
+<b>🟢 LONG FILLED  TAOUSDT</b>
+Grade <b>C</b>  (LONG_MAJ)
+Entry   <code>181.25</code>
+Stop    <code>170.8572</code>  (5.7% away = 1R)
+Risk    0.04% of equity if stopped
+Qty     <code>0.328664</code>
+Exit by <b>2026-12-25 03:00</b>
+Why     mom rank 0.73 | liq rank 26 | BTC_UP

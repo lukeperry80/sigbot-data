@@ -4317,3 +4317,8 @@ ts,symbol,event,direction,module,grade,detail
 2026-12-19T16:02:00Z,XMRUSDT,setup,LONG,LONG_MAJ,C,limit level 372.76
 2026-12-19T16:02:00Z,*,scan,,,,v1.1 universe=207 regime=BTC_UP signals=7 armed=6 open=23 pending=6 equity=9108.65 closed=490
 2026-12-19T17:02:00Z,*,scan,,,,v1.1 universe=207 regime=BTC_UP signals=0 armed=0 open=23 pending=6 equity=9108.65 closed=490
+2026-12-19T18:02:00Z,WLFIUSDT,fill,LONG,LONG_MAJ,A,entry 0.00722 level 0.00722 bar 2026-12-19T17:00:00Z
+2026-12-19T18:02:00Z,SKYAI1USDT,fill,LONG,LONG_MAJ,A,entry 0.07095 level 0.07095 bar 2026-12-19T17:00:00Z
+2026-12-19T18:02:00Z,AEROUSDT,fill,LONG,LONG_MAJ,A,entry 0.3988 level 0.3988 bar 2026-12-19T17:00:00Z
+2026-12-19T18:02:00Z,TAOUSDT,fill,LONG,LONG_MAJ,C,entry 181.25 level 181.25 bar 2026-12-19T17:00:00Z
+2026-12-19T18:02:00Z,*,scan,,,,v1.1 universe=208 regime=BTC_UP signals=0 armed=0 open=27 pending=2 equity=9108.65 closed=490
