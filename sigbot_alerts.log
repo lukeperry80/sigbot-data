@@ -13081,3 +13081,21 @@ Risk    0.12% of equity if stopped
 Valid until <b>2026-12-21 02:00</b>
 Why     mom rank 0.17 | liq rank 198 | BTC_DOWN
 <i>No position yet — waiting for the fill.</i>
+===== 2026-12-20 12:04:11 UTC
+<b>🔴 SHORT FILLED  ACTUSDT</b>
+Grade <b>A</b>  (SHORT_TAIL)
+Entry   <code>0.007413</code>
+Stop    <code>0.0081693593</code>  (10.2% away = 1R)
+Risk    0.12% of equity if stopped
+Qty     <code>15016.5</code>
+Exit by <b>2026-12-30 22:00</b>
+Why     mom rank 0.04 | liq rank 136 | BTC_DOWN
+===== 2026-12-20 12:04:13 UTC
+<b>🟡 SHORT SETUP  AKEUSDT</b>
+Grade <b>A</b>  (SHORT_TAIL)
+Level   <code>0.000451</code>  (needs 4h close confirm)
+Stop    <code>0.00053401958</code>  (18.4% away = 1R)
+Risk    0.12% of equity if stopped
+Valid until <b>2026-12-21 06:00</b>
+Why     mom rank 0.12 | liq rank 53 | BTC_DOWN
+<i>No position yet — waiting for the fill.</i>
