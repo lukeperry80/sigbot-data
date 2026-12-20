@@ -13035,3 +13035,12 @@ Risk    0.04% of equity if stopped
 Valid until <b>2026-12-20 22:02</b>
 Why     mom rank 0.69 | liq rank 30 | BTC_UP
 <i>No position yet — waiting for the fill.</i>
+===== 2026-12-20 02:04:17 UTC
+<b>🟢 LONG FILLED  UNIUSDT</b>
+Grade <b>C</b>  (LONG_MAJ)
+Entry   <code>4.512</code>
+Stop    <code>4.2838602</code>  (5.1% away = 1R)
+Risk    0.04% of equity if stopped
+Qty     <code>14.9732</code>
+Exit by <b>2026-12-25 11:00</b>
+Why     mom rank 0.69 | liq rank 30 | BTC_UP
