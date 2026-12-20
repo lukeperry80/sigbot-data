@@ -4350,3 +4350,4 @@ ts,symbol,event,direction,module,grade,detail
 2026-12-20T08:02:00Z,*,scan,,,,v1.1 universe=205 regime=BTC_DOWN signals=3 armed=2 open=26 pending=4 equity=9086.29 closed=493
 2026-12-20T09:02:00Z,*,scan,,,,v1.1 universe=205 regime=BTC_DOWN signals=0 armed=0 open=26 pending=4 equity=9086.29 closed=493
 2026-12-20T10:02:00Z,*,scan,,,,v1.1 universe=205 regime=BTC_DOWN signals=0 armed=0 open=26 pending=4 equity=9086.29 closed=493
+2026-12-20T11:02:00Z,*,scan,,,,v1.1 universe=204 regime=BTC_DOWN signals=0 armed=0 open=26 pending=4 equity=9086.29 closed=493
