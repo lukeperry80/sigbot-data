@@ -13104,3 +13104,30 @@ Why     mom rank 0.12 | liq rank 53 | BTC_DOWN
 LONG_MAJ, grade C
 Entry <code>181.25</code>  Stop <code>170.8572</code>  Exit <code>170.8572</code>
 Loss  <b>-1.02R net</b> ≈ 0.04% of equity
+===== 2026-12-20 16:04:13 UTC
+<b>🔴 SHORT FILLED  SOONUSDT</b>
+Grade <b>A</b>  (SHORT_TAIL)
+Entry   <code>0.1997</code>
+Stop    <code>0.22635045</code>  (13.3% away = 1R)
+Risk    0.12% of equity if stopped
+Qty     <code>426.015</code>
+Exit by <b>2026-12-31 02:00</b>
+Why     mom rank 0.17 | liq rank 198 | BTC_DOWN
+===== 2026-12-20 16:04:15 UTC
+<b>🟡 SHORT SETUP  EULUSDT</b>
+Grade <b>A</b>  (SHORT_TAIL)
+Level   <code>0.6914</code>  (needs 4h close confirm)
+Stop    <code>0.72482639</code>  (4.8% away = 1R)
+Risk    0.12% of equity if stopped
+Valid until <b>2026-12-21 10:00</b>
+Why     mom rank 0.15 | liq rank 133 | BTC_DOWN
+<i>No position yet — waiting for the fill.</i>
+===== 2026-12-20 16:04:16 UTC
+<b>🟡 SHORT SETUP  ARIAUSDT</b>
+Grade <b>A</b>  (SHORT_TAIL)
+Level   <code>0.16066</code>  (needs 4h close confirm)
+Stop    <code>0.17406355</code>  (8.3% away = 1R)
+Risk    0.12% of equity if stopped
+Valid until <b>2026-12-21 10:00</b>
+Why     mom rank 0.08 | liq rank 155 | BTC_DOWN
+<i>No position yet — waiting for the fill.</i>
