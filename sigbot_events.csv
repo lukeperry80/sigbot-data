@@ -4337,3 +4337,6 @@ ts,symbol,event,direction,module,grade,detail
 2026-12-20T02:02:00Z,UNIUSDT,fill,LONG,LONG_MAJ,C,entry 4.512 level 4.512 bar 2026-12-20T01:00:00Z
 2026-12-20T02:02:00Z,*,scan,,,,v1.1 universe=205 regime=BTC_DOWN signals=0 armed=0 open=28 pending=2 equity=9109.32 closed=491
 2026-12-20T03:02:00Z,*,scan,,,,v1.1 universe=205 regime=BTC_DOWN signals=0 armed=0 open=28 pending=2 equity=9109.32 closed=491
+2026-12-20T04:02:00Z,JCTUSDT,stop,SHORT,SHORT_TAIL,A,stop 0.00091624818 exit 0.00091624818 bar 2026-12-20T03:00:00Z net -0.998R
+2026-12-20T04:02:00Z,ACTUSDT,setup,SHORT,SHORT_TAIL,A,confirm level 0.007565
+2026-12-20T04:02:00Z,*,scan,,,,v1.1 universe=204 regime=BTC_DOWN signals=1 armed=1 open=27 pending=3 equity=9097.82 closed=492
