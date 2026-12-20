@@ -4328,3 +4328,8 @@ ts,symbol,event,direction,module,grade,detail
 2026-12-19T21:02:00Z,*,scan,,,,v1.1 universe=208 regime=BTC_UP signals=0 armed=0 open=28 pending=1 equity=9108.65 closed=490
 2026-12-19T22:02:00Z,*,scan,,,,v1.1 universe=208 regime=BTC_UP signals=0 armed=0 open=28 pending=1 equity=9108.65 closed=490
 2026-12-19T23:02:00Z,*,scan,,,,v1.1 universe=207 regime=BTC_UP signals=0 armed=0 open=28 pending=1 equity=9108.65 closed=490
+2026-12-20T00:02:00Z,FILUSDT,exit_due,SHORT,XREV_SHORT,C,+0.208R gross +0.195R net
+2026-12-20T00:02:00Z,BARDUSDT,setup,LONG,LONG_MAJ,A,limit level 0.08381
+2026-12-20T00:02:00Z,UNIUSDT,setup,LONG,LONG_MAJ,C,limit level 4.512
+2026-12-20T00:02:00Z,INJUSDT,skip_cap,LONG,LONG_MAJ,C,
+2026-12-20T00:02:00Z,*,scan,,,,v1.1 universe=207 regime=BTC_UP signals=7 armed=2 open=27 pending=3 equity=9109.32 closed=491
