@@ -1,13 +1,3 @@
-Dec 21 18:04:22 bot1 publish.sh[2755635]: To https://github.com/lukeperry80/sigbot-data.git
-Dec 21 18:04:22 bot1 publish.sh[2755635]:    4153691..0c2b92f  main -> main
-Dec 21 18:04:22 bot1 publish.sh[2755621]: [publish] pushed
-Dec 21 18:04:22 bot1 systemd[1]: sigbot.service: Deactivated successfully.
-Dec 21 18:04:22 bot1 systemd[1]: Finished sigbot.service - Signal bot - hourly scan, paper mode.
-Dec 21 18:04:22 bot1 systemd[1]: sigbot.service: Consumed 5.506s CPU time.
-Dec 21 19:02:00 bot1 systemd[1]: Starting sigbot.service - Signal bot - hourly scan, paper mode...
-Dec 21 19:02:01 bot1 python[2758187]: [sigbot] universe 543 | skipped {'stock': 257, 'ETF': 70, 'commodity': 8, 'forex': 4}
-Dec 21 19:04:19 bot1 python[2758187]: [sigbot] v1.1 205 eligible | regime BTC_DOWN
-Dec 21 19:04:20 bot1 python[2758187]: [sigbot] signals 0 armed 0 open 27 pending 2 equity 9074.36
 Dec 21 19:04:22 bot1 publish.sh[2758310]: To https://github.com/lukeperry80/sigbot-data.git
 Dec 21 19:04:22 bot1 publish.sh[2758310]:    0c2b92f..ddc9284  main -> main
 Dec 21 19:04:22 bot1 publish.sh[2758295]: [publish] pushed
@@ -38,3 +28,13 @@ Dec 21 22:02:00 bot1 systemd[1]: Starting sigbot.service - Signal bot - hourly s
 Dec 21 22:02:01 bot1 python[2763211]: [sigbot] universe 543 | skipped {'stock': 257, 'ETF': 70, 'commodity': 8, 'forex': 4}
 Dec 21 22:04:23 bot1 python[2763211]: [sigbot] v1.1 207 eligible | regime BTC_DOWN
 Dec 21 22:04:24 bot1 python[2763211]: [sigbot] signals 14 armed 1 open 27 pending 3 equity 9074.36
+Dec 21 22:04:26 bot1 publish.sh[2763249]: To https://github.com/lukeperry80/sigbot-data.git
+Dec 21 22:04:26 bot1 publish.sh[2763249]:    ca3cfc6..967abe5  main -> main
+Dec 21 22:04:26 bot1 publish.sh[2763235]: [publish] pushed
+Dec 21 22:04:26 bot1 systemd[1]: sigbot.service: Deactivated successfully.
+Dec 21 22:04:26 bot1 systemd[1]: Finished sigbot.service - Signal bot - hourly scan, paper mode.
+Dec 21 22:04:26 bot1 systemd[1]: sigbot.service: Consumed 5.579s CPU time.
+Dec 21 23:02:00 bot1 systemd[1]: Starting sigbot.service - Signal bot - hourly scan, paper mode...
+Dec 21 23:02:01 bot1 python[2763767]: [sigbot] universe 543 | skipped {'stock': 257, 'ETF': 70, 'commodity': 8, 'forex': 4}
+Dec 21 23:04:16 bot1 python[2763767]: [sigbot] v1.1 207 eligible | regime BTC_DOWN
+Dec 21 23:04:19 bot1 python[2763767]: [sigbot] signals 0 armed 0 open 25 pending 3 equity 9054.30
