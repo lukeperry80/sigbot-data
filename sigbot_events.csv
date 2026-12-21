@@ -4401,3 +4401,13 @@ ts,symbol,event,direction,module,grade,detail
 2026-12-21T09:02:00Z,*,scan,,,,v1.1 universe=205 regime=BTC_DOWN signals=0 armed=0 open=27 pending=2 equity=9074.36 closed=496
 2026-12-21T10:02:00Z,*,scan,,,,v1.1 universe=207 regime=BTC_DOWN signals=0 armed=0 open=27 pending=2 equity=9074.36 closed=496
 2026-12-21T11:02:00Z,*,scan,,,,v1.1 universe=207 regime=BTC_DOWN signals=0 armed=0 open=27 pending=2 equity=9074.36 closed=496
+2026-12-21T12:02:00Z,CKBUSDT,setup,SHORT,SHORT_TAIL,A,confirm level 0.0013193
+2026-12-21T12:02:00Z,CHIPUSDT,skip_cap,SHORT,SHORT_TAIL,A,
+2026-12-21T12:02:00Z,WUSDT,skip_cap,SHORT,SHORT_TAIL,A,
+2026-12-21T12:02:00Z,ELSAUSDT,skip_cap,SHORT,SHORT_TAIL,A,
+2026-12-21T12:02:00Z,PEAQUSDT,skip_cap,SHORT,SHORT_TAIL,A,
+2026-12-21T12:02:00Z,HEIUSDT,skip_cap,SHORT,SHORT_TAIL,A,
+2026-12-21T12:02:00Z,ARCUSDT,skip_cap,SHORT,SHORT_TAIL,A,
+2026-12-21T12:02:00Z,WLFIUSDT,skip_cap,SHORT,SHORT_TAIL,A,
+2026-12-21T12:02:00Z,WIFUSDT,skip_cap,SHORT,SHORT_TAIL,A,
+2026-12-21T12:02:00Z,*,scan,,,,v1.1 universe=207 regime=BTC_DOWN signals=14 armed=1 open=27 pending=3 equity=9074.36 closed=496
