@@ -4376,3 +4376,11 @@ ts,symbol,event,direction,module,grade,detail
 2026-12-20T21:02:00Z,*,scan,,,,v1.1 universe=205 regime=BTC_DOWN signals=0 armed=0 open=27 pending=3 equity=9082.80 closed=494
 2026-12-20T22:02:00Z,*,scan,,,,v1.1 universe=206 regime=BTC_DOWN signals=0 armed=0 open=27 pending=3 equity=9082.80 closed=494
 2026-12-20T23:02:00Z,*,scan,,,,v1.1 universe=206 regime=BTC_DOWN signals=0 armed=0 open=27 pending=3 equity=9082.80 closed=494
+2026-12-21T00:02:00Z,EULUSDT,fill,SHORT,SHORT_TAIL,A,confirmed 0.6878
+2026-12-21T00:02:00Z,ARIAUSDT,confirm_failed,SHORT,SHORT_TAIL,A,close 0.16313 >= level 0.16066
+2026-12-21T00:02:00Z,1000000MOGUSDT,setup,SHORT,SHORT_TAIL,A,confirm level 0.05379
+2026-12-21T00:02:00Z,WUSDT,skip_cap,SHORT,SHORT_TAIL,A,
+2026-12-21T00:02:00Z,JASMYUSDT,skip_cap,SHORT,SHORT_TAIL,A,
+2026-12-21T00:02:00Z,LUMIAUSDT,skip_cap,SHORT,SHORT_TAIL,A,
+2026-12-21T00:02:00Z,CYSUSDT,skip_cap,SHORT,XREV_SHORT,C,
+2026-12-21T00:02:00Z,*,scan,,,,v1.1 universe=206 regime=BTC_DOWN signals=7 armed=1 open=28 pending=2 equity=9082.80 closed=494
