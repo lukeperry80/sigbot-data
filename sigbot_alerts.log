@@ -13158,3 +13158,36 @@ Risk    0.12% of equity if stopped
 Valid until <b>2026-12-21 18:00</b>
 Why     mom rank 0.10 | liq rank 142 | BTC_DOWN
 <i>No position yet — waiting for the fill.</i>
+===== 2026-12-21 08:04:15 UTC
+<b>🔴 SHORT FILLED  1000000MOGUSDT</b>
+Grade <b>A</b>  (SHORT_TAIL)
+Entry   <code>0.05248</code>
+Stop    <code>0.058150165</code>  (10.8% away = 1R)
+Risk    0.12% of equity if stopped
+Qty     <code>2002.32</code>
+Exit by <b>2026-12-31 18:00</b>
+Why     mom rank 0.10 | liq rank 142 | BTC_DOWN
+===== 2026-12-21 08:04:16 UTC
+⏰ <b>EXIT NOW — CHIPUSDT SHORT</b>
+SHORT_TAIL, grade A  |  stop was <code>0.020847264</code>
+Entry <code>0.01782</code>  Mark <code>0.01686</code>
+Result <b>+0.28R gross / +0.28R net</b>
+Close this position now.
+===== 2026-12-21 08:04:17 UTC
+<b>🟡 SHORT SETUP  DGAIUSDT</b>
+Grade <b>A</b>  (SHORT_TAIL)
+Level   <code>0.7043</code>  (needs 4h close confirm)
+Stop    <code>0.74006183</code>  (5.1% away = 1R)
+Risk    0.12% of equity if stopped
+Valid until <b>2026-12-22 02:00</b>
+Why     mom rank 0.20 | liq rank 106 | BTC_DOWN
+<i>No position yet — waiting for the fill.</i>
+===== 2026-12-21 08:04:18 UTC
+<b>🟡 SHORT SETUP  MEMEUSDT</b>
+Grade <b>A</b>  (SHORT_TAIL)
+Level   <code>0.0003349</code>  (needs 4h close confirm)
+Stop    <code>0.00035362926</code>  (5.6% away = 1R)
+Risk    0.12% of equity if stopped
+Valid until <b>2026-12-22 02:00</b>
+Why     mom rank 0.13 | liq rank 63 | BTC_DOWN
+<i>No position yet — waiting for the fill.</i>
