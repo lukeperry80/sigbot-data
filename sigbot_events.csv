@@ -4447,3 +4447,4 @@ ts,symbol,event,direction,module,grade,detail
 2026-12-21T20:02:00Z,MOVRUSDT,skip_cap,SHORT,SHORT_TAIL,A,
 2026-12-21T20:02:00Z,ATOMUSDT,skip_cap,SHORT,SHORT_TAIL,A,
 2026-12-21T20:02:00Z,*,scan,,,,v1.1 universe=210 regime=BTC_DOWN signals=9 armed=3 open=21 pending=9 equity=9043.33 closed=505
+2026-12-21T21:02:00Z,*,scan,,,,v1.1 universe=210 regime=BTC_DOWN signals=0 armed=0 open=21 pending=9 equity=9043.33 closed=505
