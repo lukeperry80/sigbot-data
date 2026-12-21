@@ -13325,3 +13325,39 @@ Loss  <b>-1.02R net</b> ≈ 0.04% of equity
 LONG_MAJ, grade A
 Entry <code>60.07</code>  Stop <code>57.145342</code>  Exit <code>57.145342</code>
 Loss  <b>-1.03R net</b> ≈ 0.13% of equity
+===== 2026-12-21 20:04:17 UTC
+<b>🔴 SHORT FILLED  CKBUSDT</b>
+Grade <b>A</b>  (SHORT_TAIL)
+Entry   <code>0.0012519</code>
+Stop    <code>0.0014655991</code>  (17.1% away = 1R)
+Risk    0.12% of equity if stopped
+Qty     <code>52897.6</code>
+Exit by <b>2027-01-01 06:00</b>
+Why     mom rank 0.07 | liq rank 149 | BTC_DOWN
+===== 2026-12-21 20:04:18 UTC
+<b>🟡 SHORT SETUP  KASUSDT</b>
+Grade <b>A</b>  (SHORT_TAIL)
+Level   <code>0.02082</code>  (needs 4h close confirm)
+Stop    <code>0.021897806</code>  (5.2% away = 1R)
+Risk    0.12% of equity if stopped
+Valid until <b>2026-12-22 14:00</b>
+Why     mom rank 0.10 | liq rank 134 | BTC_DOWN
+<i>No position yet — waiting for the fill.</i>
+===== 2026-12-21 20:04:19 UTC
+<b>🟡 SHORT SETUP  RAREUSDT</b>
+Grade <b>A</b>  (SHORT_TAIL)
+Level   <code>0.009022</code>  (needs 4h close confirm)
+Stop    <code>0.0096237304</code>  (6.7% away = 1R)
+Risk    0.12% of equity if stopped
+Valid until <b>2026-12-22 14:00</b>
+Why     mom rank 0.19 | liq rank 184 | BTC_DOWN
+<i>No position yet — waiting for the fill.</i>
+===== 2026-12-21 20:04:21 UTC
+<b>🟡 SHORT SETUP  WIFUSDT</b>
+Grade <b>A</b>  (SHORT_TAIL)
+Level   <code>0.1069</code>  (needs 4h close confirm)
+Stop    <code>0.11312376</code>  (5.8% away = 1R)
+Risk    0.12% of equity if stopped
+Valid until <b>2026-12-22 14:00</b>
+Why     mom rank 0.17 | liq rank 63 | BTC_DOWN
+<i>No position yet — waiting for the fill.</i>

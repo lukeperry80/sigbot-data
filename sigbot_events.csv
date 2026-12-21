@@ -4439,3 +4439,11 @@ ts,symbol,event,direction,module,grade,detail
 2026-12-21T18:02:00Z,SOLUSDT,stop,LONG,LONG_MAJ,A,stop 57.145342 exit 57.145342 bar 2026-12-21T17:00:00Z net -1.025R
 2026-12-21T18:02:00Z,*,scan,,,,v1.1 universe=212 regime=BTC_DOWN signals=0 armed=0 open=20 pending=7 equity=9043.33 closed=505
 2026-12-21T19:02:00Z,*,scan,,,,v1.1 universe=210 regime=BTC_DOWN signals=0 armed=0 open=20 pending=7 equity=9043.33 closed=505
+2026-12-21T20:02:00Z,CKBUSDT,fill,SHORT,SHORT_TAIL,A,confirmed 0.0012519
+2026-12-21T20:02:00Z,KASUSDT,setup,SHORT,SHORT_TAIL,A,confirm level 0.02082
+2026-12-21T20:02:00Z,RAREUSDT,setup,SHORT,SHORT_TAIL,A,confirm level 0.009022
+2026-12-21T20:02:00Z,WIFUSDT,setup,SHORT,SHORT_TAIL,A,confirm level 0.1069
+2026-12-21T20:02:00Z,WLFIUSDT,skip_cap,SHORT,SHORT_TAIL,A,
+2026-12-21T20:02:00Z,MOVRUSDT,skip_cap,SHORT,SHORT_TAIL,A,
+2026-12-21T20:02:00Z,ATOMUSDT,skip_cap,SHORT,SHORT_TAIL,A,
+2026-12-21T20:02:00Z,*,scan,,,,v1.1 universe=210 regime=BTC_DOWN signals=9 armed=3 open=21 pending=9 equity=9043.33 closed=505
