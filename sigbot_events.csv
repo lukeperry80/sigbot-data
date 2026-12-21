@@ -4414,3 +4414,4 @@ ts,symbol,event,direction,module,grade,detail
 2026-12-21T13:02:00Z,KATUSDT,stop,SHORT,SHORT_TAIL,A,stop 0.0023685977 exit 0.0023685977 bar 2026-12-21T12:00:00Z net -1.000R
 2026-12-21T13:02:00Z,TRXUSDT,exit_due,LONG,LONG_MAJ,A,-0.691R gross -0.741R net
 2026-12-21T13:02:00Z,*,scan,,,,v1.1 universe=207 regime=BTC_DOWN signals=0 armed=0 open=25 pending=3 equity=9054.30 closed=498
+2026-12-21T14:02:00Z,*,scan,,,,v1.1 universe=209 regime=BTC_DOWN signals=0 armed=0 open=25 pending=3 equity=9054.30 closed=498
