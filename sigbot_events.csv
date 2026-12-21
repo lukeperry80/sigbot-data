@@ -4450,3 +4450,4 @@ ts,symbol,event,direction,module,grade,detail
 2026-12-21T21:02:00Z,*,scan,,,,v1.1 universe=210 regime=BTC_DOWN signals=0 armed=0 open=21 pending=9 equity=9043.33 closed=505
 2026-12-21T22:02:00Z,SKYAI1USDT,stop,LONG,LONG_MAJ,A,stop 0.062343175 exit 0.062343175 bar 2026-12-21T21:00:00Z net -1.012R
 2026-12-21T22:02:00Z,*,scan,,,,v1.1 universe=210 regime=BTC_DOWN signals=0 armed=0 open=20 pending=9 equity=9031.81 closed=506
+2026-12-21T23:02:01Z,*,scan,,,,v1.1 universe=209 regime=BTC_DOWN signals=0 armed=0 open=20 pending=9 equity=9031.81 closed=506
