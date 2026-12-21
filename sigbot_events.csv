@@ -4385,3 +4385,4 @@ ts,symbol,event,direction,module,grade,detail
 2026-12-21T00:02:00Z,CYSUSDT,skip_cap,SHORT,XREV_SHORT,C,
 2026-12-21T00:02:00Z,*,scan,,,,v1.1 universe=206 regime=BTC_DOWN signals=7 armed=1 open=28 pending=2 equity=9082.80 closed=494
 2026-12-21T01:02:00Z,*,scan,,,,v1.1 universe=206 regime=BTC_DOWN signals=0 armed=0 open=28 pending=2 equity=9082.80 closed=494
+2026-12-21T02:02:00Z,*,scan,,,,v1.1 universe=206 regime=BTC_DOWN signals=0 armed=0 open=28 pending=2 equity=9082.80 closed=494
