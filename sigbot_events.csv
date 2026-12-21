@@ -4415,3 +4415,6 @@ ts,symbol,event,direction,module,grade,detail
 2026-12-21T13:02:00Z,TRXUSDT,exit_due,LONG,LONG_MAJ,A,-0.691R gross -0.741R net
 2026-12-21T13:02:00Z,*,scan,,,,v1.1 universe=207 regime=BTC_DOWN signals=0 armed=0 open=25 pending=3 equity=9054.30 closed=498
 2026-12-21T14:02:00Z,*,scan,,,,v1.1 universe=209 regime=BTC_DOWN signals=0 armed=0 open=25 pending=3 equity=9054.30 closed=498
+2026-12-21T15:02:00Z,TIAUSDT,stop,LONG,LONG_MAJ,A,stop 0.23219579 exit 0.23219579 bar 2026-12-21T14:00:00Z net -1.025R
+2026-12-21T15:02:00Z,UNIUSDT,stop,LONG,LONG_MAJ,C,stop 4.2838602 exit 4.2838602 bar 2026-12-21T14:00:00Z net -1.021R
+2026-12-21T15:02:00Z,*,scan,,,,v1.1 universe=211 regime=BTC_DOWN signals=0 armed=0 open=23 pending=3 equity=9039.10 closed=500

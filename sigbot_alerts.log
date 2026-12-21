@@ -13216,3 +13216,13 @@ LONG_MAJ, grade A  |  stop was <code>0.27713516</code>
 Entry <code>0.2809</code>  Mark <code>0.2783</code>
 Result <b>-0.69R gross / -0.74R net</b>
 Close this position now.
+===== 2026-12-21 15:04:08 UTC
+🛑 <b>STOPPED — TIAUSDT LONG</b>
+LONG_MAJ, grade A
+Entry <code>0.2489</code>  Stop <code>0.23219579</code>  Exit <code>0.23219579</code>
+Loss  <b>-1.02R net</b> ≈ 0.13% of equity
+===== 2026-12-21 15:04:09 UTC
+🛑 <b>STOPPED — UNIUSDT LONG</b>
+LONG_MAJ, grade C
+Entry <code>4.512</code>  Stop <code>4.2838602</code>  Exit <code>4.2838602</code>
+Loss  <b>-1.02R net</b> ≈ 0.04% of equity
