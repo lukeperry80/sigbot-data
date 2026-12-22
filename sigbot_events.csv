@@ -4473,3 +4473,6 @@ ts,symbol,event,direction,module,grade,detail
 2026-12-22T05:02:00Z,ZROUSDT,exit_due,LONG,LONG_MAJ,A,-0.222R gross -0.248R net
 2026-12-22T05:02:00Z,INITUSDT,stop,LONG,LONG_MAJ,A,stop 0.15916908 exit 0.15916908 bar 2026-12-22T04:00:00Z net -0.537R
 2026-12-22T05:02:00Z,*,scan,,,,v1.1 universe=208 regime=BTC_DOWN signals=0 armed=0 open=24 pending=4 equity=9022.79 closed=508
+2026-12-22T06:02:00Z,HYPEUSDT,exit_due,LONG,LONG_MAJ,A,-0.374R gross -0.405R net
+2026-12-22T06:02:00Z,AEROUSDT,stop,LONG,LONG_MAJ,A,stop 0.37658956 exit 0.37658956 bar 2026-12-22T05:00:00Z net -1.026R
+2026-12-22T06:02:00Z,*,scan,,,,v1.1 universe=208 regime=BTC_DOWN signals=0 armed=0 open=22 pending=4 equity=9006.45 closed=510
