@@ -4461,3 +4461,4 @@ ts,symbol,event,direction,module,grade,detail
 2026-12-22T00:02:00Z,MOVRUSDT,setup,SHORT,SHORT_TAIL,A,confirm level 0.1265
 2026-12-22T00:02:00Z,EDGEUSDT,open,SHORT,XREV_SHORT,C,entry 0.2411
 2026-12-22T00:02:00Z,*,scan,,,,v1.1 universe=209 regime=BTC_DOWN signals=5 armed=4 open=24 pending=6 equity=9031.81 closed=506
+2026-12-22T01:02:00Z,*,scan,,,,v1.1 universe=209 regime=BTC_DOWN signals=0 armed=0 open=24 pending=6 equity=9031.81 closed=506
