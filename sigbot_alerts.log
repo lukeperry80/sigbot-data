@@ -13429,3 +13429,30 @@ Risk    0.04% of equity if stopped
 Qty     <code>140.478</code>
 Exit by <b>2026-12-23 10:00</b>
 Why     6h ret +7.7% | liq rank 170 | BTC_DOWN
+===== 2026-12-22 04:04:12 UTC
+<b>🔴 SHORT FILLED  RAREUSDT</b>
+Grade <b>A</b>  (SHORT_TAIL)
+Entry   <code>0.008975</code>
+Stop    <code>0.0096237304</code>  (7.2% away = 1R)
+Risk    0.12% of equity if stopped
+Qty     <code>17402.9</code>
+Exit by <b>2027-01-01 14:00</b>
+Why     mom rank 0.19 | liq rank 184 | BTC_DOWN
+===== 2026-12-22 04:04:13 UTC
+<b>🔴 SHORT FILLED  WIFUSDT</b>
+Grade <b>A</b>  (SHORT_TAIL)
+Entry   <code>0.1068</code>
+Stop    <code>0.11312376</code>  (5.9% away = 1R)
+Risk    0.12% of equity if stopped
+Qty     <code>1785.29</code>
+Exit by <b>2027-01-01 14:00</b>
+Why     mom rank 0.17 | liq rank 63 | BTC_DOWN
+===== 2026-12-22 04:04:14 UTC
+<b>🟡 LONG SETUP  POWERUSDT</b>
+Grade <b>A</b>  (LONG_MAJ)
+Limit   <code>0.14433</code>  (post-only retest)
+Stop    <code>0.11595036</code>  (19.7% away = 1R)
+Risk    0.12% of equity if stopped
+Valid until <b>2026-12-23 02:02</b>
+Why     mom rank 0.58 | liq rank 16 | BTC_UP
+<i>No position yet — waiting for the fill.</i>

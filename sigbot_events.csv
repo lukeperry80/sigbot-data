@@ -4464,3 +4464,9 @@ ts,symbol,event,direction,module,grade,detail
 2026-12-22T01:02:00Z,*,scan,,,,v1.1 universe=209 regime=BTC_DOWN signals=0 armed=0 open=24 pending=6 equity=9031.81 closed=506
 2026-12-22T02:02:00Z,*,scan,,,,v1.1 universe=209 regime=BTC_DOWN signals=0 armed=0 open=24 pending=6 equity=9031.81 closed=506
 2026-12-22T03:02:00Z,*,scan,,,,v1.1 universe=209 regime=BTC_DOWN signals=0 armed=0 open=24 pending=6 equity=9031.81 closed=506
+2026-12-22T04:02:00Z,KASUSDT,confirm_failed,SHORT,SHORT_TAIL,A,close 0.02106 >= level 0.02082
+2026-12-22T04:02:00Z,RAREUSDT,fill,SHORT,SHORT_TAIL,A,confirmed 0.008975
+2026-12-22T04:02:00Z,WIFUSDT,fill,SHORT,SHORT_TAIL,A,confirmed 0.1068
+2026-12-22T04:02:00Z,POWERUSDT,setup,LONG,LONG_MAJ,A,limit level 0.14433
+2026-12-22T04:02:00Z,BANKUSDT,skip_cap,LONG,LONG_MAJ,A,
+2026-12-22T04:02:00Z,*,scan,,,,v1.1 universe=208 regime=BTC_UP signals=2 armed=1 open=26 pending=4 equity=9031.81 closed=506
