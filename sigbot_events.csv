@@ -4470,3 +4470,6 @@ ts,symbol,event,direction,module,grade,detail
 2026-12-22T04:02:00Z,POWERUSDT,setup,LONG,LONG_MAJ,A,limit level 0.14433
 2026-12-22T04:02:00Z,BANKUSDT,skip_cap,LONG,LONG_MAJ,A,
 2026-12-22T04:02:00Z,*,scan,,,,v1.1 universe=208 regime=BTC_UP signals=2 armed=1 open=26 pending=4 equity=9031.81 closed=506
+2026-12-22T05:02:00Z,ZROUSDT,exit_due,LONG,LONG_MAJ,A,-0.222R gross -0.248R net
+2026-12-22T05:02:00Z,INITUSDT,stop,LONG,LONG_MAJ,A,stop 0.15916908 exit 0.15916908 bar 2026-12-22T04:00:00Z net -0.537R
+2026-12-22T05:02:00Z,*,scan,,,,v1.1 universe=208 regime=BTC_DOWN signals=0 armed=0 open=24 pending=4 equity=9022.79 closed=508

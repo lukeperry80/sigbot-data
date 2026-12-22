@@ -13456,3 +13456,14 @@ Risk    0.12% of equity if stopped
 Valid until <b>2026-12-23 02:02</b>
 Why     mom rank 0.58 | liq rank 16 | BTC_UP
 <i>No position yet — waiting for the fill.</i>
+===== 2026-12-22 05:04:08 UTC
+⏰ <b>EXIT NOW — ZROUSDT LONG</b>
+LONG_MAJ, grade A  |  stop was <code>0.60185319</code>
+Entry <code>0.6585</code>  Mark <code>0.6459</code>
+Result <b>-0.22R gross / -0.25R net</b>
+Close this position now.
+===== 2026-12-22 05:04:09 UTC
+🛑 <b>STOPPED — INITUSDT LONG</b>
+LONG_MAJ, grade A
+Entry <code>0.19619</code>  Stop <code>0.15916908</code>  Exit <code>0.15916908</code>
+Loss  <b>-0.54R net</b> ≈ 0.07% of equity
