@@ -13366,3 +13366,66 @@ Why     mom rank 0.17 | liq rank 63 | BTC_DOWN
 LONG_MAJ, grade A
 Entry <code>0.07095</code>  Stop <code>0.062343175</code>  Exit <code>0.062343175</code>
 Loss  <b>-1.01R net</b> ≈ 0.13% of equity
+===== 2026-12-22 00:04:20 UTC
+<b>🔴 SHORT FILLED  ZAMAUSDT</b>
+Grade <b>A</b>  (SHORT_TAIL)
+Entry   <code>0.03087</code>
+Stop    <code>0.034257165</code>  (11.0% away = 1R)
+Risk    0.12% of equity if stopped
+Qty     <code>3333.1</code>
+Exit by <b>2027-01-01 10:00</b>
+Why     mom rank 0.05 | liq rank 154 | BTC_DOWN
+===== 2026-12-22 00:04:21 UTC
+<b>🔴 SHORT FILLED  JCTUSDT</b>
+Grade <b>A</b>  (SHORT_TAIL)
+Entry   <code>0.000731</code>
+Stop    <code>0.00086401481</code>  (18.2% away = 1R)
+Risk    0.12% of equity if stopped
+Qty     <code>84876</code>
+Exit by <b>2027-01-01 10:00</b>
+Why     mom rank 0.15 | liq rank 177 | BTC_DOWN
+===== 2026-12-22 00:04:22 UTC
+<b>🔴 SHORT FILLED  PLUMEUSDT</b>
+Grade <b>A</b>  (SHORT_TAIL)
+Entry   <code>0.00757</code>
+Stop    <code>0.0081337574</code>  (7.4% away = 1R)
+Risk    0.12% of equity if stopped
+Qty     <code>20025.9</code>
+Exit by <b>2027-01-01 10:00</b>
+Why     mom rank 0.17 | liq rank 191 | BTC_DOWN
+===== 2026-12-22 00:04:23 UTC
+<b>🟡 SHORT SETUP  PEAQUSDT</b>
+Grade <b>A</b>  (SHORT_TAIL)
+Level   <code>0.015777</code>  (needs 4h close confirm)
+Stop    <code>0.016922276</code>  (7.3% away = 1R)
+Risk    0.12% of equity if stopped
+Valid until <b>2026-12-22 18:00</b>
+Why     mom rank 0.08 | liq rank 203 | BTC_DOWN
+<i>No position yet — waiting for the fill.</i>
+===== 2026-12-22 00:04:24 UTC
+<b>🟡 SHORT SETUP  HEIUSDT</b>
+Grade <b>A</b>  (SHORT_TAIL)
+Level   <code>0.01131</code>  (needs 4h close confirm)
+Stop    <code>0.015066158</code>  (33.2% away = 1R)
+Risk    0.12% of equity if stopped
+Valid until <b>2026-12-22 18:00</b>
+Why     mom rank 0.00 | liq rank 205 | BTC_DOWN
+<i>No position yet — waiting for the fill.</i>
+===== 2026-12-22 00:04:25 UTC
+<b>🟡 SHORT SETUP  MOVRUSDT</b>
+Grade <b>A</b>  (SHORT_TAIL)
+Level   <code>0.1265</code>  (needs 4h close confirm)
+Stop    <code>0.16941567</code>  (33.9% away = 1R)
+Risk    0.12% of equity if stopped
+Valid until <b>2026-12-22 18:00</b>
+Why     mom rank 0.00 | liq rank 69 | BTC_DOWN
+<i>No position yet — waiting for the fill.</i>
+===== 2026-12-22 00:04:26 UTC
+<b>🔴 SHORT FILLED  EDGEUSDT</b>
+Grade <b>C</b>  (XREV_SHORT)
+Entry   <code>0.2411</code>
+Stop    <code>0.26521</code>  (10.0% away = 1R)
+Risk    0.04% of equity if stopped
+Qty     <code>140.478</code>
+Exit by <b>2026-12-23 10:00</b>
+Why     6h ret +7.7% | liq rank 170 | BTC_DOWN
